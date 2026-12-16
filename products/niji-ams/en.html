@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="en" data-ui-lang="en" data-lang-fixed>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<script>(function(){var d=document.documentElement;d.className+=' js';try{var q=new URLSearchParams(location.search).get('lang'),p={"ja":"./","en":"en.html","zh":"zh.html"};if(p[q]&&q!==d.getAttribute('data-ui-lang'))location.replace(p[q]+location.hash)}catch(e){}})();</script>
+<title>Niji AMS | RFID asset management that shows where your assets are and who has them | Niji Inc.</title>
+<meta name="description" content="Niji AMS manages RFID-tagged assets such as tools, jigs and shoe lasts by site and storage location. Borrow and return with an employee ID card, take stock and search with a handheld reader, and see status and movement in the admin console.">
+<meta property="og:title" content="Niji AMS | RFID asset management that shows where your assets are and who has them | Niji Inc.">
+<meta property="og:description" content="Niji AMS manages RFID-tagged assets such as tools, jigs and shoe lasts by site and storage location. Borrow and return with an employee ID card, take stock and search with a handheld reader, and see status and movement in the admin console.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Niji Inc.">
+<meta property="og:url" content="https://niji-global.com/products/niji-ams/en.html">
+<meta property="og:image" content="https://niji-global.com/products/niji-ams/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://niji-global.com/products/niji-ams/en.html">
+<link rel="alternate" hreflang="ja" href="https://niji-global.com/products/niji-ams/">
+<link rel="alternate" hreflang="en" href="https://niji-global.com/products/niji-ams/en.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://niji-global.com/products/niji-ams/zh.html">
+<link rel="alternate" hreflang="x-default" href="https://niji-global.com/products/niji-ams/">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Figtree:ital,wght@1,800&display=swap">
+<link rel="stylesheet" href="../../assets/css/products.css">
+<style>
+  /* Niji AMS の製品の色＝虹の藍（--s6） */
+  :root{ --pc:#4A50A0; --pc-text:#4A50A0; --pc-on-night:#B9BEF2 }
+  /* 製品の字のロゴ（製品の画面と同じ太い斜体） */
+  .pbar .pname img{ height:22px }
+  .pwm{ font:italic 800 19px/1 "Figtree",var(--sans); letter-spacing:-.01em; color:var(--ink) }
+  @media (max-width:560px){ .pwm{ font-size:17px } }
+  /* 画面の写しを置く面 */
+  .hero__media.screen{ display:flex; align-items:center; justify-content:flex-start; padding:56px 0 56px 6%; background:linear-gradient(160deg,#16294A,#1C3560) }
+  .hero__media.screen::after{ display:none }
+  .hero__media.screen .browser{ max-width:none; width:118%; flex:none }
+  @media (max-width:900px){ .hero__media.screen{ height:auto; padding:0 0 44px var(--pad) } .hero__media.screen .browser{ width:140% } }
+  .browser{ position:relative }
+  .row__media.screen{ background:var(--stone) }
+  .row__media.screen .browser{ max-width:none }
+  .voices-head{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:72px; align-items:end; margin:104px 0 36px }
+  .voices-head h3{ font-family:var(--serif); font-weight:600; font-size:clamp(24px,2.4vw,32px); line-height:1.6; letter-spacing:.04em; margin:12px 0 0 }
+  html[data-ui-lang="en"] .voices-head h3{ letter-spacing:.005em; line-height:1.35 }
+  .voices-head p{ font-size:14.5px; line-height:2; color:var(--body); margin:0 }
+  .voices{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid var(--line-2) }
+  .voice{ padding:34px 32px 38px 0; border-bottom:1px solid var(--line-2); display:flex; flex-direction:column }
+  .voice + .voice{ padding-left:32px; border-left:1px solid var(--line) }
+  .voice:nth-child(3n+1){ padding-left:0; border-left:0 }
+  .voice .who{ display:flex; align-items:center; gap:10px; margin:0; font:500 11px/1.6 var(--mono); letter-spacing:.14em; color:var(--pc-text) }
+  .voice .who svg{ width:22px; height:22px; flex:none }
+  .voice .who span span{ font-family:inherit }
+  .voice blockquote{ margin:20px 0 24px; font-family:var(--serif); font-weight:600; font-size:20px; line-height:1.8; letter-spacing:.03em; color:var(--ink); text-indent:-.5em }
+  html[data-ui-lang="en"] .voice blockquote{ text-indent:-.4em; letter-spacing:0; line-height:1.55; font-size:19px }
+  .voice .ans{ display:grid; grid-template-columns:20px 1fr; gap:10px; align-items:start; font-size:13.5px; line-height:1.9; color:var(--body) }
+  .voice .ans svg{ width:18px; height:18px; color:var(--pc-text); margin-top:4px }
+  .voice .ans b{ display:block; font:500 10.5px/1.6 var(--mono); letter-spacing:.16em; color:var(--sub) }
+  .now{ margin-top:56px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:48px; align-items:center; background:var(--pc-soft); border-left:2px solid var(--pc); padding:36px 44px }
+  .now .k{ display:flex; align-items:center; gap:10px; margin:0; font:500 11px/1.6 var(--mono); letter-spacing:.16em; color:var(--pc-text) }
+  .now .k svg{ width:22px; height:22px }
+  .now blockquote{ margin:14px 0 0; font-family:var(--serif); font-weight:600; font-size:22px; line-height:1.75; letter-spacing:.03em; color:var(--ink); text-indent:-.5em }
+  html[data-ui-lang="en"] .now blockquote{ text-indent:-.4em; letter-spacing:0; line-height:1.5 }
+  .now p{ margin:0 0 14px; font-size:14px; line-height:2; color:var(--body) }
+  .invite{ margin-top:88px; padding-top:48px; border-top:1px solid var(--line-2); display:flex; flex-wrap:wrap; gap:28px 48px; align-items:center; justify-content:space-between }
+  .invite h3{ margin:0; font-family:var(--serif); font-weight:600; font-size:clamp(22px,2.2vw,28px); line-height:1.6; letter-spacing:.04em }
+  html[data-ui-lang="en"] .invite h3{ letter-spacing:.005em; line-height:1.35 }
+  .invite .small{ margin:10px 0 0; font-size:12.5px; line-height:1.9; color:var(--sub); max-width:46em }
+  @media (max-width:1080px){ .voices{ grid-template-columns:1fr 1fr } .voice:nth-child(3n+1){ padding-left:32px; border-left:1px solid var(--line) } .voice:nth-child(2n+1){ padding-left:0; border-left:0 } }
+  @media (max-width:900px){ .voices-head, .now{ grid-template-columns:1fr; gap:18px } .voices-head{ margin-top:72px } .now{ padding:28px 24px } }
+  @media (max-width:620px){ .voices{ grid-template-columns:1fr } .voice, .voice + .voice, .voice:nth-child(n){ padding:28px 0 30px; border-left:0 } }
+  .stationkit{ margin:56px 0 48px }
+  @media (min-width:821px){ .stationkit{ grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr) } }
+  .kitpair{ display:flex !important; align-items:flex-end; justify-content:center; gap:8px; padding:44px 36px 30px !important }
+  .kitpair__item{ display:flex; flex-direction:column; align-items:center; gap:14px; min-width:0 }
+  .kitpair__item img{ height:auto !important; max-height:none !important; filter:drop-shadow(0 14px 18px rgba(16,32,64,.16)) }
+  .kitpair__item--ant{ flex:0 1 52% } .kitpair__item--ant img{ width:100% }
+  .kitpair__item--rdr{ flex:0 1 34% } .kitpair__item--rdr img{ width:100% }
+  .kitpair__cable{ flex:0 0 auto; width:64px; align-self:center; color:#6E7A8A; margin-bottom:34px }
+  .kitpair__label{ font:500 11px/1.5 var(--mono); letter-spacing:.12em; color:var(--ink); text-align:center }
+  .kitpair__label small{ display:block; font:400 11.5px/1.6 var(--sans); letter-spacing:.04em; color:var(--sub) }
+  .stationkit + .kit, .handkit + .kit{ margin-top:0 }
+  .stationkit + .handkit{ margin:0 0 48px }
+  @media (min-width:821px){ .handkit{ grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr) } }
+  .handkit figure{ padding:30px 36px 26px }
+  .handkit figure img{ width:100%; max-width:440px; height:auto; max-height:none }
+  @media (max-width:820px){ .kitpair{ padding:30px 18px 22px !important } .kitpair__cable{ width:36px } }
+  .hh-seq{ display:flex; flex-direction:column; align-items:center; gap:26px; width:100% }
+  .hh-phone{ width:min(260px, 68%); border:9px solid #1E2733; border-radius:30px; overflow:hidden; background:#fff; box-shadow:var(--shadow) }
+  .hh-frames{ position:relative; aspect-ratio:1/2 }
+  .hh-frame{ position:absolute; inset:0; opacity:0; animation:hhFrame 10s infinite both; animation-delay:calc(var(--i) * 2.5s - 10s) }
+  .hh-frame img{ width:100%; height:100%; object-fit:cover; object-position:0 0; display:block }
+  @keyframes hhFrame{ 0%{ opacity:1 } 23%{ opacity:1 } 26%{ opacity:0 } 97%{ opacity:0 } 100%{ opacity:1 } }
+  .hh-steps{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; width:min(440px,100%) }
+  .hh-steps li{ border-top:2px solid var(--line-2); padding-top:8px; font-size:12.5px; line-height:1.6; color:var(--sub); animation:hhStep 10s infinite both; animation-delay:calc(var(--i) * 2.5s - 10s) }
+  .hh-steps b{ display:block; font:500 10.5px/1.6 var(--mono); letter-spacing:.14em }
+  @keyframes hhStep{ 0%, 23%{ color:var(--ink); border-top-color:var(--pc) } 26%, 97%{ color:var(--sub); border-top-color:var(--line-2) } 100%{ color:var(--ink); border-top-color:var(--pc) } }
+  @media (prefers-reduced-motion:reduce){
+    .hh-phone{ width:100%; border:0; border-radius:0; box-shadow:none; background:transparent }
+    .hh-frames{ aspect-ratio:auto; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px }
+    .hh-frame{ position:static; opacity:1; animation:none; border:6px solid #1E2733; border-radius:18px; overflow:hidden; aspect-ratio:1/2 }
+    .hh-steps li{ animation:none }
+  }
+  .hh-illust{ width:100%; max-width:380px; color:#55657A }
+  .hh-illust .faint{ stroke:#AEB9C6 }
+  .hh-illust .hit{ stroke:var(--pc); fill:var(--pc-soft); stroke-width:2 }
+  .hh-illust .hit-tag, .hh-illust .soft{ stroke:var(--pc); fill:var(--pc-soft) }
+  .wrap.notes{ padding-left:var(--pad); padding-right:var(--pad) }
+  .scrolly{ border-top:1px solid var(--line-2); padding:64px 0 24px }
+  .scrolly__intro{ display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:72px; align-items:end }
+  .scrolly .no{ font:500 12px/1 var(--mono); letter-spacing:.18em; color:var(--pc-text); display:flex; gap:12px; align-items:center; margin:0 }
+  .scrolly .no::after{ content:""; width:28px; height:1px; background:currentColor }
+  .scrolly h3{ font-family:var(--serif); font-weight:600; font-size:clamp(24px,2.3vw,32px); line-height:1.6; letter-spacing:.04em; margin:18px 0 0 }
+  html[data-ui-lang="en"] .scrolly h3{ letter-spacing:.005em; line-height:1.35 }
+  .scrolly__intro > p{ font-size:15px; line-height:2.05; color:var(--body); margin:0 }
+  .scrolly__stage{ display:none }
+  .scrolly__steps{ list-style:none; margin:48px 0 0; padding:0 }
+  .scrolly__step{ display:grid; gap:24px; padding:36px 0; border-top:1px solid var(--line) }
+  .scrolly__fig{ margin:0 }
+  .scrolly__fig .browser{ max-width:none }
+  .scrolly__fig .view{ aspect-ratio:auto }
+  .scrolly__fig .view img{ height:auto }
+  .scrolly__no{ margin:0; font:500 11px/1.6 var(--mono); letter-spacing:.18em; color:var(--pc-text) }
+  .scrolly__text h4{ margin:12px 0 14px; font-family:var(--serif); font-weight:600; font-size:clamp(22px,2.4vw,30px); line-height:1.55; letter-spacing:.04em; color:var(--ink) }
+  html[data-ui-lang="en"] .scrolly__text h4{ letter-spacing:.005em; line-height:1.3 }
+  .scrolly__text > p{ margin:0; font-size:15px; line-height:2.05; color:var(--body) }
+  .scrolly__spec{ margin:22px 0 0; border-top:1px solid var(--line-2) }
+  .scrolly__spec > div{ display:grid; grid-template-columns:7em 1fr; gap:16px; padding:11px 0; border-bottom:1px solid var(--line) }
+  html[data-ui-lang="en"] .scrolly__spec > div{ grid-template-columns:6.5em 1fr }
+  .scrolly__spec dt{ font:500 11px/1.9 var(--mono); letter-spacing:.12em; color:var(--sub) }
+  .scrolly__spec dd{ margin:0; font-size:14px; line-height:1.8; color:var(--ink) }
+  @media (min-width:981px){
+    html.js .scrolly__body{ display:grid; grid-template-columns:minmax(0,1.42fr) minmax(0,.58fr); gap:52px; margin-top:56px; align-items:start }
+    html.js .scrolly__stage{ display:block; position:sticky; top:calc(60px + max(24px, (100vh - 60px - 640px) / 2)) }
+    html.js .scrolly__stage .browser{ max-width:none }
+    html.js .scrolly__steps{ margin:0 }
+    html.js .scrolly__fig{ display:none }
+    html.js .scrolly__step{ min-height:78vh; align-content:center; padding:48px 0 48px 24px; border-top:0; border-left:1px solid var(--line-2); position:relative }
+    html.js .scrolly__step::before{ content:""; position:absolute; left:-1px; top:48px; bottom:48px; width:2px; background:var(--pc); transform:scaleY(0); transform-origin:top; transition:transform .5s ease }
+    html.js .scrolly__step.is-on::before{ transform:scaleY(1) }
+    html.js .scrolly__step:first-child{ min-height:64vh; align-content:start; padding-top:8px }
+    html.js .scrolly__step:first-child::before{ top:8px }
+  }
+  .scrolly__meter{ display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:14px }
+  .scrolly__count{ font:500 11px/1 var(--mono); letter-spacing:.18em; color:var(--sub) }
+  .scrolly__count b{ color:var(--pc-text); font-weight:500 }
+  .scrolly__bars{ display:flex; gap:6px }
+  .scrolly__bars i{ display:block; width:44px; height:2px; background:var(--line-2); transition:background .4s ease }
+  .scrolly__bars i.is-on{ background:var(--pc) }
+  .scrolly__view{ position:relative; aspect-ratio:1400/1025; background:#F4F5F8 }
+  .scrolly__shot{ position:absolute; inset:0; opacity:0; transform:translateY(20px) scale(.985); transition:opacity .55s ease, transform .75s cubic-bezier(.2,.7,.2,1) }
+  .scrolly__shot.is-on{ opacity:1; transform:none }
+  .scrolly__shot img{ width:100%; height:auto !important; object-fit:contain; display:block }
+  @media (prefers-reduced-motion:reduce){ .scrolly__shot, .scrolly__bars i, html.js .scrolly__step::before{ transition:none } }
+  @media (max-width:900px){ .scrolly{ padding:40px 0 12px } .scrolly__intro{ grid-template-columns:1fr; gap:16px } .scrolly__spec > div{ grid-template-columns:7em 1fr } }
+  .wide-shot{ margin-top:8px }
+  .wide-shot .browser{ max-width:none }
+  /* 状態の札（色だけでなく、●・○ の形と文字で区別） */
+  .plan dl{ margin:12px 0 18px; display:grid; grid-template-columns:auto 1fr; gap:2px 14px; font-size:12.5px; line-height:1.8 }
+  .plan dt{ color:var(--sub) } .plan dd{ margin:0; color:var(--ink) }
+  .cases td.out{ width:18% }
+  .kit .model{ display:block; margin-top:10px; font:500 10.5px/1.6 var(--mono); letter-spacing:.12em; color:var(--sub) }
+  /* 2 つの使い方（ステーション・ハンディ）。札の上は人物視点の場面（16:9）。今は静止画。動画が届いたら、同じ名前の .jpg を poster にして差し替える */
+  .ways{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:28px }
+  .way{ margin:0; background:#fff; border:1px solid var(--line); box-shadow:var(--shadow); display:flex; flex-direction:column }
+  .way__media{ margin:0; aspect-ratio:16/10; overflow:hidden; background:var(--stone) }
+  .way__media img{ display:block; width:100%; height:100%; object-fit:cover }
+  .way__txt{ padding:34px 36px; display:flex; flex-direction:column; flex:1 }
+  .way .no{ font:500 12px/1 var(--mono); letter-spacing:.18em; color:var(--pc-text); margin:0 0 14px }
+  .way h3{ font-family:var(--serif); font-weight:600; font-size:22px; line-height:1.6; margin:0 0 10px }
+  html[data-ui-lang="en"] .way h3{ line-height:1.35 }
+  .way p{ font-size:14px; line-height:2; color:var(--body); margin:0 }
+  .way .model{ margin-top:auto; padding-top:18px; font:500 10.5px/1.6 var(--mono); letter-spacing:.12em; color:var(--sub) }
+  .way .model span{ display:block; padding-top:14px; border-top:1px solid var(--line) }
+  @media (max-width:820px){ .ways{ grid-template-columns:1fr } .way__txt{ padding:26px 22px } }
+  /* PDF・控えの書き出し（組み立ての道具が html に snapshot を付ける）。動く部品を止め、全部を順に見せる */
+  html.snapshot .hh-phone{ width:100%; border:0; border-radius:0; box-shadow:none; background:transparent }
+  html.snapshot .hh-frames{ aspect-ratio:auto; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px }
+  html.snapshot .hh-frame{ position:static; opacity:1; animation:none; border:5px solid #1E2733; border-radius:14px; overflow:hidden; aspect-ratio:1/2 }
+  html.snapshot .hh-steps{ width:100% }
+  html.snapshot .hh-steps li{ animation:none; color:var(--ink); border-top-color:var(--pc) }
+  html.js.snapshot .scrolly__body{ display:block; margin-top:0 }
+  html.js.snapshot .scrolly__stage{ display:none }
+  html.js.snapshot .scrolly__steps{ margin:48px 0 0 }
+  html.js.snapshot .scrolly__fig{ display:block }
+  html.js.snapshot .scrolly__step{ min-height:0; grid-template-columns:minmax(0,1.42fr) minmax(0,.58fr); gap:52px; align-items:start; padding:36px 0; border-left:0; border-top:1px solid var(--line) }
+  html.js.snapshot .scrolly__step::before{ display:none }
+  html.snapshot .browser .view.scroll{ max-height:none; overflow:visible }
+  html.snapshot .browser .scroll-hint{ display:none }
+</style>
+<script src="../../assets/js/analytics.js" async></script>
+<script src="../../assets/js/products.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://niji-global.com/"},{"@type":"ListItem","position":2,"name":"Niji AMS","item":"https://niji-global.com/products/niji-ams/en.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main"><span class="l-en">Skip to content</span></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.4 15.4L21 21"/></symbol>
+    <symbol id="i-who" viewBox="0 0 24 24"><circle cx="9.5" cy="8" r="3.5"/><path d="M3 20c.8-3.6 3.2-5.5 6.5-5.5 1.4 0 2.6.3 3.6 1"/><path d="M16.5 15.2a2.2 2.2 0 1 1 2.3 2.2c-.5 0-.9.4-.9.9v.4M17.9 21v.01"/></symbol>
+    <symbol id="i-count" viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 9h8M8 13h8M8 17h4"/><path d="M14.5 17l1.5 1.5 3-3"/></symbol>
+    <symbol id="i-trail" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4v4h4"/><path d="M12 8v4.5l3 2"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.5 12.5V4H12l8.5 8.5-8 8z"/><circle cx="8" cy="8.5" r="1.4"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6-6-6-11a6 6 0 0 1 12 0c0 5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><circle cx="8.5" cy="11" r="2"/><path d="M5.8 15.5c.5-1.3 1.5-2 2.7-2s2.2.7 2.7 2"/><path d="M14 10h4.5M14 13.5h3"/></symbol>
+    <symbol id="i-scanner" viewBox="0 0 24 24"><path d="M8 3h8v18H8z"/><path d="M10.5 18h3"/><path d="M5 7.5a7 7 0 0 0 0 9M19 7.5a7 7 0 0 1 0 9"/></symbol>
+    <symbol id="i-bars" viewBox="0 0 24 24"><path d="M5 20v-6M10 20V9M15 20v-8M20 20V5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><path d="M5.5 10.5h13v10h-13z"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/><path d="M12 14.5v2.5"/></symbol>
+    <symbol id="i-split" viewBox="0 0 24 24"><path d="M3.5 5h7v14h-7zM13.5 5h7v14h-7z"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="12" r="3.5"/><path d="M11.5 12H21M17.5 12v3M20.5 12v2"/></symbol>
+    <symbol id="i-roles" viewBox="0 0 24 24"><circle cx="8" cy="8.5" r="3"/><circle cx="16.5" cy="8.5" r="3"/><path d="M2.5 19.5c.6-3.3 2.6-5 5.5-5s4.9 1.7 5.5 5"/><path d="M13.6 15.4c.8-.6 1.8-.9 2.9-.9 2.9 0 4.9 1.7 5.5 5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.3 3.4 5.1 3.4 8.5s-1.1 6.2-3.4 8.5c-2.3-2.3-3.4-5.1-3.4-8.5S9.7 5.8 12 3.5z"/></symbol>
+    <symbol id="i-export" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M12 10v7M9.5 14.5L12 17l2.5-2.5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v13H3z"/><path d="M3.5 6.5L12 13l8.5-6.5"/></symbol>
+    <symbol id="i-reader" viewBox="0 0 24 24"><path d="M4 9h16v10H4z"/><path d="M8 13h8"/><path d="M9 5.5a5 5 0 0 1 6 0"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"/><path d="M14 14h2v2h-2zM18 18h2v2h-2zM18 14h2M14 18v2"/></symbol>
+    <symbol id="i-voice" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-4 3.5V16H4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 5h16l-6 7.5V19l-4-2v-4.5z"/></symbol>
+    <symbol id="i-blocks" viewBox="0 0 24 24"><path d="M4 14h7v6H4zM13 14h7v6h-7zM8.5 8h7v6h-7z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M3.5 11.5L20.5 4l-5 16-4-6.5z"/><path d="M11.5 13.5L20.5 4"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><path d="M4 6h16v14H4z"/><path d="M4 10h16M8 3.5V7M16 3.5V7"/><path d="M8 13.5h3v3H8z"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3.5 8h4l1.5-2.5h6L16.5 8h4v11h-17z"/><circle cx="12" cy="13.2" r="3.4"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-5"/><path d="M4 19.5h16"/></symbol>
+    <symbol id="i-cycle" viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.05-4.95"/><path d="M19.5 4v4h-4"/></symbol>
+    <symbol id="i-handoff" viewBox="0 0 24 24"><path d="M4 9h12M13 6l3 3-3 3"/><path d="M20 15H8M11 12l-3 3 3 3"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5h4"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M3.5 8L12 4l8.5 4v9L12 21l-8.5-4z"/><path d="M3.5 8L12 12l8.5-4M12 12v9"/></symbol>
+    <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8.5 4L4 6.5 5.5 11l2-1v10h9V10l2 1L20 6.5 15.5 4c-.6 1.6-1.9 2.5-3.5 2.5S9.1 5.6 8.5 4z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13.5 6.5L19 12l-5.5 5.5"/></symbol>
+  </defs>
+</svg>
+
+
+<header id="njSiteBar">
+  <div class="in">
+    <a href="../../" aria-label="Niji Inc."><img src="../../assets/img/logo-niji.png" alt="Niji" width="52" height="33"></a>
+    <div class="bar-links">
+      <a class="back" href="../../#products">← PRODUCTS</a>
+      <a class="back bar-contact" href="../../contact.html?topic=inventory"><span class="l-en">Contact</span> →</a>
+    </div>
+  </div>
+</header>
+
+<div class="pbar">
+  <div class="in">
+    <a class="pname" href="#top" aria-label="Niji AMS"><img src="img/niji-ams-mark.svg" alt="" width="30" height="22"><span class="pwm">Niji AMS</span></a>
+    <nav aria-label="Niji AMS">
+      <a href="#how"><span class="l-en">How it works</span></a>
+      <a href="#features"><span class="l-en">Features</span></a>
+      <a href="#targets"><span class="l-en">What it manages</span></a>
+      <a href="#hardware"><span class="l-en">Hardware</span></a>
+      <a href="#evolution"><span class="l-en">What’s next</span></a>
+      <a href="#faq"><span class="l-en">FAQ</span></a>
+    </nav>
+    <div class="tools">
+      <div class="lang" role="group" aria-label="Language / 言語 / 语言">
+        <a href="./" hreflang="ja" lang="ja">日本語</a><span class="sep" aria-hidden="true">/</span><a href="en.html" hreflang="en" lang="en" aria-current="page">English</a><span class="sep" aria-hidden="true">/</span><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      </div>
+      <a class="btn" href="../../contact.html?topic=inventory"><span class="l-en">Talk to us</span></a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="hero__copy">
+    <p class="eyebrow">RFID asset management</p>
+    <h1>
+      <span class="name">Niji AMS</span>
+      
+      <span class="copy l-en">Know where your assets are — and who has them, at any time.</span>
+      
+    </h1>
+    
+    <p class="lead l-en">Niji AMS manages RFID-tagged assets — tools, jigs, shoe lasts and more — by site and storage location. Borrow and return with an employee ID card, take stock and search with a handheld reader, and see status and movement at a glance.</p>
+    
+    <div class="btns">
+      <a class="btn" href="../../contact.html?topic=inventory"><span class="l-en">Book a walkthrough</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--ghost" href="#how"><span class="l-en">See how it works</span></a>
+    </div>
+    <p class="hero__meta"><span>STATION</span><span>HANDHELD</span><span>ADMIN CONSOLE</span><span><span class="l-en">Japanese, English &amp; Chinese</span></span></p>
+  </div>
+  <div class="hero__media screen">
+    <div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-en" src="img/hero-en.webp" width="1600" height="1183" alt="Niji AMS admin dashboard showing items that need attention and counts of loans, returns, overdue and missing assets (fictional data)" fetchpriority="high" decoding="async"></div></div>
+  </div>
+</section>
+
+<section class="sec" id="problems">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Problems</p>
+        <h2 class="ttl"><span class="l-en">Every day, time slips away to “Where did that go?”</span></h2>
+      </div>
+      <p class="lead"><span class="l-en">The more people share assets and the larger the facility, the further records drift from reality.</span></p>
+    </div>
+    <div class="roles">
+      <div class="role"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-search"/></svg><p class="who">01</p><h3><span class="l-en">Hard to find</span></h3><p><span class="l-en">Items get left somewhere in the workshop, and work stops while people search.</span></p></div>
+      <div class="role"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-who"/></svg><p class="who">02</p><h3><span class="l-en">Unknown holder</span></h3><p><span class="l-en">When lending relies on paper or memory, unreturned items go unnoticed.</span></p></div>
+      <div class="role"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-count"/></svg><p class="who">03</p><h3><span class="l-en">Heavy stocktakes</span></h3><p><span class="l-en">Every count ties up people and hours.</span></p></div>
+      <div class="role"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-trail"/></svg><p class="who">04</p><h3><span class="l-en">No audit trail</span></h3><p><span class="l-en">When an item is disposed of or lost, no one can trace when or on whose decision.</span></p></div>
+    </div>
+    <div class="root-cause">
+      <b><span class="l-en">One root cause.</span></b>
+      <p><span class="l-en">Record-keeping sits outside the normal flow of work. Niji AMS reads RFID tags in bulk as part of what people already do: placing a card, setting items down, carrying a handheld.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--mist" id="ways">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Two ways to use</p>
+        <h2 class="ttl"><span class="l-en">Set it down to borrow. Carry it to search.</span></h2>
+      </div>
+      <p class="lead"><span class="l-en">Lend and return at a station set up in one place; take stock and search with a handheld you carry. Both feed the same admin console.</span></p>
+    </div>
+    <div class="ways">
+      <article class="way">
+        <figure class="way__media"><img class="l-en" src="media/ways_station_en.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="The station: about to place an ID card on the reader mat, with “Place your ID card” on the screen (fictional demo data on screen)"></figure>
+        <div class="way__txt">
+          <p class="no">01 STATION</p>
+          <h3><span class="l-en">Borrow and return by setting things down</span></h3>
+          <p><span class="l-en">A station placed where items are lent out. Set your ID card and the items on the reader mat together: what you are borrowing and returning appears on screen, and confirming records it.</span></p>
+          <p class="model"><span>IMPINJ R700 + TIMES-7 A1130</span></p>
+        </div>
+      </article>
+      <article class="way">
+        <figure class="way__media"><img class="l-en" src="media/ways_handheld_en.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Handheld: Niji AMS Scan on an Android device mounted on a handheld reader, following the proximity gauge to the item (fictional demo data on screen)"></figure>
+        <div class="way__txt">
+          <p class="no">02 HANDHELD</p>
+          <h3><span class="l-en">Carry it to take stock and search</span></h3>
+          <p><span class="l-en">Read a whole storage area at once to take stock. For anything not found, switch to Search, and follow the display and sound that grow stronger as you get closer.</span></p>
+          <p class="model"><span>DENSO WAVE SP2 + ANDROID</span></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--night" id="how">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">How it works</p>
+        <h2 class="ttl"><span class="l-en">Tag it once. Then work as you always do.</span></h2>
+      </div>
+      <p class="lead"><span class="l-en">No passwords on the floor. Place an ID card, set the items down and confirm. Borrowing and returning are told apart automatically.</span></p>
+    </div>
+    <div class="steps">
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-tag"/></svg><p class="no">01 · CONSOLE</p><h3><span class="l-en">Tag and set locations</span></h3><p><span class="l-en">Link each tag to a control number and give every item a home in a hierarchy of sites, buildings, areas and shelves.</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-card"/></svg><p class="no">02 · STATION</p><h3><span class="l-en">Borrow &amp; return by ID card</span></h3><p><span class="l-en">Place the card, set the items down, confirm. The system works out whether each item is being borrowed or returned.</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-scanner"/></svg><p class="no">03 · HANDHELD</p><h3><span class="l-en">Stocktake &amp; search</span></h3><p><span class="l-en">Read area by area, then go straight to searching for anything not found.</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-bars"/></svg><p class="no">04 · CONSOLE</p><h3><span class="l-en">See what matters now</span></h3><p><span class="l-en">Overdue, missing and misplaced items surface first, so you act on what matters.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="features">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Features</p>
+        <h2 class="ttl"><span class="l-en">No extra work on the floor. Records you can rely on.</span></h2>
+      </div>
+      <p class="lead"><span class="l-en">From lending and returning at the station to the admin console, records, stocktakes and reader settings. All screens shown use fictional data.</span></p>
+    </div>
+    <article class="scrolly" id="station">
+      <div class="scrolly__intro">
+        <div>
+          <p class="no">01 STATION</p>
+          <h3><span class="l-en">Place your card. Set the items down. Confirm.</span></h3>
+        </div>
+        <p><span class="l-en">Set down several to dozens of items at once and still review each one before confirming — leave any out on the spot.</span></p>
+      </div>
+      <div class="scrolly__body">
+        <div class="scrolly__stage">
+          <div class="scrolly__meter"><span class="scrolly__count">STEP <b>01</b> / 04</span><span class="scrolly__bars"><i class="is-on"></i><i></i><i></i><i></i></span></div>
+          <div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view scrolly__view"><div class="scrolly__shot is-on" data-shot="0"><img class="l-en" src="img/station_ready-en.webp" width="1400" height="881" alt="Station start screen: a large prompt asks the user to place an employee ID card on the reader mat" loading="lazy" decoding="async"></div><div class="scrolly__shot" data-shot="1"><img class="l-en" src="img/station_review-en.webp" width="1400" height="1025" alt="Station screen with items on the mat: the total, split into borrow and return, with a line per item" loading="lazy" decoding="async"></div><div class="scrolly__shot" data-shot="2"><img class="l-en" src="img/station_confirm-en.webp" width="1400" height="881" alt="Station review screen: borrowing and returning in two tables, with the due date, the borrower and each item’s home location" loading="lazy" decoding="async"></div><div class="scrolly__shot" data-shot="3"><img class="l-en" src="img/station_done-en.webp" width="1400" height="881" alt="Station completion screen showing how many items were lent and returned, the due date, and where to put items back" loading="lazy" decoding="async"></div></div></div>
+        </div>
+        <ol class="scrolly__steps">
+        <li class="scrolly__step is-on" data-step="0">
+          <figure class="scrolly__fig"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-en" src="img/station_ready-en.webp" width="1400" height="881" alt="Station start screen: a large prompt asks the user to place an employee ID card on the reader mat" loading="lazy" decoding="async"></div></div></figure>
+          <div class="scrolly__text">
+            <p class="scrolly__no">STEP 1 · START</p>
+            <h4><span class="l-en">Place your card. The station knows who you are.</span></h4>
+            <p><span class="l-en">The start screen shows only the next step, in large type. Place an ID card on the reader mat and the system knows who is working — no login.</span></p>
+            <dl class="scrolly__spec"><div><dt><span class="l-en">Identity</span></dt><dd><span class="l-en">ID card on the mat — no login</span></dd></div><div><dt><span class="l-en">Language</span></dt><dd><span class="l-en">Japanese, English or Chinese, per card holder</span></dd></div><div><dt><span class="l-en">Text size</span></dt><dd><span class="l-en">Three sizes</span></dd></div></dl>
+          </div>
+        </li>
+        <li class="scrolly__step" data-step="1">
+          <figure class="scrolly__fig"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-en" src="img/station_review-en.webp" width="1400" height="1025" alt="Station screen with items on the mat: the total, split into borrow and return, with a line per item" loading="lazy" decoding="async"></div></div></figure>
+          <div class="scrolly__text">
+            <p class="scrolly__no">STEP 2 · CHECK</p>
+            <h4><span class="l-en">Read in bulk. Check one by one.</span></h4>
+            <p><span class="l-en">Items on the mat are read together by RFID and split automatically: borrowing in violet, returning in green. A sound plays while reading. Leave any item out on the spot.</span></p>
+            <dl class="scrolly__spec"><div><dt><span class="l-en">Reading</span></dt><dd><span class="l-en">RFID, in bulk</span></dd></div><div><dt><span class="l-en">Sorting</span></dt><dd><span class="l-en">Borrow and return, automatically</span></dd></div><div><dt><span class="l-en">Due date</span></dt><dd><span class="l-en">Chosen on the spot</span></dd></div><div><dt><span class="l-en">Not listed</span></dt><dd><span class="l-en">Add by QR code or control number</span></dd></div></dl>
+          </div>
+        </li>
+        <li class="scrolly__step" data-step="2">
+          <figure class="scrolly__fig"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-en" src="img/station_confirm-en.webp" width="1400" height="881" alt="Station review screen: borrowing and returning in two tables, with the due date, the borrower and each item’s home location" loading="lazy" decoding="async"></div></div></figure>
+          <div class="scrolly__text">
+            <p class="scrolly__no">STEP 3 · CONFIRM</p>
+            <h4><span class="l-en">Review the summary. Then confirm.</span></h4>
+            <p><span class="l-en">Press Next, and what you are borrowing and returning appears in two tables. Review the due date, borrower and home locations, then press Confirm to record it. Go back any time to make changes.</span></p>
+            <dl class="scrolly__spec"><div><dt><span class="l-en">Confirming</span></dt><dd><span class="l-en">Two steps: Next, then Confirm</span></dd></div><div><dt><span class="l-en">Borrower</span></dt><dd><span class="l-en">Can be changed to a colleague or an external party</span></dd></div><div><dt><span class="l-en">Shows</span></dt><dd><span class="l-en">Control number, product and home location for each item</span></dd></div></dl>
+          </div>
+        </li>
+        <li class="scrolly__step" data-step="3">
+          <figure class="scrolly__fig"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-en" src="img/station_done-en.webp" width="1400" height="881" alt="Station completion screen showing how many items were lent and returned, the due date, and where to put items back" loading="lazy" decoding="async"></div></div></figure>
+          <div class="scrolly__text">
+            <p class="scrolly__no">STEP 4 · DONE</p>
+            <h4><span class="l-en">Done — right down to where it goes.</span></h4>
+            <p><span class="l-en">On confirming, the screen shows what was lent and returned, with the due date — and tells you where each returned item goes back to. Every action is kept in the history; corrections are added rather than overwriting it.</span></p>
+            <dl class="scrolly__spec"><div><dt><span class="l-en">Shows</span></dt><dd><span class="l-en">Items lent and returned, due date</span></dd></div><div><dt><span class="l-en">Guides</span></dt><dd><span class="l-en">Where to put items back, and how many</span></dd></div><div><dt><span class="l-en">Records</span></dt><dd><span class="l-en">History kept even after corrections</span></dd></div></dl>
+          </div>
+        </li>
+        </ol>
+      </div>
+    </article>
+    <div class="rows">
+      <article class="row" id="console">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1366/1097"><img class="l-en" src="img/items-en.webp" width="1600" height="1285" alt="Admin console item list (tools) with control number, product and model, serial number, status, holder and due date, and location" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">02 ADMIN CONSOLE</p>
+          <h3><span class="l-en">Where it is, who has it — in a single line.</span></h3>
+          <p><span class="l-en">Items are listed by status — in use, available, missing, misplaced — with holder, due date, location and home location on one line.</span></p>
+          <ul class="ticks">
+            <li><span class="l-en">Filter by control-number or model prefix, status, location or inspection due date</span></li>
+            <li><span class="l-en">External loans to partners or media, tracked by recipient and due date</span></li>
+            <li><span class="l-en">Disposal and loss: the floor requests, an approver confirms</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="row" id="search">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/885"><img class="l-en" src="img/missing-en.webp" width="1600" height="1283" alt="List of missing items with search clues: where it was last seen, home location and last recorded place" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">03 SEARCH CLUES</p>
+          <h3><span class="l-en">Clues for finding missing items.</span></h3>
+          <p><span class="l-en">Each missing item shows where it was last seen, its home location and its last recorded place. When the clues point to the same area, it tells you to look there first — so even in a large facility you know where to start.</span></p>
+          <ul class="ticks">
+            <li><span class="l-en">Items read away from their home location are flagged as misplaced</span></li>
+            <li><span class="l-en">Passing a doorway reader is also kept as a clue</span></li>
+            <li><span class="l-en">Administrators are alerted to items whose tags may be failing</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="row" id="locations">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1366/1010"><img class="l-en" src="img/locations-en.webp" width="1600" height="1183" alt="Sites and locations tree: buildings, areas and shelves with counts of items, in use, missing and misplaced" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">04 LOCATIONS &amp; AREAS</p>
+          <h3><span class="l-en">Even in a large facility, narrow down where to look.</span></h3>
+          <p><span class="l-en">Mirror the real layout: buildings, areas and shelves under each site. Define areas, and you can narrow a missing item down to the area to search. Areas can be added later.</span></p>
+          <ul class="ticks">
+            <li><span class="l-en">Counts per building, area and shelf: items, in use, missing, misplaced</span></li>
+            <li><span class="l-en">View tools, jigs, lasts, equipment and more by asset group</span></li>
+            <li><span class="l-en">Print location labels for your shelves from the screen</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="row" id="record">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/680"><img class="l-en" src="img/detail-en.webp" width="1600" height="986" alt="Event history of one item: registration, lending, repair and return with time, resulting state and holder" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">05 RECORD &amp; CONNECT</p>
+          <h3><span class="l-en">Records that stay. Proactive alerts.</span></h3>
+          <p><span class="l-en">Every movement is recorded as an event: who, when, where and what. Mistakes are not deleted but corrected on top, so the full story can be traced later.</span></p>
+          <ul class="ticks">
+            <li><span class="l-en">Export history as GS1 EPCIS 2.0 (JSON-LD) or CSV for other systems</span></li>
+            <li><span class="l-en">Email reminders to the holder the day before the due date and when overdue, with a morning summary for administrators</span></li>
+            <li><span class="l-en">Loans and returns made while the network or power was down can be entered afterwards from your notes</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="row" id="stocktake">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1366/860"><img class="l-en" src="img/stocktake-en.webp" width="1600" height="1007" alt="Result of a closed stocktake: counts of items read, missing, found from elsewhere and moved, with the list of missing items" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">06 STOCKTAKE</p>
+          <h3><span class="l-en">Read. Close. The ledger is up to date.</span></h3>
+          <p><span class="l-en">Read each location with a handheld, check the result and close the stocktake. Items are sorted into read, missing and found from elsewhere. Those that should have been on the shelf but were not become “missing” and join the list to search for.</span></p>
+          <ul class="ticks">
+            <li><span class="l-en">Items lent or returned during the stocktake are listed separately, keeping the newer record</span></li>
+            <li><span class="l-en">Nothing changes in the ledger until you close; you can cancel at any time</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="row" id="reader">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/860"><img class="l-en" src="img/reader-en.webp" width="1600" height="1246" alt="Reader screen with a slider for each antenna’s transmit power and the state of each connection (IP addresses are documentation examples)" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">07 READER</p>
+          <h3><span class="l-en">Adjust the reader from the same console.</span></h3>
+          <p><span class="l-en">Change the transmit power of the station reader (Impinj R700) antenna by antenna from Niji AMS. Whether you need a wider reading range or are picking up items nearby, there is no need to open the reader’s own settings.</span></p>
+          <ul class="ticks">
+            <li><span class="l-en">Check reader activity and connection status in one place</span></li>
+            <li><span class="l-en">The same adjustment is available from the station’s settings</span></li>
+            <li><span class="l-en">Uses a connector program installed on the station PC</span></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--mist" id="insights">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Insights</p>
+        <h2 class="ttl"><span class="l-en">Do you have enough? Is anything sitting idle? Decide with data.</span></h2>
+      </div>
+      <div>
+        <p class="lead"><span class="l-en">What needs action now. Loans, returns, overdue and missing over time. Utilisation by asset group, most-used and idle items, busy days and hours, and confirmed losses. Filter by period, site and asset group, and click a number or chart to open the list behind it.</span></p>
+      </div>
+    </div>
+    <div class="wide-shot"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view scroll" tabindex="0" role="region" aria-labelledby="kpiCap"><img class="l-en" src="img/kpi-en.webp" width="1600" height="7650" alt="The whole dashboard: what needs attention now, key figures, current status by asset group, usage, impact and recent events (fictional data)" loading="lazy" decoding="async"></div><p class="scroll-hint" aria-hidden="true"><span class="l-en">Scroll to see the whole dashboard</span></p></div><span id="kpiCap" class="sr-only"><span class="l-en">The whole dashboard. Scroll inside the frame to see it all</span></span></div>
+    <div class="pillars">
+      <div class="pillar"><p class="no">FLOOR MANAGER</p><h3><span class="l-en">Floor managers</span></h3><p><span class="l-en">Start each day with what needs action: overdue loans, suspected tag damage, readers that have stopped responding.</span></p></div>
+      <div class="pillar"><p class="no">DEPARTMENT HEAD</p><h3><span class="l-en">Department heads</span></h3><p><span class="l-en">Use utilisation and idle items to decide what to add, move or retire.</span></p></div>
+      <div class="pillar"><p class="no">APPROVER</p><h3><span class="l-en">Approvers</span></h3><p><span class="l-en">Clear pending disposal and loss confirmations, oldest first.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="handheld">
+  <div class="wrap">
+    <div class="rows">
+      <article class="row">
+        <div class="row__media"><div class="hh-seq"><div class="hh-phone"><div class="hh-frames"><div class="hh-frame" style="--i:0"><img class="l-en" src="img/hh_where-en.webp" width="720" height="1440" alt="Handheld search: for the chosen item, where to look — last seen, holder and home location — in order" loading="lazy" decoding="async"></div><div class="hh-frame" style="--i:1"><img class="l-en" src="img/hh_far-en.webp" width="720" height="1440" alt="Handheld search screen: still far, the closeness reading is low" loading="lazy" decoding="async"></div><div class="hh-frame" style="--i:2"><img class="l-en" src="img/hh_near-en.webp" width="720" height="1440" alt="Handheld search screen: getting close, the closeness reading rises" loading="lazy" decoding="async"></div><div class="hh-frame" style="--i:3"><img class="l-en" src="img/hh_found-en.webp" width="720" height="1440" alt="Handheld search screen: right in front of you — “This is the one”" loading="lazy" decoding="async"></div></div></div><ol class="hh-steps"><li style="--i:0"><b>01</b><span class="l-en">Where to look</span></li><li style="--i:1"><b>02</b><span class="l-en">Still far</span></li><li style="--i:2"><b>03</b><span class="l-en">Getting close</span></li><li style="--i:3"><b>04</b><span class="l-en">This is the one</span></li></ol></div>
+        </div>
+        <div class="row__text">
+          <p class="eyebrow">Handheld</p>
+          <h3><span class="l-en">The closer you get, the stronger the signal.</span></h3>
+          <p><span class="l-en">Pick a location and take stock with a handheld reader. Anything not read goes straight to search, where signal strength helps you track it down — even when it has been left somewhere in the workshop.</span></p>
+          <ul class="ticks">
+            <li><span class="l-en">Each item counts once however often it is read, so teams can split the work</span></li>
+            <li><span class="l-en">On a registered device, sign in by reading your ID card, and hand over to the next person on the spot</span></li>
+            <li><span class="l-en">Read a whole shelf and register its location in one go</span></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--stone" id="targets">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">What it manages</p>
+        <h2 class="ttl"><span class="l-en">Same borrow and return. Different rules for each kind of asset.</span></h2>
+      </div>
+      <p class="lead"><span class="l-en">One platform, with templates for each kind of asset: some are tracked by return date, some are only counted, some are lent outside the company. Each item type sets its own states, deadlines and alerts.</span></p>
+    </div>
+    <div class="plans">
+      <div class="plan"><p class="k">01 TOOLS</p><h3><span class="l-en">Tools</span></h3><p><span class="l-en">Hand and power tools. With same-day loans, tools still out after closing time are shown at the station and emailed to administrators.</span></p><dl><dt><span class="l-en">Deadline</span></dt><dd><span class="l-en">Closing time on the same day</span></dd></dl></div>
+      <div class="plan"><p class="k">02 JIGS &amp; GAUGES</p><h3><span class="l-en">Jigs &amp; gauges</span></h3><p><span class="l-en">Product-specific jigs and gauges. Each has its own inspection or calibration due date, with notice to administrators 30 and 7 days ahead. Items past the date cannot be borrowed.</span></p><dl><dt><span class="l-en">Deadline</span></dt><dd><span class="l-en">Return date + inspection due date</span></dd></dl></div>
+      <div class="plan"><p class="k">03 LASTS</p><h3><span class="l-en">Shoe lasts</span></h3><p><span class="l-en">The forms shoes are built on. Sorted by model, left/right and size, filtered by model prefix, and used in the workshop for days or weeks during production.</span></p><dl><dt><span class="l-en">Deadline</span></dt><dd><span class="l-en">Return date</span></dd></dl></div>
+      <div class="plan"><p class="k">04 EQUIPMENT</p><h3><span class="l-en">Equipment</span></h3><p><span class="l-en">Register installed equipment as not for lending. RFID makes periodic stocktakes quicker, and inspection due dates can be tracked too.</span></p><dl><dt><span class="l-en">Deadline</span></dt><dd><span class="l-en">Inspection due date, if set</span></dd></dl></div>
+      <div class="plan"><p class="k">05 UNIFORMS</p><h3><span class="l-en">Uniforms</span></h3><p><span class="l-en">Uniforms stay with a person, leave temporarily for laundry and are eventually collected and disposed of. We are now shaping a template that links issue to proof of disposal in one continuous record.</span></p><dl><dt><span class="l-en">Deadline</span></dt><dd><span class="l-en">On leaving, transfer or exchange</span></dd></dl></div>
+      <div class="plan"><p class="k">06 SAMPLES</p><h3><span class="l-en">Samples lent externally</span></h3><p><span class="l-en">Lend new-product samples to media and partners, with reminders before and after the due date.</span></p><dl><dt><span class="l-en">Deadline</span></dt><dd><span class="l-en">Return date (external)</span></dd></dl></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="hardware">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Hardware</p>
+        <h2 class="ttl"><span class="l-en">Place, carry, pass through — a reader for every scene.</span></h2>
+      </div>
+      <p class="lead"><span class="l-en">An Impinj R700 reader and a Times-7 antenna for the station; handheld readers for stocktaking and search, combined to suit each site.</span></p>
+    </div>
+    <div class="device stationkit">
+      <figure class="kitpair">
+        <div class="kitpair__item kitpair__item--ant"><img src="img/device-times7-a1130.webp" width="900" height="877" loading="lazy" decoding="async" alt="Times-7 A1130 near-field antenna (image courtesy of Times-7 Research Ltd.)"><span class="kitpair__label">Times-7 A1130<small><span class="l-en">Near-field antenna</span></small></span></div>
+        <svg class="kitpair__cable" viewBox="0 0 120 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 20C34 2 86 38 118 20" stroke-dasharray="4 4" stroke-width="2"/><circle cx="2" cy="20" r="2.5" fill="currentColor"/><circle cx="118" cy="20" r="2.5" fill="currentColor"/></svg>
+        <div class="kitpair__item kitpair__item--rdr"><img src="img/device-impinj-r700.webp" width="360" height="337" loading="lazy" decoding="async" alt="Impinj R700 fixed RFID reader (image courtesy of Impinj, Inc.)"><span class="kitpair__label">Impinj R700<small><span class="l-en">RFID reader</span></small></span></div>
+      </figure>
+      <div class="txt">
+        <p class="eyebrow">Station kit</p>
+        <h3><span class="l-en">Built on the Impinj R700 and a Times-7 antenna</span></h3>
+        <p><span class="l-en">The station pairs the Impinj R700 fixed RFID reader with the Times-7 A1130 near-field antenna. The antenna serves as the reader mat, reading the items set on it in one go. Power and data run over a single LAN cable (PoE).</span></p>
+        <p class="credit"><span class="l-en">Images courtesy of Impinj, Inc. (R700) and Times-7 Research Ltd. (A1130)</span></p>
+      </div>
+    </div>
+    <div class="device handkit">
+      <figure><img class="l-en" src="img/devices_handheld_en.webp" width="1560" height="1200" loading="lazy" decoding="async" alt="Handheld RFID reader (DENSO WAVE SP2) and the Android device mounted on it (Bluebird HF550X), showing Niji AMS Scan’s search screen (fictional demo data)"></figure>
+      <div class="txt">
+        <p class="eyebrow">Handheld kit</p>
+        <h3><span class="l-en">A DENSO WAVE SP2 with an Android device on top</span></h3>
+        <p><span class="l-en">Stocktakes and searches use the SP2 handheld RFID reader with an Android device on top (such as the Bluebird HF550X), running the Niji AMS Scan app. The proximity gauge and sound grow stronger as you get closer to the item.</span></p>
+        <p class="credit"><span class="l-en">Images: official images from DENSO WAVE INCORPORATED (SP2) and Bluebird Inc. (HF550X), with the Niji AMS Scan screen placed on the display</span></p>
+      </div>
+    </div>
+    <div class="kit">
+      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-reader"/></svg><h3><span class="l-en">Fixed reader &amp; antenna</span></h3><p><span class="l-en">Impinj R700 and a Times-7 antenna. Used as the station mat or installed at a doorway, reading items placed on it or passing through in bulk.</span></p><span class="model">STATION / GATE</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-scanner"/></svg><h3><span class="l-en">Handheld reader</span></h3><p><span class="l-en">Used with an Android device mounted on top, for stocktaking, search and registering items at the shelf.</span></p><span class="model">HANDHELD</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-qr"/></svg><h3><span class="l-en">RFID tags with QR codes</span></h3><p><span class="l-en">If a tag won’t read, add the item by its printed QR code and carry on borrowing or returning.</span></p><span class="model">TAG</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-card"/></svg><h3><span class="l-en">Your existing ID cards</span></h3><p><span class="l-en">Register a compatible card with a tap, and it identifies the holder at the station.</span></p><span class="model">ID CARD</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--night" id="trust">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Trust</p>
+        <h2 class="ttl"><span class="l-en">Strong protection. Light on the floor.</span></h2>
+      </div>
+      <p class="lead"><span class="l-en">Security that gets in the way stops tools being used. We verify where it matters — once — and keep everyday operation light.</span></p>
+    </div>
+    <div class="steps steps--3">
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-lock"/></svg><p class="no">01</p><h3><span class="l-en">Two-factor sign-in</span></h3><p><span class="l-en">A password plus a six-digit code from an authenticator app.</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-split"/></svg><p class="no">02</p><h3><span class="l-en">Separated by company</span></h3><p><span class="l-en">The system is designed so that no company can view or change another company’s data.</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-key"/></svg><p class="no">03</p><h3><span class="l-en">Revoke devices &amp; sessions</span></h3><p><span class="l-en">Reissue station access keys and force sign-out of active sessions from the console.</span></p></div>
+    </div>
+    <div class="steps steps--3" style="border-top:1px solid var(--on-night-line)">
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-card"/></svg><p class="no">04</p><h3><span class="l-en">Card numbers not stored in plain text</span></h3><p><span class="l-en">Only a hash used for matching and the last few characters are kept.</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-roles"/></svg><p class="no">05</p><h3><span class="l-en">Role-based access</span></h3><p><span class="l-en">Admin, staff, approver and view-only. Only approvers can confirm disposal.</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-globe"/></svg><p class="no">06</p><h3><span class="l-en">Japanese, English &amp; Chinese</span></h3><p><span class="l-en">Each person picks their language, so overseas sites run on the same system.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="evolution">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">What’s next</p>
+        <h2 class="ttl"><span class="l-en">Niji AMS keeps evolving.</span></h2>
+      </div>
+      <p class="lead"><span class="l-en">Driven by feedback from the floor, we have rebuilt the console and station and are extending into locations and areas, dashboards and handhelds. What we build next is chosen from the floor, too.</span></p>
+    </div>
+    <div class="steps">
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-voice"/></svg><p class="no">01 · LISTEN</p><h3><span class="l-en">Listen</span></h3><p><span class="l-en">We pick up the everyday remarks of the people who use, manage and approve.</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-filter"/></svg><p class="no">02 · SELECT</p><h3><span class="l-en">Select</span></h3><p><span class="l-en">We weigh each by situation, volume, standards requirements and security impact, and start with what helps the most people.</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-blocks"/></svg><p class="no">03 · BUILD</p><h3><span class="l-en">Build small</span></h3><p><span class="l-en">We build it small enough to try right away, and check it on the floor before rolling it out.</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-send"/></svg><p class="no">04 · DELIVER</p><h3><span class="l-en">Deliver</span></h3><p><span class="l-en">Each new feature reaches every company using Niji AMS.</span></p></div>
+    </div>
+
+    <div class="voices-head">
+      <div>
+        <p class="eyebrow">Voices from the floor</p>
+        <h3><span class="l-en">Suppose we hear this from the floor.</span></h3>
+      </div>
+      <p><span class="l-en">Here are “wouldn’t it be nice if…” remarks we often hear on the floor, and how Niji AMS might answer them. Each voice goes through the steps above before it becomes a feature. Those already built are marked “Available now”.</span></p>
+    </div>
+    <div class="voices">
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-cal"/></svg><span><span class="l-en">Floor lead</span></span></p>
+        <blockquote><span class="l-en">“If the next person could book it, we’d stop fighting over it.”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-en">How we might answer</span></b><span class="l-en">Reserve the day you need it, with an approval step where required — and see availability at the station and in the console.</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-handoff"/></svg><span><span class="l-en">Foreman</span></span></p>
+        <blockquote><span class="l-en">“The person next to me just carries on using what I checked out.”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-en">How we might answer</span></b><span class="l-en">Record a hand-over to the next person on the spot, with no need to return it first — the change of holder stays in the history.</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-box"/></svg><span><span class="l-en">Maintenance & assembly</span></span></p>
+        <blockquote><span class="l-en">“We lend it as a set, and it comes back one piece short.”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-en">Available now</span></b><span class="l-en">A carry case and its contents are recorded together. If anything is missing on return, the station shows how many items have not come back.</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-camera"/></svg><span><span class="l-en">Operator</span></span></p>
+        <blockquote><span class="l-en">“So many items look alike — the number alone isn’t enough.”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-en">How we might answer</span></b><span class="l-en">Product photos can already be registered and appear in the station’s list. Next, we are considering a photo for each item, and photos of scratches or dirt on return.</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-bell"/></svg><span><span class="l-en">Floor manager</span></span></p>
+        <blockquote><span class="l-en">“Send alerts to the chat we already live in.”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-en">How we might answer</span></b><span class="l-en">Overdue items, misplacements and reader issues go to your team chat as well as email.</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-globe"/></svg><span><span class="l-en">Overseas site manager</span></span></p>
+        <blockquote><span class="l-en">“At our overseas plants, people want the screens in their own language.”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-en">How we might answer</span></b><span class="l-en">Add the languages each site uses, on top of Japanese, English and Chinese.</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-gauge"/></svg><span><span class="l-en">Quality assurance</span></span></p>
+        <blockquote><span class="l-en">“Tell me before a gauge’s calibration runs out.”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-en">Available now</span></b><span class="l-en">Each item has its own inspection or calibration due date, and administrators are emailed 30 and 7 days ahead. Items past the date cannot be borrowed, and results and certificates (PDF) stay in the history.</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-cycle"/></svg><span><span class="l-en">Maintenance engineering</span></span></p>
+        <blockquote><span class="l-en">“We count uses by hand and miss the time to replace.”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-en">Available now</span></b><span class="l-en">Set a replacement threshold by number of loans for each item type. Items over it are listed, along with the number likely to need replacing next term and a budget estimate.</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-who"/></svg><span><span class="l-en">HR & general affairs</span></span></p>
+        <blockquote><span class="l-en">“When someone leaves, I need a list of everything they still hold.”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-en">How we might answer</span></b><span class="l-en">Tie each person’s current holdings to their leaving or transfer date, and keep reminding until everything is back.</span></p></div>
+      </article>
+    </div>
+
+    <div class="now">
+      <div>
+        <p class="k"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-shirt"/></svg><span>NOW SHAPING · <span class="l-en">Taking shape now</span></span></p>
+        <blockquote><span class="l-en">“We want to follow uniforms the same way — from issue to collection.”</span></blockquote>
+      </div>
+      <div>
+        <p><span class="l-en">A template for items that stay with a person, leave temporarily for laundry and are eventually collected and disposed of — issue, exchange, laundry, collection and proof of disposal in one continuous record.</span></p>
+        
+      </div>
+    </div>
+
+    <div class="invite">
+      <div>
+        <h3><span class="l-en">Tell us what would help on your floor.</span></h3>
+        <p class="small"><span class="l-en">The voices above are examples based on issues we often hear. Whether, when and how each is built is decided after we verify it.</span></p>
+      </div>
+      <a class="btn" href="../../contact.html?topic=inventory"><span class="l-en">Share your floor’s needs</span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--mist" id="faq">
+  <div class="wrap">
+    <p class="eyebrow">FAQ</p>
+    <h2 class="ttl"><span class="l-en">Frequently asked questions</span></h2>
+    <div class="faq">
+      <details><summary><span class="q">Q1</span><span><span class="l-en">Do people on the floor need to sign in?</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-en">No passwords needed. At the station, placing an ID card is enough to record who did what, and registered handhelds also work with an ID card. Passwords and an authenticator app are used for the admin console and for registering a handheld device.</span></p></div></details>
+      <details><summary><span class="q">Q2</span><span><span class="l-en">Can overseas sites use it?</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-en">Screens are available in Japanese, English and Simplified Chinese, and each person chooses their language. The station switches to the language of the card holder.</span></p></div></details>
+      <details><summary><span class="q">Q3</span><span><span class="l-en">What happens if a tag breaks?</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-en">At the station, add the item by its printed QR code or control number and borrow or return as usual. Administrators are alerted to suspected tag failures, and a replacement tag continues the same item’s history.</span></p></div></details>
+      <details><summary><span class="q">Q4</span><span><span class="l-en">Which readers does it use?</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-en">The station uses the Impinj R700 reader with the Times-7 A1130 near-field antenna, and stocktaking and search use the DENSO WAVE SP2 handheld reader with an Android device on top (such as the Bluebird HF550X). Please contact us about other models.</span></p></div></details>
+      <details><summary><span class="q">Q5</span><span><span class="l-en">What if the network or power goes down?</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-en">The station shows that it is offline and resumes automatically once it reconnects. Keep a note of loans and returns in the meantime and enter them later in the admin console. The history keeps both the actual time and the time of entry.</span></p></div></details>
+      <details><summary><span class="q">Q6</span><span><span class="l-en">Can we start small?</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-en">Yes. Start with one storage location and one asset group, then expand across sites and asset types. Areas are optional and can be added later.</span></p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--night cta" id="contact">
+  <div class="wrap">
+    <p class="eyebrow" style="justify-content:center">Contact</p>
+    <h2 class="ttl"><span class="l-en">Start with a single storage location.</span></h2>
+    <p class="lead"><span class="l-en">Tell us what you manage and where, and we'll work out where to begin together — with the real screens in front of us.</span></p>
+    <div class="btns">
+      <a class="btn" href="../../contact.html?topic=inventory"><span class="l-en">Talk to us</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--ghost" href="../../contact.html?type=doc&amp;topic=inventory"><span class="l-en">Request information</span></a>
+    </div>
+    <p class="small l-nj"><span class="l-en">Our contact form is in Japanese, but you're welcome to write in English.</span></p>
+  </div>
+</section>
+
+<div class="wrap notes">
+  
+  <ul class="l-en">
+    <li>All screens on this page show fictional data.</li>
+    <li>Reader, antenna and device images: official images from Impinj, Inc. (R700), Times-7 Research Ltd. (A1130), DENSO WAVE INCORPORATED (SP2) and Bluebird Inc. (HF550X), with backgrounds removed and the Niji AMS Scan screen placed on the HF550X display.</li>
+    <li>The photos in “Two ways to use” are illustrative scenes. The screens in them are the real interface showing fictional data.</li>
+    <li>Features, screens and specifications are subject to change without notice.</li>
+    <li>Product and company names are trademarks or registered trademarks of their respective owners. See also <a class="tlink" href="../trademarks/en.html">Trademarks</a>.</li>
+  </ul>
+  
+</div>
+
+</main>
+
+<footer id="njFoot">
+  <div class="rb"></div>
+  <div class="in">
+    <div>
+      <img src="../../assets/img/logo-niji.png" alt="Niji" width="52" height="33">
+      <p>Making the Invisible, Visible.<br><span class="l-en">Turning information from the field into a foundation for the business.</span></p>
+      <p><span class="l-en">H1O Hamamatsucho 818, 1-2-14 Shibadaimon,<br>Minato-ku, Tokyo 105-0012, Japan</span></p>
+    </div>
+    <div class="navs">
+      <nav aria-label="Sitemap">
+        <a href="../../#services">Service</a>
+        <a href="../../#solutions">Solutions</a>
+        <a href="../../#products">Products</a>
+        <a href="../../#fields">Fields</a>
+        <a href="../../#approach">Approach</a>
+        <a href="../../#news">News</a>
+      </nav>
+      <nav aria-label="Company">
+        <a href="../../company.html">Company</a>
+        <a href="../../contact.html">Contact</a>
+        <a href="../../contact.html?type=doc"><span class="l-en">Request information</span></a>
+        <a href="../../privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </div>
+  <div class="base"><span>© 2026 株式会社虹 / Niji Inc.</span></div>
+</footer>
+
+<script>
+/* 機能の節のステーション: スクロールで STEP の画面を切り替える（このページだけ） */
+(function () {
+  var root = document.getElementById('station');
+  if (!root || !('IntersectionObserver' in window)) return;
+  var steps = root.querySelectorAll('.scrolly__step');
+  var shots = root.querySelectorAll('.scrolly__shot');
+  var bars = root.querySelectorAll('.scrolly__bars i');
+  var num = root.querySelector('.scrolly__count b');
+  function set(n) {
+    for (var i = 0; i < steps.length; i++) {
+      steps[i].classList.toggle('is-on', i === n);
+      if (shots[i]) shots[i].classList.toggle('is-on', i === n);
+      if (bars[i]) bars[i].classList.toggle('is-on', i <= n);
+    }
+    if (num) num.textContent = '0' + (n + 1);
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) set(+e.target.getAttribute('data-step')); });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  for (var i = 0; i < steps.length; i++) io.observe(steps[i]);
+})();
+</script>
+</body>
+</html>

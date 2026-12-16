@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="zh-Hans" data-ui-lang="zh" data-lang-fixed>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<script>(function(){var d=document.documentElement;d.className+=' js';try{var q=new URLSearchParams(location.search).get('lang'),p={"ja":"./","en":"en.html","zh":"zh.html"};if(p[q]&&q!==d.getAttribute('data-ui-lang'))location.replace(p[q]+location.hash)}catch(e){}})();</script>
+<title>Niji AMS｜随时掌握资产在哪里、在谁手中的 RFID 资产管理｜株式会社虹（Niji Inc.）</title>
+<meta name="description" content="Niji AMS 按基地和存放位置管理贴有 RFID 标签的工具、治具、鞋楦等资产。放上员工卡即可借还，用手持终端盘点与查找，在管理后台掌握当前状态与流转。">
+<meta property="og:title" content="Niji AMS｜随时掌握资产在哪里、在谁手中的 RFID 资产管理｜株式会社虹（Niji Inc.）">
+<meta property="og:description" content="Niji AMS 按基地和存放位置管理贴有 RFID 标签的工具、治具、鞋楦等资产。放上员工卡即可借还，用手持终端盘点与查找，在管理后台掌握当前状态与流转。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:site_name" content="株式会社虹（Niji Inc.）">
+<meta property="og:url" content="https://niji-global.com/products/niji-ams/zh.html">
+<meta property="og:image" content="https://niji-global.com/products/niji-ams/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://niji-global.com/products/niji-ams/zh.html">
+<link rel="alternate" hreflang="ja" href="https://niji-global.com/products/niji-ams/">
+<link rel="alternate" hreflang="en" href="https://niji-global.com/products/niji-ams/en.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://niji-global.com/products/niji-ams/zh.html">
+<link rel="alternate" hreflang="x-default" href="https://niji-global.com/products/niji-ams/">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Figtree:ital,wght@1,800&display=swap">
+<link rel="stylesheet" href="../../assets/css/products.css">
+<style>
+  /* Niji AMS の製品の色＝虹の藍（--s6） */
+  :root{ --pc:#4A50A0; --pc-text:#4A50A0; --pc-on-night:#B9BEF2 }
+  /* 製品の字のロゴ（製品の画面と同じ太い斜体） */
+  .pbar .pname img{ height:22px }
+  .pwm{ font:italic 800 19px/1 "Figtree",var(--sans); letter-spacing:-.01em; color:var(--ink) }
+  @media (max-width:560px){ .pwm{ font-size:17px } }
+  /* 画面の写しを置く面 */
+  .hero__media.screen{ display:flex; align-items:center; justify-content:flex-start; padding:56px 0 56px 6%; background:linear-gradient(160deg,#16294A,#1C3560) }
+  .hero__media.screen::after{ display:none }
+  .hero__media.screen .browser{ max-width:none; width:118%; flex:none }
+  @media (max-width:900px){ .hero__media.screen{ height:auto; padding:0 0 44px var(--pad) } .hero__media.screen .browser{ width:140% } }
+  .browser{ position:relative }
+  .row__media.screen{ background:var(--stone) }
+  .row__media.screen .browser{ max-width:none }
+  .voices-head{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:72px; align-items:end; margin:104px 0 36px }
+  .voices-head h3{ font-family:var(--serif); font-weight:600; font-size:clamp(24px,2.4vw,32px); line-height:1.6; letter-spacing:.04em; margin:12px 0 0 }
+  html[data-ui-lang="en"] .voices-head h3{ letter-spacing:.005em; line-height:1.35 }
+  .voices-head p{ font-size:14.5px; line-height:2; color:var(--body); margin:0 }
+  .voices{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid var(--line-2) }
+  .voice{ padding:34px 32px 38px 0; border-bottom:1px solid var(--line-2); display:flex; flex-direction:column }
+  .voice + .voice{ padding-left:32px; border-left:1px solid var(--line) }
+  .voice:nth-child(3n+1){ padding-left:0; border-left:0 }
+  .voice .who{ display:flex; align-items:center; gap:10px; margin:0; font:500 11px/1.6 var(--mono); letter-spacing:.14em; color:var(--pc-text) }
+  .voice .who svg{ width:22px; height:22px; flex:none }
+  .voice .who span span{ font-family:inherit }
+  .voice blockquote{ margin:20px 0 24px; font-family:var(--serif); font-weight:600; font-size:20px; line-height:1.8; letter-spacing:.03em; color:var(--ink); text-indent:-.5em }
+  html[data-ui-lang="en"] .voice blockquote{ text-indent:-.4em; letter-spacing:0; line-height:1.55; font-size:19px }
+  .voice .ans{ display:grid; grid-template-columns:20px 1fr; gap:10px; align-items:start; font-size:13.5px; line-height:1.9; color:var(--body) }
+  .voice .ans svg{ width:18px; height:18px; color:var(--pc-text); margin-top:4px }
+  .voice .ans b{ display:block; font:500 10.5px/1.6 var(--mono); letter-spacing:.16em; color:var(--sub) }
+  .now{ margin-top:56px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:48px; align-items:center; background:var(--pc-soft); border-left:2px solid var(--pc); padding:36px 44px }
+  .now .k{ display:flex; align-items:center; gap:10px; margin:0; font:500 11px/1.6 var(--mono); letter-spacing:.16em; color:var(--pc-text) }
+  .now .k svg{ width:22px; height:22px }
+  .now blockquote{ margin:14px 0 0; font-family:var(--serif); font-weight:600; font-size:22px; line-height:1.75; letter-spacing:.03em; color:var(--ink); text-indent:-.5em }
+  html[data-ui-lang="en"] .now blockquote{ text-indent:-.4em; letter-spacing:0; line-height:1.5 }
+  .now p{ margin:0 0 14px; font-size:14px; line-height:2; color:var(--body) }
+  .invite{ margin-top:88px; padding-top:48px; border-top:1px solid var(--line-2); display:flex; flex-wrap:wrap; gap:28px 48px; align-items:center; justify-content:space-between }
+  .invite h3{ margin:0; font-family:var(--serif); font-weight:600; font-size:clamp(22px,2.2vw,28px); line-height:1.6; letter-spacing:.04em }
+  html[data-ui-lang="en"] .invite h3{ letter-spacing:.005em; line-height:1.35 }
+  .invite .small{ margin:10px 0 0; font-size:12.5px; line-height:1.9; color:var(--sub); max-width:46em }
+  @media (max-width:1080px){ .voices{ grid-template-columns:1fr 1fr } .voice:nth-child(3n+1){ padding-left:32px; border-left:1px solid var(--line) } .voice:nth-child(2n+1){ padding-left:0; border-left:0 } }
+  @media (max-width:900px){ .voices-head, .now{ grid-template-columns:1fr; gap:18px } .voices-head{ margin-top:72px } .now{ padding:28px 24px } }
+  @media (max-width:620px){ .voices{ grid-template-columns:1fr } .voice, .voice + .voice, .voice:nth-child(n){ padding:28px 0 30px; border-left:0 } }
+  .stationkit{ margin:56px 0 48px }
+  @media (min-width:821px){ .stationkit{ grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr) } }
+  .kitpair{ display:flex !important; align-items:flex-end; justify-content:center; gap:8px; padding:44px 36px 30px !important }
+  .kitpair__item{ display:flex; flex-direction:column; align-items:center; gap:14px; min-width:0 }
+  .kitpair__item img{ height:auto !important; max-height:none !important; filter:drop-shadow(0 14px 18px rgba(16,32,64,.16)) }
+  .kitpair__item--ant{ flex:0 1 52% } .kitpair__item--ant img{ width:100% }
+  .kitpair__item--rdr{ flex:0 1 34% } .kitpair__item--rdr img{ width:100% }
+  .kitpair__cable{ flex:0 0 auto; width:64px; align-self:center; color:#6E7A8A; margin-bottom:34px }
+  .kitpair__label{ font:500 11px/1.5 var(--mono); letter-spacing:.12em; color:var(--ink); text-align:center }
+  .kitpair__label small{ display:block; font:400 11.5px/1.6 var(--sans); letter-spacing:.04em; color:var(--sub) }
+  .stationkit + .kit, .handkit + .kit{ margin-top:0 }
+  .stationkit + .handkit{ margin:0 0 48px }
+  @media (min-width:821px){ .handkit{ grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr) } }
+  .handkit figure{ padding:30px 36px 26px }
+  .handkit figure img{ width:100%; max-width:440px; height:auto; max-height:none }
+  @media (max-width:820px){ .kitpair{ padding:30px 18px 22px !important } .kitpair__cable{ width:36px } }
+  .hh-seq{ display:flex; flex-direction:column; align-items:center; gap:26px; width:100% }
+  .hh-phone{ width:min(260px, 68%); border:9px solid #1E2733; border-radius:30px; overflow:hidden; background:#fff; box-shadow:var(--shadow) }
+  .hh-frames{ position:relative; aspect-ratio:1/2 }
+  .hh-frame{ position:absolute; inset:0; opacity:0; animation:hhFrame 10s infinite both; animation-delay:calc(var(--i) * 2.5s - 10s) }
+  .hh-frame img{ width:100%; height:100%; object-fit:cover; object-position:0 0; display:block }
+  @keyframes hhFrame{ 0%{ opacity:1 } 23%{ opacity:1 } 26%{ opacity:0 } 97%{ opacity:0 } 100%{ opacity:1 } }
+  .hh-steps{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; width:min(440px,100%) }
+  .hh-steps li{ border-top:2px solid var(--line-2); padding-top:8px; font-size:12.5px; line-height:1.6; color:var(--sub); animation:hhStep 10s infinite both; animation-delay:calc(var(--i) * 2.5s - 10s) }
+  .hh-steps b{ display:block; font:500 10.5px/1.6 var(--mono); letter-spacing:.14em }
+  @keyframes hhStep{ 0%, 23%{ color:var(--ink); border-top-color:var(--pc) } 26%, 97%{ color:var(--sub); border-top-color:var(--line-2) } 100%{ color:var(--ink); border-top-color:var(--pc) } }
+  @media (prefers-reduced-motion:reduce){
+    .hh-phone{ width:100%; border:0; border-radius:0; box-shadow:none; background:transparent }
+    .hh-frames{ aspect-ratio:auto; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px }
+    .hh-frame{ position:static; opacity:1; animation:none; border:6px solid #1E2733; border-radius:18px; overflow:hidden; aspect-ratio:1/2 }
+    .hh-steps li{ animation:none }
+  }
+  .hh-illust{ width:100%; max-width:380px; color:#55657A }
+  .hh-illust .faint{ stroke:#AEB9C6 }
+  .hh-illust .hit{ stroke:var(--pc); fill:var(--pc-soft); stroke-width:2 }
+  .hh-illust .hit-tag, .hh-illust .soft{ stroke:var(--pc); fill:var(--pc-soft) }
+  .wrap.notes{ padding-left:var(--pad); padding-right:var(--pad) }
+  .scrolly{ border-top:1px solid var(--line-2); padding:64px 0 24px }
+  .scrolly__intro{ display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:72px; align-items:end }
+  .scrolly .no{ font:500 12px/1 var(--mono); letter-spacing:.18em; color:var(--pc-text); display:flex; gap:12px; align-items:center; margin:0 }
+  .scrolly .no::after{ content:""; width:28px; height:1px; background:currentColor }
+  .scrolly h3{ font-family:var(--serif); font-weight:600; font-size:clamp(24px,2.3vw,32px); line-height:1.6; letter-spacing:.04em; margin:18px 0 0 }
+  html[data-ui-lang="en"] .scrolly h3{ letter-spacing:.005em; line-height:1.35 }
+  .scrolly__intro > p{ font-size:15px; line-height:2.05; color:var(--body); margin:0 }
+  .scrolly__stage{ display:none }
+  .scrolly__steps{ list-style:none; margin:48px 0 0; padding:0 }
+  .scrolly__step{ display:grid; gap:24px; padding:36px 0; border-top:1px solid var(--line) }
+  .scrolly__fig{ margin:0 }
+  .scrolly__fig .browser{ max-width:none }
+  .scrolly__fig .view{ aspect-ratio:auto }
+  .scrolly__fig .view img{ height:auto }
+  .scrolly__no{ margin:0; font:500 11px/1.6 var(--mono); letter-spacing:.18em; color:var(--pc-text) }
+  .scrolly__text h4{ margin:12px 0 14px; font-family:var(--serif); font-weight:600; font-size:clamp(22px,2.4vw,30px); line-height:1.55; letter-spacing:.04em; color:var(--ink) }
+  html[data-ui-lang="en"] .scrolly__text h4{ letter-spacing:.005em; line-height:1.3 }
+  .scrolly__text > p{ margin:0; font-size:15px; line-height:2.05; color:var(--body) }
+  .scrolly__spec{ margin:22px 0 0; border-top:1px solid var(--line-2) }
+  .scrolly__spec > div{ display:grid; grid-template-columns:7em 1fr; gap:16px; padding:11px 0; border-bottom:1px solid var(--line) }
+  html[data-ui-lang="en"] .scrolly__spec > div{ grid-template-columns:6.5em 1fr }
+  .scrolly__spec dt{ font:500 11px/1.9 var(--mono); letter-spacing:.12em; color:var(--sub) }
+  .scrolly__spec dd{ margin:0; font-size:14px; line-height:1.8; color:var(--ink) }
+  @media (min-width:981px){
+    html.js .scrolly__body{ display:grid; grid-template-columns:minmax(0,1.42fr) minmax(0,.58fr); gap:52px; margin-top:56px; align-items:start }
+    html.js .scrolly__stage{ display:block; position:sticky; top:calc(60px + max(24px, (100vh - 60px - 640px) / 2)) }
+    html.js .scrolly__stage .browser{ max-width:none }
+    html.js .scrolly__steps{ margin:0 }
+    html.js .scrolly__fig{ display:none }
+    html.js .scrolly__step{ min-height:78vh; align-content:center; padding:48px 0 48px 24px; border-top:0; border-left:1px solid var(--line-2); position:relative }
+    html.js .scrolly__step::before{ content:""; position:absolute; left:-1px; top:48px; bottom:48px; width:2px; background:var(--pc); transform:scaleY(0); transform-origin:top; transition:transform .5s ease }
+    html.js .scrolly__step.is-on::before{ transform:scaleY(1) }
+    html.js .scrolly__step:first-child{ min-height:64vh; align-content:start; padding-top:8px }
+    html.js .scrolly__step:first-child::before{ top:8px }
+  }
+  .scrolly__meter{ display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:14px }
+  .scrolly__count{ font:500 11px/1 var(--mono); letter-spacing:.18em; color:var(--sub) }
+  .scrolly__count b{ color:var(--pc-text); font-weight:500 }
+  .scrolly__bars{ display:flex; gap:6px }
+  .scrolly__bars i{ display:block; width:44px; height:2px; background:var(--line-2); transition:background .4s ease }
+  .scrolly__bars i.is-on{ background:var(--pc) }
+  .scrolly__view{ position:relative; aspect-ratio:1400/1025; background:#F4F5F8 }
+  .scrolly__shot{ position:absolute; inset:0; opacity:0; transform:translateY(20px) scale(.985); transition:opacity .55s ease, transform .75s cubic-bezier(.2,.7,.2,1) }
+  .scrolly__shot.is-on{ opacity:1; transform:none }
+  .scrolly__shot img{ width:100%; height:auto !important; object-fit:contain; display:block }
+  @media (prefers-reduced-motion:reduce){ .scrolly__shot, .scrolly__bars i, html.js .scrolly__step::before{ transition:none } }
+  @media (max-width:900px){ .scrolly{ padding:40px 0 12px } .scrolly__intro{ grid-template-columns:1fr; gap:16px } .scrolly__spec > div{ grid-template-columns:7em 1fr } }
+  .wide-shot{ margin-top:8px }
+  .wide-shot .browser{ max-width:none }
+  /* 状態の札（色だけでなく、●・○ の形と文字で区別） */
+  .plan dl{ margin:12px 0 18px; display:grid; grid-template-columns:auto 1fr; gap:2px 14px; font-size:12.5px; line-height:1.8 }
+  .plan dt{ color:var(--sub) } .plan dd{ margin:0; color:var(--ink) }
+  .cases td.out{ width:18% }
+  .kit .model{ display:block; margin-top:10px; font:500 10.5px/1.6 var(--mono); letter-spacing:.12em; color:var(--sub) }
+  /* 2 つの使い方（ステーション・ハンディ）。札の上は人物視点の場面（16:9）。今は静止画。動画が届いたら、同じ名前の .jpg を poster にして差し替える */
+  .ways{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:28px }
+  .way{ margin:0; background:#fff; border:1px solid var(--line); box-shadow:var(--shadow); display:flex; flex-direction:column }
+  .way__media{ margin:0; aspect-ratio:16/10; overflow:hidden; background:var(--stone) }
+  .way__media img{ display:block; width:100%; height:100%; object-fit:cover }
+  .way__txt{ padding:34px 36px; display:flex; flex-direction:column; flex:1 }
+  .way .no{ font:500 12px/1 var(--mono); letter-spacing:.18em; color:var(--pc-text); margin:0 0 14px }
+  .way h3{ font-family:var(--serif); font-weight:600; font-size:22px; line-height:1.6; margin:0 0 10px }
+  html[data-ui-lang="en"] .way h3{ line-height:1.35 }
+  .way p{ font-size:14px; line-height:2; color:var(--body); margin:0 }
+  .way .model{ margin-top:auto; padding-top:18px; font:500 10.5px/1.6 var(--mono); letter-spacing:.12em; color:var(--sub) }
+  .way .model span{ display:block; padding-top:14px; border-top:1px solid var(--line) }
+  @media (max-width:820px){ .ways{ grid-template-columns:1fr } .way__txt{ padding:26px 22px } }
+  /* PDF・控えの書き出し（組み立ての道具が html に snapshot を付ける）。動く部品を止め、全部を順に見せる */
+  html.snapshot .hh-phone{ width:100%; border:0; border-radius:0; box-shadow:none; background:transparent }
+  html.snapshot .hh-frames{ aspect-ratio:auto; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px }
+  html.snapshot .hh-frame{ position:static; opacity:1; animation:none; border:5px solid #1E2733; border-radius:14px; overflow:hidden; aspect-ratio:1/2 }
+  html.snapshot .hh-steps{ width:100% }
+  html.snapshot .hh-steps li{ animation:none; color:var(--ink); border-top-color:var(--pc) }
+  html.js.snapshot .scrolly__body{ display:block; margin-top:0 }
+  html.js.snapshot .scrolly__stage{ display:none }
+  html.js.snapshot .scrolly__steps{ margin:48px 0 0 }
+  html.js.snapshot .scrolly__fig{ display:block }
+  html.js.snapshot .scrolly__step{ min-height:0; grid-template-columns:minmax(0,1.42fr) minmax(0,.58fr); gap:52px; align-items:start; padding:36px 0; border-left:0; border-top:1px solid var(--line) }
+  html.js.snapshot .scrolly__step::before{ display:none }
+  html.snapshot .browser .view.scroll{ max-height:none; overflow:visible }
+  html.snapshot .browser .scroll-hint{ display:none }
+</style>
+<script src="../../assets/js/analytics.js" async></script>
+<script src="../../assets/js/products.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://niji-global.com/"},{"@type":"ListItem","position":2,"name":"Niji AMS","item":"https://niji-global.com/products/niji-ams/zh.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main"><span class="l-zh">跳到正文</span></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.4 15.4L21 21"/></symbol>
+    <symbol id="i-who" viewBox="0 0 24 24"><circle cx="9.5" cy="8" r="3.5"/><path d="M3 20c.8-3.6 3.2-5.5 6.5-5.5 1.4 0 2.6.3 3.6 1"/><path d="M16.5 15.2a2.2 2.2 0 1 1 2.3 2.2c-.5 0-.9.4-.9.9v.4M17.9 21v.01"/></symbol>
+    <symbol id="i-count" viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 9h8M8 13h8M8 17h4"/><path d="M14.5 17l1.5 1.5 3-3"/></symbol>
+    <symbol id="i-trail" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4v4h4"/><path d="M12 8v4.5l3 2"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.5 12.5V4H12l8.5 8.5-8 8z"/><circle cx="8" cy="8.5" r="1.4"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6-6-6-11a6 6 0 0 1 12 0c0 5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><circle cx="8.5" cy="11" r="2"/><path d="M5.8 15.5c.5-1.3 1.5-2 2.7-2s2.2.7 2.7 2"/><path d="M14 10h4.5M14 13.5h3"/></symbol>
+    <symbol id="i-scanner" viewBox="0 0 24 24"><path d="M8 3h8v18H8z"/><path d="M10.5 18h3"/><path d="M5 7.5a7 7 0 0 0 0 9M19 7.5a7 7 0 0 1 0 9"/></symbol>
+    <symbol id="i-bars" viewBox="0 0 24 24"><path d="M5 20v-6M10 20V9M15 20v-8M20 20V5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><path d="M5.5 10.5h13v10h-13z"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/><path d="M12 14.5v2.5"/></symbol>
+    <symbol id="i-split" viewBox="0 0 24 24"><path d="M3.5 5h7v14h-7zM13.5 5h7v14h-7z"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="12" r="3.5"/><path d="M11.5 12H21M17.5 12v3M20.5 12v2"/></symbol>
+    <symbol id="i-roles" viewBox="0 0 24 24"><circle cx="8" cy="8.5" r="3"/><circle cx="16.5" cy="8.5" r="3"/><path d="M2.5 19.5c.6-3.3 2.6-5 5.5-5s4.9 1.7 5.5 5"/><path d="M13.6 15.4c.8-.6 1.8-.9 2.9-.9 2.9 0 4.9 1.7 5.5 5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.3 3.4 5.1 3.4 8.5s-1.1 6.2-3.4 8.5c-2.3-2.3-3.4-5.1-3.4-8.5S9.7 5.8 12 3.5z"/></symbol>
+    <symbol id="i-export" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M12 10v7M9.5 14.5L12 17l2.5-2.5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v13H3z"/><path d="M3.5 6.5L12 13l8.5-6.5"/></symbol>
+    <symbol id="i-reader" viewBox="0 0 24 24"><path d="M4 9h16v10H4z"/><path d="M8 13h8"/><path d="M9 5.5a5 5 0 0 1 6 0"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"/><path d="M14 14h2v2h-2zM18 18h2v2h-2zM18 14h2M14 18v2"/></symbol>
+    <symbol id="i-voice" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-4 3.5V16H4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 5h16l-6 7.5V19l-4-2v-4.5z"/></symbol>
+    <symbol id="i-blocks" viewBox="0 0 24 24"><path d="M4 14h7v6H4zM13 14h7v6h-7zM8.5 8h7v6h-7z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M3.5 11.5L20.5 4l-5 16-4-6.5z"/><path d="M11.5 13.5L20.5 4"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><path d="M4 6h16v14H4z"/><path d="M4 10h16M8 3.5V7M16 3.5V7"/><path d="M8 13.5h3v3H8z"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3.5 8h4l1.5-2.5h6L16.5 8h4v11h-17z"/><circle cx="12" cy="13.2" r="3.4"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-5"/><path d="M4 19.5h16"/></symbol>
+    <symbol id="i-cycle" viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.05-4.95"/><path d="M19.5 4v4h-4"/></symbol>
+    <symbol id="i-handoff" viewBox="0 0 24 24"><path d="M4 9h12M13 6l3 3-3 3"/><path d="M20 15H8M11 12l-3 3 3 3"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5h4"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M3.5 8L12 4l8.5 4v9L12 21l-8.5-4z"/><path d="M3.5 8L12 12l8.5-4M12 12v9"/></symbol>
+    <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8.5 4L4 6.5 5.5 11l2-1v10h9V10l2 1L20 6.5 15.5 4c-.6 1.6-1.9 2.5-3.5 2.5S9.1 5.6 8.5 4z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13.5 6.5L19 12l-5.5 5.5"/></symbol>
+  </defs>
+</svg>
+
+
+<header id="njSiteBar">
+  <div class="in">
+    <a href="../../" aria-label="Niji Inc."><img src="../../assets/img/logo-niji.png" alt="Niji" width="52" height="33"></a>
+    <div class="bar-links">
+      <a class="back" href="../../#products">← PRODUCTS</a>
+      <a class="back bar-contact" href="../../contact.html?topic=inventory"><span class="l-zh">联系我们</span> →</a>
+    </div>
+  </div>
+</header>
+
+<div class="pbar">
+  <div class="in">
+    <a class="pname" href="#top" aria-label="Niji AMS"><img src="img/niji-ams-mark.svg" alt="" width="30" height="22"><span class="pwm">Niji AMS</span></a>
+    <nav aria-label="Niji AMS">
+      <a href="#how"><span class="l-zh">运作方式</span></a>
+      <a href="#features"><span class="l-zh">功能</span></a>
+      <a href="#targets"><span class="l-zh">管理对象</span></a>
+      <a href="#hardware"><span class="l-zh">设备</span></a>
+      <a href="#evolution"><span class="l-zh">持续进化</span></a>
+      <a href="#faq"><span class="l-zh">常见问题</span></a>
+    </nav>
+    <div class="tools">
+      <div class="lang" role="group" aria-label="Language / 言語 / 语言">
+        <a href="./" hreflang="ja" lang="ja">日本語</a><span class="sep" aria-hidden="true">/</span><a href="en.html" hreflang="en" lang="en">English</a><span class="sep" aria-hidden="true">/</span><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">中文</a>
+      </div>
+      <a class="btn" href="../../contact.html?topic=inventory"><span class="l-zh">咨询</span></a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="hero__copy">
+    <p class="eyebrow">RFID asset management<span class="j l-zh">RFID 资产管理系统</span></p>
+    <h1>
+      <span class="name">Niji AMS</span>
+      
+      
+      <span class="copy l-zh"><span class="ph">在哪里，</span><br><span class="ph">在谁手中，</span><br><span class="ph">随时一目了然。</span></span>
+    </h1>
+    
+    
+    <p class="lead l-zh">按基地和存放位置管理贴有 RFID 标签的工具、治具、鞋楦等资产。放上员工卡即可借出与归还，用手持终端盘点与查找，在管理后台随时掌握当前状态与流转。</p>
+    <div class="btns">
+      <a class="btn" href="../../contact.html?topic=inventory"><span class="l-zh">边看实际界面边咨询</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--ghost" href="#how"><span class="l-zh">了解运作方式</span></a>
+    </div>
+    <p class="hero__meta"><span>STATION</span><span>HANDHELD</span><span>ADMIN CONSOLE</span><span><span class="l-zh">日文·英文·中文界面</span></span></p>
+  </div>
+  <div class="hero__media screen">
+    <div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-zh" src="img/hero-zh.webp" width="1600" height="1183" alt="Niji AMS 管理后台仪表板，显示待处理事项及借出、归还、逾期、下落不明的数量（虚构数据）" fetchpriority="high" decoding="async"></div></div>
+  </div>
+</section>
+
+<section class="sec" id="problems">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Problems<span class="j l-zh">现场的困扰</span></p>
+        <h2 class="ttl"><span class="l-zh"><span class="ph">“那个在哪儿？”</span><span class="ph">每天的时间就这样流失。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-zh">共享资产的使用者越多、存放场所越大，记录与实物就越容易脱节。</span></p>
+    </div>
+    <div class="roles">
+      <div class="role"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-search"/></svg><p class="who">01</p><h3><span class="l-zh">找不到</span></h3><p><span class="l-zh">被取用的物品散落在作业区某处，光是寻找就让工作停滞。</span></p></div>
+      <div class="role"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-who"/></svg><p class="who">02</p><h3><span class="l-zh">不知道在谁手中</span></h3><p><span class="l-zh">借出记录依赖纸张或记忆时，未归还的物品难以被察觉。</span></p></div>
+      <div class="role"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-count"/></svg><p class="who">03</p><h3><span class="l-zh">盘点负担重</span></h3><p><span class="l-zh">每次清点都要占用大量人力与时间。</span></p></div>
+      <div class="role"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-trail"/></svg><p class="who">04</p><h3><span class="l-zh">来龙去脉无从追溯</span></h3><p><span class="l-zh">报废或遗失是何时、由谁决定的，事后无从查证。</span></p></div>
+    </div>
+    <div class="root-cause">
+      <b><span class="l-zh">根源只有一个。</span></b>
+      <p><span class="l-zh">记录工作独立于日常作业之外。Niji AMS 在放卡、摆放物品、携带手持终端等日常动作中，用 RFID 批量完成读取。</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--mist" id="ways">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Two ways to use<span class="j l-zh">两种使用方式</span></p>
+        <h2 class="ttl"><span class="l-zh"><span class="ph">放下即可借还，</span><span class="ph">拿起即可查找。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-zh">借出与归还在固定设置的借还站完成，盘点与查找则用随身携带的手持终端。两者的记录都汇集到同一个管理后台。</span></p>
+    </div>
+    <div class="ways">
+      <article class="way">
+        <figure class="way__media"><img class="l-zh" src="media/ways_station_zh.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="借还站：正要把员工卡放在读取垫上，屏幕显示“请放置员工卡”（屏幕为虚构的演示数据）"></figure>
+        <div class="way__txt">
+          <p class="no">01 STATION</p>
+          <h3><span class="l-zh"><span class="ph">放上员工卡与工具，</span><span class="ph">即可借还</span></span></h3>
+          <p><span class="l-zh">设置在借还地点的工作台。将员工卡与物品一起放在读取垫上，屏幕即分别列出借出与归还的物品，确认后即完成记录。</span></p>
+          <p class="model"><span>IMPINJ R700 + TIMES-7 A1130</span></p>
+        </div>
+      </article>
+      <article class="way">
+        <figure class="way__media"><img class="l-zh" src="media/ways_handheld_zh.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="手持终端：在装于读取器上的 Android 终端上使用 Niji AMS Scan，依靠接近度刻度查找目标物品（屏幕为虚构的演示数据）"></figure>
+        <div class="way__txt">
+          <p class="no">02 HANDHELD</p>
+          <h3><span class="l-zh"><span class="ph">随身携带，</span><span class="ph">盘点与查找</span></span></h3>
+          <p><span class="l-zh">按存放区批量读取完成盘点。未找到的物品切换到“查找”，凭越靠近越强的显示与声音找到目标。</span></p>
+          <p class="model"><span>DENSO WAVE SP2 + ANDROID</span></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--night" id="how">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">How it works<span class="j l-zh">运作方式</span></p>
+        <h2 class="ttl"><span class="l-zh"><span class="ph">贴好标签，</span><span class="ph">之后照常作业即可。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-zh">现场人员无需密码。放上员工卡，摆上物品并确认即可，系统会自动区分借用与归还。</span></p>
+    </div>
+    <div class="steps">
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-tag"/></svg><p class="no">01 · CONSOLE</p><h3><span class="l-zh">贴标签，设定存放位置</span></h3><p><span class="l-zh">将标签与管理编号关联，并在基地、建筑、区域、货架的层级中为每件物品设定固定位置。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-card"/></svg><p class="no">02 · STATION</p><h3><span class="l-zh">刷员工卡借还</span></h3><p><span class="l-zh">放上员工卡与物品后确认，系统自动判断借出或归还。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-scanner"/></svg><p class="no">03 · HANDHELD</p><h3><span class="l-zh">盘点与查找</span></h3><p><span class="l-zh">按区域批量读取，未找到的物品可当场去查找。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-bars"/></svg><p class="no">04 · CONSOLE</p><h3><span class="l-zh">掌握现状</span></h3><p><span class="l-zh">逾期、下落不明、错放等需要处理的事项优先显示。</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="features">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Features<span class="j l-zh">功能</span></p>
+        <h2 class="ttl"><span class="l-zh"><span class="ph">不增加现场负担，</span><span class="ph">记录却更加可靠。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-zh">从借还站的借用与归还，到管理后台、记录、盘点以及读取器调整。展示的画面均为虚构数据。</span></p>
+    </div>
+    <article class="scrolly" id="station">
+      <div class="scrolly__intro">
+        <div>
+          <p class="no">01 STATION</p>
+          <h3><span class="l-zh">放上员工卡，摆上物品，确认即可。</span></h3>
+        </div>
+        <p><span class="l-zh">一次摆上多件物品，也能逐件确认后再提交，不需要的可当场剔除。</span></p>
+      </div>
+      <div class="scrolly__body">
+        <div class="scrolly__stage">
+          <div class="scrolly__meter"><span class="scrolly__count">STEP <b>01</b> / 04</span><span class="scrolly__bars"><i class="is-on"></i><i></i><i></i><i></i></span></div>
+          <div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view scrolly__view"><div class="scrolly__shot is-on" data-shot="0"><img class="l-zh" src="img/station_ready-zh.webp" width="1400" height="881" alt="借还站初始画面：大字提示“请放置员工卡”，并显示读取垫示意图" loading="lazy" decoding="async"></div><div class="scrolly__shot" data-shot="1"><img class="l-zh" src="img/station_review-zh.webp" width="1400" height="1025" alt="借还站放上物品后的画面：垫上物品数量、借用与归还的分类，以及逐件清单" loading="lazy" decoding="async"></div><div class="scrolly__shot" data-shot="2"><img class="l-zh" src="img/station_confirm-zh.webp" width="1400" height="881" alt="借还站“内容确认”画面：借用与归还分成两张表，显示归还期限、借用人及每件物品的固定位置" loading="lazy" decoding="async"></div><div class="scrolly__shot" data-shot="3"><img class="l-zh" src="img/station_done-zh.webp" width="1400" height="881" alt="借还站完成画面：显示借出与归还件数、归还期限，并提示应放回的地点" loading="lazy" decoding="async"></div></div></div>
+        </div>
+        <ol class="scrolly__steps">
+        <li class="scrolly__step is-on" data-step="0">
+          <figure class="scrolly__fig"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-zh" src="img/station_ready-zh.webp" width="1400" height="881" alt="借还站初始画面：大字提示“请放置员工卡”，并显示读取垫示意图" loading="lazy" decoding="async"></div></div></figure>
+          <div class="scrolly__text">
+            <p class="scrolly__no">STEP 1 · START</p>
+            <h4><span class="l-zh">放上即可，<br>自动识别身份。</span></h4>
+            <p><span class="l-zh">初始界面只以大字显示下一步。把员工卡放在读取垫上，无需登录即可确定操作人。</span></p>
+            <dl class="scrolly__spec"><div><dt><span class="l-zh">身份确认</span></dt><dd><span class="l-zh">放上员工卡即可，无需登录</span></dd></div><div><dt><span class="l-zh">语言</span></dt><dd><span class="l-zh">随持卡人切换日文、英文或中文</span></dd></div><div><dt><span class="l-zh">文字大小</span></dt><dd><span class="l-zh">三档</span></dd></div></dl>
+          </div>
+        </li>
+        <li class="scrolly__step" data-step="1">
+          <figure class="scrolly__fig"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-zh" src="img/station_review-zh.webp" width="1400" height="1025" alt="借还站放上物品后的画面：垫上物品数量、借用与归还的分类，以及逐件清单" loading="lazy" decoding="async"></div></div></figure>
+          <div class="scrolly__text">
+            <p class="scrolly__no">STEP 2 · CHECK</p>
+            <h4><span class="l-zh">批量读取，逐件确认。</span></h4>
+            <p><span class="l-zh">以 RFID 批量读取垫上的物品，并自动区分：借用显示在蓝紫色栏，归还显示在绿色栏。读取期间会有提示音。不需要的物品可当场剔除。</span></p>
+            <dl class="scrolly__spec"><div><dt><span class="l-zh">读取</span></dt><dd><span class="l-zh">RFID 批量读取</span></dd></div><div><dt><span class="l-zh">区分</span></dt><dd><span class="l-zh">自动区分借出与归还</span></dd></div><div><dt><span class="l-zh">归还期限</span></dt><dd><span class="l-zh">可当场选择</span></dd></div><div><dt><span class="l-zh">未显示的物品</span></dt><dd><span class="l-zh">用二维码或管理编号添加</span></dd></div></dl>
+          </div>
+        </li>
+        <li class="scrolly__step" data-step="2">
+          <figure class="scrolly__fig"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-zh" src="img/station_confirm-zh.webp" width="1400" height="881" alt="借还站“内容确认”画面：借用与归还分成两张表，显示归还期限、借用人及每件物品的固定位置" loading="lazy" decoding="async"></div></div></figure>
+          <div class="scrolly__text">
+            <p class="scrolly__no">STEP 3 · CONFIRM</p>
+            <h4><span class="l-zh">核对内容，再确认。</span></h4>
+            <p><span class="l-zh">按“下一步”后，借用与归还的物品会分成两张表显示。核对归还期限、借用人与固定位置后，按“确认”即可记录。需要修改时，可返回上一画面。</span></p>
+            <dl class="scrolly__spec"><div><dt><span class="l-zh">确认</span></dt><dd><span class="l-zh">两步：“下一步”→“确认”</span></dd></div><div><dt><span class="l-zh">借用人</span></dt><dd><span class="l-zh">可改为其他人或公司外部的对象</span></dd></div><div><dt><span class="l-zh">显示</span></dt><dd><span class="l-zh">每件物品的管理编号、产品与固定位置</span></dd></div></dl>
+          </div>
+        </li>
+        <li class="scrolly__step" data-step="3">
+          <figure class="scrolly__fig"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-zh" src="img/station_done-zh.webp" width="1400" height="881" alt="借还站完成画面：显示借出与归还件数、归还期限，并提示应放回的地点" loading="lazy" decoding="async"></div></div></figure>
+          <div class="scrolly__text">
+            <p class="scrolly__no">STEP 4 · DONE</p>
+            <h4><span class="l-zh">完成后，连放回位置都告诉你。</span></h4>
+            <p><span class="l-zh">确认后显示借出与归还件数及归还期限，并提示归还物品应放回哪里、几件。每次操作都会留在历史记录中，更正时也不会覆盖原记录。</span></p>
+            <dl class="scrolly__spec"><div><dt><span class="l-zh">显示</span></dt><dd><span class="l-zh">借出与归还件数、归还期限</span></dd></div><div><dt><span class="l-zh">提示</span></dt><dd><span class="l-zh">放回的地点与件数</span></dd></div><div><dt><span class="l-zh">记录</span></dt><dd><span class="l-zh">更正后仍保留原记录</span></dd></div></dl>
+          </div>
+        </li>
+        </ol>
+      </div>
+    </article>
+    <div class="rows">
+      <article class="row" id="console">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1366/1097"><img class="l-zh" src="img/items-zh.webp" width="1600" height="1285" alt="管理后台的单品列表（工具）：管理编号、产品与型号、序列号、状态、持有人与归还期限、存放位置" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">02 ADMIN CONSOLE</p>
+          <h3><span class="l-zh">此刻在哪、在谁手中，一行即知。</span></h3>
+          <p><span class="l-zh">物品按“使用中”“可用”“下落不明”“错放”等状态排列，持有人与归还期限、存放位置与固定位置一行可见。</span></p>
+          <ul class="ticks">
+            <li><span class="l-zh">可按管理编号或型号前缀、状态、存放位置、点检期限筛选</span></li>
+            <li><span class="l-zh">对合作伙伴或媒体的外借，也可按借用方与期限追踪</span></li>
+            <li><span class="l-zh">报废与遗失：现场申请，审批人确认</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="row" id="search">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/885"><img class="l-zh" src="img/missing-zh.webp" width="1600" height="1283" alt="下落不明物品列表，附查找线索：最后被读取的地点、固定位置与最后的存放位置" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">03 SEARCH CLUES</p>
+          <h3><span class="l-zh">为找不到的物品提供查找线索。</span></h3>
+          <p><span class="l-zh">下落不明的物品会列出最后被读取的地点、固定位置与最后的存放位置。线索指向同一区域时，会提示先从那里找起，即使在大型设施中也知道该从哪里开始。</span></p>
+          <ul class="ticks">
+            <li><span class="l-zh">在固定位置以外被读取的物品会标记为“错放”</span></li>
+            <li><span class="l-zh">经过出入口读取器的记录也会作为线索保留</span></li>
+            <li><span class="l-zh">系统会将疑似标签无法读取的物品通知管理员</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="row" id="locations">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1366/1010"><img class="l-zh" src="img/locations-zh.webp" width="1600" height="1183" alt="基地与存放位置的树状结构：按建筑、区域、货架显示物品数、使用中、下落不明、错放数量" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">04 LOCATIONS &amp; AREAS</p>
+          <h3><span class="l-zh">即使设施广阔，也能缩小查找范围。</span></h3>
+          <p><span class="l-zh">可按现场实际，在基地下构建建筑、区域、货架等层级。设定区域后，可将下落不明物品的查找范围缩小到具体区域。区域也可以之后再设定。</span></p>
+          <ul class="ticks">
+            <li><span class="l-zh">按建筑、区域、货架统计物品数、使用中、下落不明、错放</span></li>
+            <li><span class="l-zh">按资产类别分别查看工具、治具、鞋楦、设备等</span></li>
+            <li><span class="l-zh">可在画面中打印贴在货架上的位置标签</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="row" id="record">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/680"><img class="l-zh" src="img/detail-zh.webp" width="1600" height="986" alt="单件物品的事件履历：登记、借出、维修、归还，附时间、之后状态与持有人" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">05 RECORD &amp; CONNECT</p>
+          <h3><span class="l-zh">记录不删除，提醒提前送达。</span></h3>
+          <p><span class="l-zh">每次物品流转都会记录为事件：谁、何时、何地、做了什么。错误不会被删除，而是以“更正”叠加，事后可完整追溯。</span></p>
+          <ul class="ticks">
+            <li><span class="l-zh">以国际标准 GS1 EPCIS 2.0（JSON-LD）或 CSV 导出，与其他系统对接</span></li>
+            <li><span class="l-zh">归还期限前一天及逾期时，通过邮件提醒持有人；管理员每天早晨收到汇总</span></li>
+            <li><span class="l-zh">网络或电源中断期间的借出与归还，也可根据记录事后补录</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="row" id="stocktake">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1366/860"><img class="l-zh" src="img/stocktake-zh.webp" width="1600" height="1007" alt="已结算的盘点结果：已读取、缺失、在别处找到、已变动的件数，以及缺失物品清单" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">06 STOCKTAKE</p>
+          <h3><span class="l-zh">读取，结算，台账随之更新。</span></h3>
+          <p><span class="l-zh">用手持终端逐个位置读取，核对后结算。结果分为已读取、缺失、在别处找到。本应在库却未读取到的物品会变为“下落不明”，列入查找对象。</span></p>
+          <ul class="ticks">
+            <li><span class="l-zh">盘点期间发生借还的物品另行列出，保留较新的记录</span></li>
+            <li><span class="l-zh">结算之前台账不会改变，也可中途取消</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="row" id="reader">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/860"><img class="l-zh" src="img/reader-zh.webp" width="1600" height="1246" alt="读取器画面：可调整各天线的发射功率，并显示通信线路的状态（IP 地址为示例）" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">07 READER</p>
+          <h3><span class="l-zh">读取器的调整，也在同一后台完成。</span></h3>
+          <p><span class="l-zh">可在 Niji AMS 中按天线调整借还站读取器（Impinj R700）的发射功率。需要扩大读取范围，或误读到旁边的物品时，无需打开读取器自身的设置画面。</span></p>
+          <ul class="ticks">
+            <li><span class="l-zh">集中查看读取器的运行与通信状态</span></li>
+            <li><span class="l-zh">在借还站的设置中也可进行相同调整</span></li>
+            <li><span class="l-zh">需在借还站的电脑上安装连接程序</span></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--mist" id="insights">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Insights<span class="j l-zh">仪表板</span></p>
+        <h2 class="ttl"><span class="l-zh"><span class="ph">够不够用？</span><span class="ph">是否闲置？</span><span class="ph">用数据判断。</span></span></h2>
+      </div>
+      <div>
+        <p class="lead"><span class="l-zh">当前需处理的事项；借出、归还、逾期与下落不明的趋势；各资产类别的使用率、常用物品与闲置物品、繁忙的星期与时段，以及已确认的遗失。可按期间、基地、资产类别切换，点击数字或图表即可打开对应清单。</span></p>
+      </div>
+    </div>
+    <div class="wide-shot"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view scroll" tabindex="0" role="region" aria-labelledby="kpiCap"><img class="l-zh" src="img/kpi-zh.webp" width="1600" height="7267" alt="完整的仪表板：当前需处理事项、关键数字、各资产类别当前状态、使用情况、导入效果、最近的事件（虚构数据）" loading="lazy" decoding="async"></div><p class="scroll-hint" aria-hidden="true"><span class="l-zh">滚动查看完整仪表板</span></p></div><span id="kpiCap" class="sr-only"><span class="l-zh">完整的仪表板。在框内滚动即可看到全部</span></span></div>
+    <div class="pillars">
+      <div class="pillar"><p class="no">FLOOR MANAGER</p><h3><span class="l-zh">现场管理者</span></h3><p><span class="l-zh">每天先看需要处理的事项：逾期、疑似标签损坏、停止工作的读取器。</span></p></div>
+      <div class="pillar"><p class="no">DEPARTMENT HEAD</p><h3><span class="l-zh">部门负责人</span></h3><p><span class="l-zh">根据使用率与闲置物品，决定增购、调配或削减。</span></p></div>
+      <div class="pillar"><p class="no">APPROVER</p><h3><span class="l-zh">审批人</span></h3><p><span class="l-zh">从最早的开始，处理待确认的报废与遗失。</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="handheld">
+  <div class="wrap">
+    <div class="rows">
+      <article class="row">
+        <div class="row__media"><div class="hh-seq"><div class="hh-phone"><div class="hh-frames"><div class="hh-frame" style="--i:0"><img class="l-zh" src="img/hh_where-zh.webp" width="720" height="1440" alt="手持终端“查找”：所选物品按“从哪里找”依次列出最后所在位置、持有人与固定位置" loading="lazy" decoding="async"></div><div class="hh-frame" style="--i:1"><img class="l-zh" src="img/hh_far-zh.webp" width="720" height="1440" alt="手持终端查找画面：距离尚远，接近度显示较弱" loading="lazy" decoding="async"></div><div class="hh-frame" style="--i:2"><img class="l-zh" src="img/hh_near-zh.webp" width="720" height="1440" alt="手持终端查找画面：越来越近，接近度显示增强" loading="lazy" decoding="async"></div><div class="hh-frame" style="--i:3"><img class="l-zh" src="img/hh_found-zh.webp" width="720" height="1440" alt="手持终端查找画面：就在眼前，显示“就是这个”" loading="lazy" decoding="async"></div></div></div><ol class="hh-steps"><li style="--i:0"><b>01</b><span class="l-zh">从哪里找</span></li><li style="--i:1"><b>02</b><span class="l-zh">还很远</span></li><li style="--i:2"><b>03</b><span class="l-zh">越来越近</span></li><li style="--i:3"><b>04</b><span class="l-zh">就是这个</span></li></ol></div>
+        </div>
+        <div class="row__text">
+          <p class="eyebrow">Handheld<span class="j l-zh">手持终端查找</span></p>
+          <h3><span class="l-zh">越靠近，声音与显示越强。</span></h3>
+          <p><span class="l-zh">选择存放位置，用手持终端批量盘点。未读取到的物品直接进入“查找”，即使被放在作业区的某个角落，也能凭信号强弱找到。</span></p>
+          <ul class="ticks">
+            <li><span class="l-zh">无论读取多少次，同一物品只计一次，可多人多台分工</span></li>
+            <li><span class="l-zh">在已登记的终端上，读取员工卡即可登录，并可当场换人使用</span></li>
+            <li><span class="l-zh">可在货架前批量读取，一次登记存放位置</span></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--stone" id="targets">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">What it manages<span class="j l-zh">管理对象</span></p>
+        <h2 class="ttl"><span class="l-zh"><span class="ph">同样是“借与还”，</span><span class="ph">不同物品的管理方式各不相同。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-zh">在同一平台上按物品种类叠加“模板”：有的按归还期限管理，有的只需清点，有的借给公司外部。每个品类可设定各自的状态、期限与通知方式。</span></p>
+    </div>
+    <div class="plans">
+      <div class="plan"><p class="k">01 TOOLS</p><h3><span class="l-zh">工具</span></h3><p><span class="l-zh">手动与电动工具等。设为当天归还后，过了下班时间仍未归还的工具，会显示在借还站画面上，并通过邮件通知管理员。</span></p><dl><dt><span class="l-zh">期限</span></dt><dd><span class="l-zh">当天的下班时间</span></dd></dl></div>
+      <div class="plan"><p class="k">02 JIGS &amp; GAUGES</p><h3><span class="l-zh">治具与量具</span></h3><p><span class="l-zh">各产品专用的治具与量规。每件都有点检与校准期限，提前 30 天和 7 天通知管理员。超过期限的物品不予借出。</span></p><dl><dt><span class="l-zh">期限</span></dt><dd><span class="l-zh">归还期限＋点检期限</span></dd></dl></div>
+      <div class="plan"><p class="k">03 LASTS</p><h3><span class="l-zh">鞋楦</span></h3><p><span class="l-zh">按型号、左右、尺码排列，可按型号前缀筛选。生产期间会在作业区使用数日至数周。</span></p><dl><dt><span class="l-zh">期限</span></dt><dd><span class="l-zh">归还期限</span></dd></dl></div>
+      <div class="plan"><p class="k">04 EQUIPMENT</p><h3><span class="l-zh">设备</span></h3><p><span class="l-zh">固定使用的设备登记为不借出的物品。用 RFID 快速完成定期盘点，并可管理点检期限。</span></p><dl><dt><span class="l-zh">期限</span></dt><dd><span class="l-zh">点检期限（如有设定）</span></dd></dl></div>
+      <div class="plan"><p class="k">05 UNIFORMS</p><h3><span class="l-zh">制服</span></h3><p><span class="l-zh">制服随人员流转，送洗时暂时离手，最终回收并报废。我们正在打造一套模板，将从发放到报废证明串联为一条完整记录。</span></p><dl><dt><span class="l-zh">期限</span></dt><dd><span class="l-zh">离职、调动或更换时</span></dd></dl></div>
+      <div class="plan"><p class="k">06 SAMPLES</p><h3><span class="l-zh">样品对外借出</span></h3><p><span class="l-zh">向媒体或合作伙伴借出新品样品，在到期前及逾期时发送提醒。</span></p><dl><dt><span class="l-zh">期限</span></dt><dd><span class="l-zh">归还期限（外部）</span></dd></dl></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="hardware">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Hardware<span class="j l-zh">配套设备</span></p>
+        <h2 class="ttl"><span class="l-zh"><span class="ph">放置、手持、通过，</span><span class="ph">为每个场景配置合适的读取器。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-zh">借还站使用 Impinj R700 读取器与 Times-7 天线，盘点与查找使用手持终端，根据现场规模与使用方式灵活组合。</span></p>
+    </div>
+    <div class="device stationkit">
+      <figure class="kitpair">
+        <div class="kitpair__item kitpair__item--ant"><img src="img/device-times7-a1130.webp" width="900" height="877" loading="lazy" decoding="async" alt="Times-7 A1130 近场天线（图片提供：Times-7 Research Ltd.）"><span class="kitpair__label">Times-7 A1130<small><span class="l-zh">近场天线</span></small></span></div>
+        <svg class="kitpair__cable" viewBox="0 0 120 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 20C34 2 86 38 118 20" stroke-dasharray="4 4" stroke-width="2"/><circle cx="2" cy="20" r="2.5" fill="currentColor"/><circle cx="118" cy="20" r="2.5" fill="currentColor"/></svg>
+        <div class="kitpair__item kitpair__item--rdr"><img src="img/device-impinj-r700.webp" width="360" height="337" loading="lazy" decoding="async" alt="Impinj R700 固定式 RFID 读取器（图片提供：Impinj, Inc.）"><span class="kitpair__label">Impinj R700<small><span class="l-zh">RFID 读取器</span></small></span></div>
+      </figure>
+      <div class="txt">
+        <p class="eyebrow">Station kit<span class="j l-zh">借还站设备</span></p>
+        <h3><span class="l-zh">连接 Impinj R700 与 Times-7 天线使用</span></h3>
+        <p><span class="l-zh">借还站由 Impinj 的固定式 RFID 读取器 R700 连接 Times-7 的近场天线 A1130 组成。天线作为读取垫，批量读取放在上面的物品。电源与通信只需一根网线（PoE）。</span></p>
+        <p class="credit"><span class="l-zh">图片提供：Impinj, Inc.（R700）、Times-7 Research Ltd.（A1130）</span></p>
+      </div>
+    </div>
+    <div class="device handkit">
+      <figure><img class="l-zh" src="img/devices_handheld_zh.webp" width="1560" height="1200" loading="lazy" decoding="async" alt="手持 RFID 读取器（DENSO WAVE SP2）及装于其上的 Android 终端（Bluebird HF550X），屏幕为 Niji AMS Scan 的查找界面（虚构的演示数据）"></figure>
+      <div class="txt">
+        <p class="eyebrow">Handheld kit<span class="j l-zh">手持终端设备</span></p>
+        <h3><span class="l-zh">在 DENSO WAVE SP2 上装载 Android 终端使用</span></h3>
+        <p><span class="l-zh">盘点与查找时，在手持 RFID 读取器 SP2 上装载 Android 终端（如 Bluebird HF550X），使用 Niji AMS Scan 应用。越靠近目标物品，接近度刻度与声音越强。</span></p>
+        <p class="credit"><span class="l-zh">图片：DENSO WAVE INCORPORATED（SP2）与 Bluebird Inc.（HF550X）的官方图片，屏幕中放入了 Niji AMS Scan 的界面</span></p>
+      </div>
+    </div>
+    <div class="kit">
+      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-reader"/></svg><h3><span class="l-zh">固定式读取器与天线</span></h3><p><span class="l-zh">Impinj R700 与 Times-7 天线。可用作借还站的读取垫，或安装在出入口，批量读取放置或通过的物品。</span></p><span class="model">STATION / GATE</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-scanner"/></svg><h3><span class="l-zh">手持读取器</span></h3><p><span class="l-zh">装载 Android 终端使用，用于盘点、查找及在货架前批量登记。</span></p><span class="model">HANDHELD</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-qr"/></svg><h3><span class="l-zh">印有二维码的 RFID 标签</span></h3><p><span class="l-zh">标签无法读取时，可用表面的二维码添加，继续借还。</span></p><span class="model">TAG</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-card"/></svg><h3><span class="l-zh">您现有的员工卡</span></h3><p><span class="l-zh">兼容的员工卡刷卡登记后，即可直接用于借还站的身份确认。</span></p><span class="model">ID CARD</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--night" id="trust">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Trust<span class="j l-zh">安全与易用</span></p>
+        <h2 class="ttl"><span class="l-zh"><span class="ph">防护牢固，</span><span class="ph">现场负担轻。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-zh">过于严苛的防护会让工具无人使用。我们在关键处一次性完成验证，日常操作则保持轻便。</span></p>
+    </div>
+    <div class="steps steps--3">
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-lock"/></svg><p class="no">01</p><h3><span class="l-zh">管理后台双重验证</span></h3><p><span class="l-zh">密码加认证应用的六位数验证码。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-split"/></svg><p class="no">02</p><h3><span class="l-zh">按公司隔离数据</span></h3><p><span class="l-zh">按照系统设计，其他公司无法查看或修改贵公司的数据。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-key"/></svg><p class="no">03</p><h3><span class="l-zh">可停用终端与登录</span></h3><p><span class="l-zh">可在管理后台重置借还站密钥，并强制登出正在使用的会话。</span></p></div>
+    </div>
+    <div class="steps steps--3" style="border-top:1px solid var(--on-night-line)">
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-card"/></svg><p class="no">04</p><h3><span class="l-zh">不直接保存员工卡号</span></h3><p><span class="l-zh">仅保存用于比对的哈希值及末尾几位字符。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-roles"/></svg><p class="no">05</p><h3><span class="l-zh">按角色划分权限</span></h3><p><span class="l-zh">管理员、经办人、审批人、仅查看。报废确认仅限审批人。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-globe"/></svg><p class="no">06</p><h3><span class="l-zh">日文、英文与中文</span></h3><p><span class="l-zh">每位用户可选择界面语言，海外基地也能使用同一套系统。</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="evolution">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">What’s next<span class="j l-zh">持续进化</span></p>
+        <h2 class="ttl"><span class="l-zh"><span class="ph">Niji AMS</span><span class="ph">仍在持续进化。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-zh">根据现场反馈，我们重建了管理后台与借还站，并正扩展到位置与区域、仪表板和手持终端。接下来做什么，也从现场的声音中挑选。</span></p>
+    </div>
+    <div class="steps">
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-voice"/></svg><p class="no">01 · LISTEN</p><h3><span class="l-zh">倾听</span></h3><p><span class="l-zh">收集使用者、管理者与审批人的日常心声。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-filter"/></svg><p class="no">02 · SELECT</p><h3><span class="l-zh">甄选</span></h3><p><span class="l-zh">从使用场景、数量、标准要求与安全影响加以甄别，优先做惠及人数最多的。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-blocks"/></svg><p class="no">03 · BUILD</p><h3><span class="l-zh">小步实现</span></h3><p><span class="l-zh">先做成可立即试用的形态，在现场验证后再推广。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-send"/></svg><p class="no">04 · DELIVER</p><h3><span class="l-zh">交付</span></h3><p><span class="l-zh">新功能会送达所有使用 Niji AMS 的企业。</span></p></div>
+    </div>
+
+    <div class="voices-head">
+      <div>
+        <p class="eyebrow">Voices from the floor<span class="j l-zh">现场之声</span></p>
+        <h3><span class="l-zh">比如，当我们听到这样的声音：</span></h3>
+      </div>
+      <p><span class="l-zh">以下是现场常听到的“要是有就好了”，以及 Niji AMS 可能的回应方式。每一条声音都会经过上述步骤，再化为功能。已经实现的标注为“当前版本已可使用”。</span></p>
+    </div>
+    <div class="voices">
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-cal"/></svg><span><span class="l-zh">现场负责人</span></span></p>
+        <blockquote><span class="l-zh">“要是下一位能先预约，就不会抢来抢去了。”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-zh">我们的思路</span></b><span class="l-zh">可提前预约使用日期，需要时加入审批；是否空闲可在借还站与管理后台查看。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-handoff"/></svg><span><span class="l-zh">班组长</span></span></p>
+        <blockquote><span class="l-zh">“我借来的东西，旁边的人直接拿去接着用了。”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-zh">我们的思路</span></b><span class="l-zh">无需先归还，即可当场记录交接给下一位；持有人的变更也会留在历史记录中。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-box"/></svg><span><span class="l-zh">维修与装配人员</span></span></p>
+        <blockquote><span class="l-zh">“成套借出，归还时却少了一件。”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-zh">当前版本已可使用</span></b><span class="l-zh">随身箱与其中的物品作为一个整体记录。归还时如有缺少，借还站画面会显示未归还的件数。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-camera"/></svg><span><span class="l-zh">现场人员</span></span></p>
+        <blockquote><span class="l-zh">“相似的东西太多，只看编号很难分辨。”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-zh">我们的思路</span></b><span class="l-zh">产品照片在当前版本中已可登记，并显示在借还站的列表中。下一步正在考虑为每件物品配照片，以及记录归还时的划痕与污渍。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-bell"/></svg><span><span class="l-zh">现场管理者</span></span></p>
+        <blockquote><span class="l-zh">“通知希望发到每天都在看的聊天工具里。”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-zh">我们的思路</span></b><span class="l-zh">逾期、错放与读取器异常，除邮件外也发送到企业内部聊天工具。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-globe"/></svg><span><span class="l-zh">海外基地管理者</span></span></p>
+        <blockquote><span class="l-zh">“海外工厂的员工，希望用自己的母语界面。”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-zh">我们的思路</span></b><span class="l-zh">在日文、英文、中文之外，逐步增加各基地使用的语言。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-gauge"/></svg><span><span class="l-zh">质量保证</span></span></p>
+        <blockquote><span class="l-zh">“希望提前知道哪些量具快到校准期限。”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-zh">当前版本已可使用</span></b><span class="l-zh">每件物品都有点检与校准期限，提前 30 天和 7 天通过邮件通知管理员。超过期限的物品不予借出，合格与否及证书（PDF）保留在历史记录中。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-cycle"/></svg><span><span class="l-zh">设备维护与生产技术</span></span></p>
+        <blockquote><span class="l-zh">“靠手工记使用次数，常错过更换时机。”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-zh">当前版本已可使用</span></b><span class="l-zh">可按品类设定更换参考的借出次数。超过参考值的物品会列成清单，并给出下一期预计更换的数量与预算参考。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-who"/></svg><span><span class="l-zh">总务与人事</span></span></p>
+        <blockquote><span class="l-zh">“员工离职时，想立刻列出他手上还有哪些物品。”</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-zh">我们的思路</span></b><span class="l-zh">将每人“当前持有物品”与离职、调动日期关联，在全部归还前持续提醒。</span></p></div>
+      </article>
+    </div>
+
+    <div class="now">
+      <div>
+        <p class="k"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-shirt"/></svg><span>NOW SHAPING · <span class="l-zh">正在成形</span></span></p>
+        <blockquote><span class="l-zh">“制服也想用同一套机制，从发放追踪到回收。”</span></blockquote>
+      </div>
+      <div>
+        <p><span class="l-zh">面向随人员流转、送洗时暂时离手、最终回收报废的物品的模板：将发放、更换、送洗、回收与报废证明串联为一条完整记录。</span></p>
+        
+      </div>
+    </div>
+
+    <div class="invite">
+      <div>
+        <h3><span class="l-zh">也欢迎告诉我们，您的现场有哪些“要是有就好了”的需求。</span></h3>
+        <p class="small"><span class="l-zh">以上声音是根据现场常见问题整理的示例。是否开发、何时开发及具体内容，将在确认后决定。</span></p>
+      </div>
+      <a class="btn" href="../../contact.html?topic=inventory"><span class="l-zh">提交现场需求</span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--mist" id="faq">
+  <div class="wrap">
+    <p class="eyebrow">FAQ<span class="j l-zh">常见问题</span></p>
+    <h2 class="ttl"><span class="l-zh">常见问题</span></h2>
+    <div class="faq">
+      <details><summary><span class="q">Q1</span><span><span class="l-zh">现场人员也需要登录吗？</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-zh">无需密码。在借还站只需放上员工卡，即可记录操作人；已登记的手持终端也可用员工卡使用。使用管理后台及登记手持终端时，才需要密码与验证应用登录。</span></p></div></details>
+      <details><summary><span class="q">Q2</span><span><span class="l-zh">海外基地也能使用吗？</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-zh">界面支持日文、英文与简体中文，每个人可选择自己的语言。借还站会切换为员工卡持有人的语言。</span></p></div></details>
+      <details><summary><span class="q">Q3</span><span><span class="l-zh">标签损坏怎么办？</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-zh">在借还站用表面的二维码或管理编号添加后，即可照常借还。系统会将疑似标签无法读取的物品通知管理员，更换标签后仍延续同一物品的历史记录。</span></p></div></details>
+      <details><summary><span class="q">Q4</span><span><span class="l-zh">使用哪些读取器？</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-zh">借还站使用 Impinj 的 R700 读取器与 Times-7 的 A1130 近场天线；盘点与查找则在 DENSO WAVE 的手持读取器 SP2 上装载 Android 终端（如 Bluebird HF550X）使用。其他机型请咨询我们。</span></p></div></details>
+      <details><summary><span class="q">Q5</span><span><span class="l-zh">网络或电源中断时怎么办？</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-zh">借还站画面会提示连接中断，恢复后自动继续。中断期间的借还可先做记录，之后在管理后台补录。历史记录中会同时保留实际时间与录入时间。</span></p></div></details>
+      <details><summary><span class="q">Q6</span><span><span class="l-zh">可以小规模起步吗？</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-zh">可以。从一个存放区、一个资产类别开始，再逐步扩展到更多基地与物品种类。区域设定为可选，之后也可追加。</span></p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--night cta" id="contact">
+  <div class="wrap">
+    <p class="eyebrow" style="justify-content:center">Contact<span class="j l-zh">咨询</span></p>
+    <h2 class="ttl"><span class="l-zh">从一个存放区开始。</span></h2>
+    <p class="lead"><span class="l-zh">我们将了解您要管理的物品与存放场所，一边查看实际界面，一边与您共同梳理从何处着手。</span></p>
+    <div class="btns">
+      <a class="btn" href="../../contact.html?topic=inventory"><span class="l-zh">咨询我们</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--ghost" href="../../contact.html?type=doc&amp;topic=inventory"><span class="l-zh">索取资料</span></a>
+    </div>
+    <p class="small l-nj"><span class="l-zh">咨询表单为日语界面，欢迎以中文或英文填写。</span></p>
+  </div>
+</section>
+
+<div class="wrap notes">
+  
+  
+  <ul class="l-zh">
+    <li>本页截图均使用虚构数据。</li>
+    <li>读取器、天线与终端图片：Impinj, Inc.（R700）、Times-7 Research Ltd.（A1130）、DENSO WAVE INCORPORATED（SP2）与 Bluebird Inc.（HF550X）的官方图片，已去除背景，HF550X 的屏幕中放入了 Niji AMS Scan 的界面。</li>
+    <li>“两种使用方式”中的照片为使用场景示意图，其中的画面为填入虚构数据的真实界面。</li>
+    <li>功能、画面及规格如有变更，恕不另行通知。</li>
+    <li>各产品名称与公司名称均为各公司的商标或注册商标。另请参阅<a class="tlink" href="../trademarks/zh.html">［ 关于商标 ］</a>。</li>
+  </ul>
+</div>
+
+</main>
+
+<footer id="njFoot">
+  <div class="rb"></div>
+  <div class="in">
+    <div>
+      <img src="../../assets/img/logo-niji.png" alt="Niji" width="52" height="33">
+      <p>Making the Invisible, Visible.<br><span class="l-zh">让现场信息成为推动业务的基础。</span></p>
+      <p><span class="l-zh">日本东京都港区芝大门1-2-14<br>H1O浜松町818（邮编 105-0012）</span></p>
+    </div>
+    <div class="navs">
+      <nav aria-label="Sitemap">
+        <a href="../../#services">Service</a>
+        <a href="../../#solutions">Solutions</a>
+        <a href="../../#products">Products</a>
+        <a href="../../#fields">Fields</a>
+        <a href="../../#approach">Approach</a>
+        <a href="../../#news">News</a>
+      </nav>
+      <nav aria-label="Company">
+        <a href="../../company.html">Company</a>
+        <a href="../../contact.html">Contact</a>
+        <a href="../../contact.html?type=doc"><span class="l-zh">索取资料</span></a>
+        <a href="../../privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </div>
+  <div class="base"><span>© 2026 株式会社虹 / Niji Inc.</span></div>
+</footer>
+
+<script>
+/* 機能の節のステーション: スクロールで STEP の画面を切り替える（このページだけ） */
+(function () {
+  var root = document.getElementById('station');
+  if (!root || !('IntersectionObserver' in window)) return;
+  var steps = root.querySelectorAll('.scrolly__step');
+  var shots = root.querySelectorAll('.scrolly__shot');
+  var bars = root.querySelectorAll('.scrolly__bars i');
+  var num = root.querySelector('.scrolly__count b');
+  function set(n) {
+    for (var i = 0; i < steps.length; i++) {
+      steps[i].classList.toggle('is-on', i === n);
+      if (shots[i]) shots[i].classList.toggle('is-on', i === n);
+      if (bars[i]) bars[i].classList.toggle('is-on', i <= n);
+    }
+    if (num) num.textContent = '0' + (n + 1);
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) set(+e.target.getAttribute('data-step')); });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  for (var i = 0; i < steps.length; i++) io.observe(steps[i]);
+})();
+</script>
+</body>
+</html>
