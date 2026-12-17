@@ -6,9 +6,9 @@
 <meta name="color-scheme" content="light">
 <script>(function(){var d=document.documentElement;d.className+=' js';try{var q=new URLSearchParams(location.search).get('lang'),p={"ja":"./","en":"en.html","zh":"zh.html"};if(p[q]&&q!==d.getAttribute('data-ui-lang'))location.replace(p[q]+location.hash)}catch(e){}})();</script>
 <title>Niji AMS｜随时掌握资产在哪里、在谁手中的 RFID 资产管理｜株式会社虹（Niji Inc.）</title>
-<meta name="description" content="Niji AMS 按基地和存放位置管理贴有 RFID 标签的工具、治具、鞋楦等资产。放上员工卡即可借还，用手持终端盘点与查找，在管理后台掌握当前状态与流转。">
+<meta name="description" content="Niji AMS 按基地和位置管理贴有 RFID 标签的工具、治具、鞋楦等资产。放上员工卡即可借还，用手持终端盘点与查找，在管理后台掌握当前状态与流转。">
 <meta property="og:title" content="Niji AMS｜随时掌握资产在哪里、在谁手中的 RFID 资产管理｜株式会社虹（Niji Inc.）">
-<meta property="og:description" content="Niji AMS 按基地和存放位置管理贴有 RFID 标签的工具、治具、鞋楦等资产。放上员工卡即可借还，用手持终端盘点与查找，在管理后台掌握当前状态与流转。">
+<meta property="og:description" content="Niji AMS 按基地和位置管理贴有 RFID 标签的工具、治具、鞋楦等资产。放上员工卡即可借还，用手持终端盘点与查找，在管理后台掌握当前状态与流转。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:site_name" content="株式会社虹（Niji Inc.）">
@@ -40,6 +40,33 @@
   .hero__media.screen .browser{ max-width:none; width:118%; flex:none }
   @media (max-width:900px){ .hero__media.screen{ height:auto; padding:0 0 44px var(--pad) } .hero__media.screen .browser{ width:140% } }
   .browser{ position:relative }
+  /* 言語の切り替え: 地球儀のアイコン＋今の言語。押すと 3 つの言語が出る（JavaScript が無くても開く） */
+  .langm{ position:relative }
+  .langm summary{ list-style:none; display:inline-flex; align-items:center; gap:8px; height:40px; padding:0 10px; border-radius:6px; cursor:pointer; color:var(--ink); font-size:13px; letter-spacing:.03em; white-space:nowrap; transition:background .16s ease }
+  .langm summary::-webkit-details-marker{ display:none }
+  .langm summary:hover, .langm[open] summary{ background:#EEF1F6 }
+  .langm summary:focus-visible{ outline:2px solid var(--pc); outline-offset:2px }
+  .langm__globe{ width:20px; height:20px; flex:none }
+  .langm__chev{ width:12px; height:12px; flex:none; color:var(--sub); transition:transform .2s ease }
+  .langm[open] .langm__chev{ transform:rotate(180deg) }
+  .langm__menu{ position:absolute; right:0; top:calc(100% + 8px); min-width:176px; padding:6px; background:#fff; border:1px solid var(--line); border-radius:10px; box-shadow:0 18px 40px -14px rgba(14,32,56,.28), 0 2px 6px rgba(14,32,56,.06); animation:langmIn .18s cubic-bezier(.2,.7,.2,1) }
+  @keyframes langmIn{ from{ opacity:0; transform:translateY(-6px) } }
+  .langm__menu :is(button, a){ display:flex; align-items:center; justify-content:space-between; width:100%; min-height:44px; padding:0 12px; border:0; border-radius:6px; background:transparent; color:var(--body); font:400 14px/1.2 var(--sans); letter-spacing:.02em; text-align:left; text-decoration:none; cursor:pointer }
+  .langm__menu :is(button, a):hover{ background:#F4F6F9; color:var(--ink) }
+  .langm__menu :is(button, a):focus-visible{ outline:2px solid var(--pc); outline-offset:-2px }
+  .langm__menu :is([aria-pressed="true"], [aria-current="page"]){ color:var(--ink); font-weight:500 }
+  .langm__menu :is([aria-pressed="true"], [aria-current="page"])::after{ content:""; width:6px; height:11px; margin:-3px 3px 0 0; border:solid var(--pc); border-width:0 2px 2px 0; transform:rotate(45deg) }
+  @media (max-width:560px){ .langm summary{ height:44px; padding:0 8px } }
+  @media (prefers-reduced-motion:reduce){ .langm__menu{ animation:none } .langm__chev{ transition:none } }
+  /* 製品の画面の枠: 上の帯と左のメニューは止まったまま、本文だけがスクロールする（実物と同じ動き） */
+  .browser.app{ display:grid; grid-template-columns:var(--app-side) minmax(0,1fr) }
+  .browser.app .chrome, .browser.app .app__top{ grid-column:1 / -1 }
+  .app__top img, .app__side img, .browser.app .view.scroll img{ display:block; width:100%; height:auto }
+  .app__side{ position:relative; overflow-x:hidden; overflow-y:auto; scrollbar-width:thin; scrollbar-color:var(--line-2) transparent }
+  .app__side img{ position:absolute; inset:0 0 auto }
+  .browser.app .view.scroll{ max-height:min(72vh, 740px) }
+  .browser.app .app__pin{ position:sticky; top:0; z-index:1 }
+  @media (max-width:720px){ .browser.app{ grid-template-columns:minmax(0,1fr) } .app__side{ display:none } }
   .row__media.screen{ background:var(--stone) }
   .row__media.screen .browser{ max-width:none }
   .voices-head{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:72px; align-items:end; margin:104px 0 36px }
@@ -256,9 +283,12 @@
       <a href="#faq"><span class="l-zh">常见问题</span></a>
     </nav>
     <div class="tools">
-      <div class="lang" role="group" aria-label="Language / 言語 / 语言">
-        <a href="./" hreflang="ja" lang="ja">日本語</a><span class="sep" aria-hidden="true">/</span><a href="en.html" hreflang="en" lang="en">English</a><span class="sep" aria-hidden="true">/</span><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">中文</a>
-      </div>
+      <details class="langm">
+        <summary><svg class="langm__globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-globe"/></svg><span class="sr-only">Language / 言語 / 语言: </span><span class="langm__now"><span class="l-zh">简体中文</span></span><svg class="langm__chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+        <div class="langm__menu" role="group" aria-label="Language / 言語 / 语言">
+          <a href="./" hreflang="ja" lang="ja">日本語</a><a href="en.html" hreflang="en" lang="en">English</a><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a>
+        </div>
+      </details>
       <a class="btn" href="../../contact.html?topic=inventory"><span class="l-zh">咨询</span></a>
     </div>
   </div>
@@ -277,7 +307,7 @@
     </h1>
     
     
-    <p class="lead l-zh">按基地和存放位置管理贴有 RFID 标签的工具、治具、鞋楦等资产。放上员工卡即可借出与归还，用手持终端盘点与查找，在管理后台随时掌握当前状态与流转。</p>
+    <p class="lead l-zh">按基地和位置管理贴有 RFID 标签的工具、治具、鞋楦等资产。放上员工卡即可借出与归还，用手持终端盘点与查找，在管理后台随时掌握当前状态与流转。</p>
     <div class="btns">
       <a class="btn" href="../../contact.html?topic=inventory"><span class="l-zh">边看实际界面边咨询</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <a class="btn btn--ghost" href="#how"><span class="l-zh">了解运作方式</span></a>
@@ -331,7 +361,7 @@
         </div>
       </article>
       <article class="way">
-        <figure class="way__media"><img class="l-zh" src="media/ways_handheld_zh.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="手持终端：在装于读取器上的 Android 终端上使用 Niji AMS Scan，依靠接近度刻度查找目标物品（屏幕为虚构的演示数据）"></figure>
+        <figure class="way__media"><img class="l-zh" src="media/ways_handheld_zh.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="手持终端：在装于读写器上的 Android 终端上使用 Niji AMS Scan，依靠接近度刻度查找目标物品（屏幕为虚构的演示数据）"></figure>
         <div class="way__txt">
           <p class="no">02 HANDHELD</p>
           <h3><span class="l-zh"><span class="ph">随身携带，</span><span class="ph">盘点与查找</span></span></h3>
@@ -353,10 +383,10 @@
       <p class="lead"><span class="l-zh">现场人员无需密码。放上员工卡，摆上物品并确认即可，系统会自动区分借用与归还。</span></p>
     </div>
     <div class="steps">
-      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-tag"/></svg><p class="no">01 · CONSOLE</p><h3><span class="l-zh">贴标签，设定存放位置</span></h3><p><span class="l-zh">将标签与管理编号关联，并在基地、建筑、区域、货架的层级中为每件物品设定固定位置。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-tag"/></svg><p class="no">01 · CONSOLE</p><h3><span class="l-zh">贴标签，设定固定位置</span></h3><p><span class="l-zh">将标签与管理编号关联，并在基地、建筑、区域、货架的层级中为每件物品设定固定位置。</span></p></div>
       <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-card"/></svg><p class="no">02 · STATION</p><h3><span class="l-zh">刷员工卡借还</span></h3><p><span class="l-zh">放上员工卡与物品后确认，系统自动判断借出或归还。</span></p></div>
       <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-scanner"/></svg><p class="no">03 · HANDHELD</p><h3><span class="l-zh">盘点与查找</span></h3><p><span class="l-zh">按区域批量读取，未找到的物品可当场去查找。</span></p></div>
-      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-bars"/></svg><p class="no">04 · CONSOLE</p><h3><span class="l-zh">掌握现状</span></h3><p><span class="l-zh">逾期、下落不明、错放等需要处理的事项优先显示。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-bars"/></svg><p class="no">04 · CONSOLE</p><h3><span class="l-zh">掌握现状</span></h3><p><span class="l-zh">逾期、下落不明、位置不符等待处理事项优先显示。</span></p></div>
     </div>
   </div>
 </section>
@@ -368,7 +398,7 @@
         <p class="eyebrow">Features<span class="j l-zh">功能</span></p>
         <h2 class="ttl"><span class="l-zh"><span class="ph">不增加现场负担，</span><span class="ph">记录却更加可靠。</span></span></h2>
       </div>
-      <p class="lead"><span class="l-zh">从借还站的借用与归还，到管理后台、记录、盘点以及读取器调整。展示的画面均为虚构数据。</span></p>
+      <p class="lead"><span class="l-zh">从借还站的借用与归还，到管理后台、记录、盘点以及读写器调整。展示的画面均为虚构数据。</span></p>
     </div>
     <article class="scrolly" id="station">
       <div class="scrolly__intro">
@@ -425,46 +455,46 @@
     </article>
     <div class="rows">
       <article class="row" id="console">
-        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1366/1097"><img class="l-zh" src="img/items-zh.webp" width="1600" height="1285" alt="管理后台的单品列表（工具）：管理编号、产品与型号、序列号、状态、持有人与归还期限、存放位置" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1366/1097"><img class="l-zh" src="img/items-zh.webp" width="1600" height="1285" alt="管理后台的单品列表（工具）：管理编号、产品与型号、序列号、状态、持有人与归还期限、位置" loading="lazy" decoding="async"></div></div></div>
         <div class="row__text">
           <p class="no">02 ADMIN CONSOLE</p>
           <h3><span class="l-zh">此刻在哪、在谁手中，一行即知。</span></h3>
-          <p><span class="l-zh">物品按“使用中”“可用”“下落不明”“错放”等状态排列，持有人与归还期限、存放位置与固定位置一行可见。</span></p>
+          <p><span class="l-zh">物品按“使用中”“可用”“下落不明”“位置不符”等状态排列，持有人与归还期限、当前位置与固定位置一行可见。</span></p>
           <ul class="ticks">
-            <li><span class="l-zh">可按管理编号或型号前缀、状态、存放位置、点检期限筛选</span></li>
+            <li><span class="l-zh">可按管理编号或型号前缀、状态、位置、点检期限筛选</span></li>
             <li><span class="l-zh">对合作伙伴或媒体的外借，也可按借用方与期限追踪</span></li>
             <li><span class="l-zh">报废与遗失：现场申请，审批人确认</span></li>
           </ul>
         </div>
       </article>
       <article class="row" id="search">
-        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/885"><img class="l-zh" src="img/missing-zh.webp" width="1600" height="1283" alt="下落不明物品列表，附查找线索：最后被读取的地点、固定位置与最后的存放位置" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/885"><img class="l-zh" src="img/missing-zh.webp" width="1600" height="1283" alt="下落不明物品列表，附查找线索：最后被读取的地点、固定位置与最后位置" loading="lazy" decoding="async"></div></div></div>
         <div class="row__text">
           <p class="no">03 SEARCH CLUES</p>
           <h3><span class="l-zh">为找不到的物品提供查找线索。</span></h3>
-          <p><span class="l-zh">下落不明的物品会列出最后被读取的地点、固定位置与最后的存放位置。线索指向同一区域时，会提示先从那里找起，即使在大型设施中也知道该从哪里开始。</span></p>
+          <p><span class="l-zh">下落不明的物品会列出最后被读取的地点、固定位置与最后位置。线索指向同一区域时，会提示先从那里找起，即使在大型设施中也知道该从哪里开始。</span></p>
           <ul class="ticks">
-            <li><span class="l-zh">在固定位置以外被读取的物品会标记为“错放”</span></li>
-            <li><span class="l-zh">经过出入口读取器的记录也会作为线索保留</span></li>
+            <li><span class="l-zh">在固定位置以外被读取的物品会标记为“位置不符”</span></li>
+            <li><span class="l-zh">经过出入口读写器的记录也会作为线索保留</span></li>
             <li><span class="l-zh">系统会将疑似标签无法读取的物品通知管理员</span></li>
           </ul>
         </div>
       </article>
       <article class="row" id="locations">
-        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1366/1010"><img class="l-zh" src="img/locations-zh.webp" width="1600" height="1183" alt="基地与存放位置的树状结构：按建筑、区域、货架显示物品数、使用中、下落不明、错放数量" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1366/1010"><img class="l-zh" src="img/locations-zh.webp" width="1600" height="1183" alt="基地与位置的树状结构：按建筑、区域、货架显示物品数、使用中、下落不明、位置不符数量" loading="lazy" decoding="async"></div></div></div>
         <div class="row__text">
           <p class="no">04 LOCATIONS &amp; AREAS</p>
           <h3><span class="l-zh">即使设施广阔，也能缩小查找范围。</span></h3>
           <p><span class="l-zh">可按现场实际，在基地下构建建筑、区域、货架等层级。设定区域后，可将下落不明物品的查找范围缩小到具体区域。区域也可以之后再设定。</span></p>
           <ul class="ticks">
-            <li><span class="l-zh">按建筑、区域、货架统计物品数、使用中、下落不明、错放</span></li>
+            <li><span class="l-zh">按建筑、区域、货架统计物品数、使用中、下落不明、位置不符</span></li>
             <li><span class="l-zh">按资产类别分别查看工具、治具、鞋楦、设备等</span></li>
             <li><span class="l-zh">可在画面中打印贴在货架上的位置标签</span></li>
           </ul>
         </div>
       </article>
       <article class="row" id="record">
-        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/680"><img class="l-zh" src="img/detail-zh.webp" width="1600" height="986" alt="单件物品的事件履历：登记、借出、维修、归还，附时间、之后状态与持有人" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/680"><img class="l-zh" src="img/detail-zh.webp" width="1600" height="986" alt="单件物品的事件记录：登记、借出、维修、归还，附时间、之后状态与持有人" loading="lazy" decoding="async"></div></div></div>
         <div class="row__text">
           <p class="no">05 RECORD &amp; CONNECT</p>
           <h3><span class="l-zh">记录不删除，提醒提前送达。</span></h3>
@@ -477,7 +507,7 @@
         </div>
       </article>
       <article class="row" id="stocktake">
-        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1366/860"><img class="l-zh" src="img/stocktake-zh.webp" width="1600" height="1007" alt="已结算的盘点结果：已读取、缺失、在别处找到、已变动的件数，以及缺失物品清单" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1366/860"><img class="l-zh" src="img/stocktake-zh.webp" width="1600" height="1007" alt="已确认的盘点结果：已读取、未检出、在其他位置找到、开始后移动的件数，以及未检出清单" loading="lazy" decoding="async"></div></div></div>
         <div class="row__text">
           <p class="no">06 STOCKTAKE</p>
           <h3><span class="l-zh">读取，结算，台账随之更新。</span></h3>
@@ -489,13 +519,13 @@
         </div>
       </article>
       <article class="row" id="reader">
-        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/860"><img class="l-zh" src="img/reader-zh.webp" width="1600" height="1246" alt="读取器画面：可调整各天线的发射功率，并显示通信线路的状态（IP 地址为示例）" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/665"><img class="l-zh" src="img/reader-zh.webp" width="1600" height="964" alt="RFID 读写器画面：可调整各天线的发射功率与读取范围，并按标签显示信号强度及是否在范围内（虚构数据）" loading="lazy" decoding="async"></div></div></div>
         <div class="row__text">
           <p class="no">07 READER</p>
-          <h3><span class="l-zh">读取器的调整，也在同一后台完成。</span></h3>
-          <p><span class="l-zh">可在 Niji AMS 中按天线调整借还站读取器（Impinj R700）的发射功率。需要扩大读取范围，或误读到旁边的物品时，无需打开读取器自身的设置画面。</span></p>
+          <h3><span class="l-zh">读写器的调整，也在同一后台完成。</span></h3>
+          <p><span class="l-zh">可在 Niji AMS 中按天线调整借还站读写器（Impinj R700）的发射功率与读取范围。需要扩大读取范围，或误读到旁边的物品时，无需打开读写器自身的设置画面。</span></p>
           <ul class="ticks">
-            <li><span class="l-zh">集中查看读取器的运行与通信状态</span></li>
+            <li><span class="l-zh">集中查看读写器的运行与通信状态</span></li>
             <li><span class="l-zh">在借还站的设置中也可进行相同调整</span></li>
             <li><span class="l-zh">需在借还站的电脑上安装连接程序</span></li>
           </ul>
@@ -513,12 +543,12 @@
         <h2 class="ttl"><span class="l-zh"><span class="ph">够不够用？</span><span class="ph">是否闲置？</span><span class="ph">用数据判断。</span></span></h2>
       </div>
       <div>
-        <p class="lead"><span class="l-zh">当前需处理的事项；借出、归还、逾期与下落不明的趋势；各资产类别的使用率、常用物品与闲置物品、繁忙的星期与时段，以及已确认的遗失。可按期间、基地、资产类别切换，点击数字或图表即可打开对应清单。</span></p>
+        <p class="lead"><span class="l-zh">当前需处理的事项；借出、归还、逾期与下落不明的趋势；各品类的使用率、借出最多的产品、长期闲置资产、按星期与时段的使用量，以及确认遗失数。可按期间、基地、资产类别切换，点击数字或图表即可打开对应清单。</span></p>
       </div>
     </div>
-    <div class="wide-shot"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view scroll" tabindex="0" role="region" aria-labelledby="kpiCap"><img class="l-zh" src="img/kpi-zh.webp" width="1600" height="7206" alt="完整的仪表板：当前需处理事项、关键数字、各资产类别当前状态、使用情况、导入效果、最近的事件（虚构数据）" loading="lazy" decoding="async"></div><p class="scroll-hint" aria-hidden="true"><span class="l-zh">滚动查看完整仪表板</span></p></div><span id="kpiCap" class="sr-only"><span class="l-zh">完整的仪表板。在框内滚动即可看到全部</span></span></div>
+    <div class="wide-shot"><div class="browser app" style="--app-side:18.7408%"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="app__top"><img class="l-zh" src="img/kpi-top-zh.webp" width="1600" height="75" alt="" loading="lazy" decoding="async"></div><div class="app__side"><img class="l-zh" src="img/kpi-menu-zh.webp" width="512" height="1699" alt="" loading="lazy" decoding="async"></div><div class="view scroll" tabindex="0" role="region" aria-labelledby="kpiCap"><img class="l-zh" src="img/kpi-main0-zh.webp" width="1600" height="169" alt="完整的仪表板：待处理、关键数字、各资产类别状态、使用情况、导入成效、最近事件（虚构数据）" loading="lazy" decoding="async"><img class="l-zh app__pin" src="img/kpi-main1-zh.webp" width="1600" height="86" alt="" loading="lazy" decoding="async"><img class="l-zh" src="img/kpi-main2-zh.webp" width="1600" height="4613" alt="" loading="lazy" decoding="async"></div><p class="scroll-hint" aria-hidden="true"><span class="l-zh">滚动查看完整仪表板</span></p></div><span id="kpiCap" class="sr-only"><span class="l-zh">完整的仪表板。在框内滚动即可看到全部</span></span></div>
     <div class="pillars">
-      <div class="pillar"><p class="no">FLOOR MANAGER</p><h3><span class="l-zh">现场管理者</span></h3><p><span class="l-zh">每天先看需要处理的事项：逾期、疑似标签损坏、停止工作的读取器。</span></p></div>
+      <div class="pillar"><p class="no">FLOOR MANAGER</p><h3><span class="l-zh">现场管理者</span></h3><p><span class="l-zh">每天先看需要处理的事项：逾期、疑似标签损坏、停止工作的读写器。</span></p></div>
       <div class="pillar"><p class="no">DEPARTMENT HEAD</p><h3><span class="l-zh">部门负责人</span></h3><p><span class="l-zh">根据使用率与闲置物品，决定增购、调配或削减。</span></p></div>
       <div class="pillar"><p class="no">APPROVER</p><h3><span class="l-zh">审批人</span></h3><p><span class="l-zh">从最早的开始，处理待确认的报废与遗失。</span></p></div>
     </div>
@@ -534,11 +564,11 @@
         <div class="row__text">
           <p class="eyebrow">Handheld<span class="j l-zh">手持终端查找</span></p>
           <h3><span class="l-zh">越靠近，声音与显示越强。</span></h3>
-          <p><span class="l-zh">选择存放位置，用手持终端批量盘点。未读取到的物品直接进入“查找”，即使被放在作业区的某个角落，也能凭信号强弱找到。</span></p>
+          <p><span class="l-zh">选择位置，用手持终端批量盘点。未读取到的物品直接进入“查找”，即使被放在作业区的某个角落，也能凭信号强弱找到。</span></p>
           <ul class="ticks">
             <li><span class="l-zh">无论读取多少次，同一物品只计一次，可多人多台分工</span></li>
             <li><span class="l-zh">在已登记的终端上，读取员工卡即可登录，并可当场换人使用</span></li>
-            <li><span class="l-zh">可在货架前批量读取，一次登记存放位置</span></li>
+            <li><span class="l-zh">可在货架前批量读取，一次登记位置</span></li>
           </ul>
         </div>
       </article>
@@ -571,35 +601,35 @@
     <div class="head2">
       <div>
         <p class="eyebrow">Hardware<span class="j l-zh">配套设备</span></p>
-        <h2 class="ttl"><span class="l-zh"><span class="ph">放置、手持、通过，</span><span class="ph">为每个场景配置合适的读取器。</span></span></h2>
+        <h2 class="ttl"><span class="l-zh"><span class="ph">放置、手持、通过，</span><span class="ph">为每个场景配置合适的读写器。</span></span></h2>
       </div>
-      <p class="lead"><span class="l-zh">借还站使用 Impinj R700 读取器与 Times-7 天线，盘点与查找使用手持终端，根据现场规模与使用方式灵活组合。</span></p>
+      <p class="lead"><span class="l-zh">借还站使用 Impinj R700 读写器与 Times-7 天线，盘点与查找使用手持终端，根据现场规模与使用方式灵活组合。</span></p>
     </div>
     <div class="device stationkit">
       <figure class="kitpair">
         <div class="kitpair__item kitpair__item--ant"><img src="img/device-times7-a1130.webp" width="900" height="877" loading="lazy" decoding="async" alt="Times-7 A1130 近场天线（图片提供：Times-7 Research Ltd.）"><span class="kitpair__label">Times-7 A1130<small><span class="l-zh">近场天线</span></small></span></div>
         <svg class="kitpair__cable" viewBox="0 0 120 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 20C34 2 86 38 118 20" stroke-dasharray="4 4" stroke-width="2"/><circle cx="2" cy="20" r="2.5" fill="currentColor"/><circle cx="118" cy="20" r="2.5" fill="currentColor"/></svg>
-        <div class="kitpair__item kitpair__item--rdr"><img src="img/device-impinj-r700.webp" width="360" height="337" loading="lazy" decoding="async" alt="Impinj R700 固定式 RFID 读取器（图片提供：Impinj, Inc.）"><span class="kitpair__label">Impinj R700<small><span class="l-zh">RFID 读取器</span></small></span></div>
+        <div class="kitpair__item kitpair__item--rdr"><img src="img/device-impinj-r700.webp" width="360" height="337" loading="lazy" decoding="async" alt="Impinj R700 固定式 RFID 读写器（图片提供：Impinj, Inc.）"><span class="kitpair__label">Impinj R700<small><span class="l-zh">RFID 读写器</span></small></span></div>
       </figure>
       <div class="txt">
         <p class="eyebrow">Station kit<span class="j l-zh">借还站设备</span></p>
         <h3><span class="l-zh">连接 Impinj R700 与 Times-7 天线使用</span></h3>
-        <p><span class="l-zh">借还站由 Impinj 的固定式 RFID 读取器 R700 连接 Times-7 的近场天线 A1130 组成。天线作为读取垫，批量读取放在上面的物品。电源与通信只需一根网线（PoE）。</span></p>
+        <p><span class="l-zh">借还站由 Impinj 的固定式 RFID 读写器 R700 连接 Times-7 的近场天线 A1130 组成。天线作为读取垫，批量读取放在上面的物品。电源与通信只需一根网线（PoE）。</span></p>
         <p class="credit"><span class="l-zh">图片提供：Impinj, Inc.（R700）、Times-7 Research Ltd.（A1130）</span></p>
       </div>
     </div>
     <div class="device handkit">
-      <figure><img class="l-zh" src="img/devices_handheld_zh.webp" width="1560" height="1200" loading="lazy" decoding="async" alt="手持 RFID 读取器（DENSO WAVE SP2）及装于其上的 Android 终端（Bluebird HF550X），屏幕为 Niji AMS Scan 的查找界面（虚构的演示数据）"></figure>
+      <figure><img class="l-zh" src="img/devices_handheld_zh.webp" width="1560" height="1200" loading="lazy" decoding="async" alt="手持 RFID 读写器（DENSO WAVE SP2）及装于其上的 Android 终端（Bluebird HF550X），屏幕为 Niji AMS Scan 的查找界面（虚构的演示数据）"></figure>
       <div class="txt">
         <p class="eyebrow">Handheld kit<span class="j l-zh">手持终端设备</span></p>
         <h3><span class="l-zh">在 DENSO WAVE SP2 上装载 Android 终端使用</span></h3>
-        <p><span class="l-zh">盘点与查找时，在手持 RFID 读取器 SP2 上装载 Android 终端（如 Bluebird HF550X），使用 Niji AMS Scan 应用。越靠近目标物品，接近度刻度与声音越强。</span></p>
+        <p><span class="l-zh">盘点与查找时，在手持 RFID 读写器 SP2 上装载 Android 终端（如 Bluebird HF550X），使用 Niji AMS Scan 应用。越靠近目标物品，接近度刻度与声音越强。</span></p>
         <p class="credit"><span class="l-zh">图片：DENSO WAVE INCORPORATED（SP2）与 Bluebird Inc.（HF550X）的官方图片，屏幕中放入了 Niji AMS Scan 的界面</span></p>
       </div>
     </div>
     <div class="kit">
-      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-reader"/></svg><h3><span class="l-zh">固定式读取器与天线</span></h3><p><span class="l-zh">Impinj R700 与 Times-7 天线。可用作借还站的读取垫，或安装在出入口，批量读取放置或通过的物品。</span></p><span class="model">STATION / GATE</span></div>
-      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-scanner"/></svg><h3><span class="l-zh">手持读取器</span></h3><p><span class="l-zh">装载 Android 终端使用，用于盘点、查找及在货架前批量登记。</span></p><span class="model">HANDHELD</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-reader"/></svg><h3><span class="l-zh">固定式读写器与天线</span></h3><p><span class="l-zh">Impinj R700 与 Times-7 天线。可用作借还站的读取垫，或安装在出入口，批量读取放置或通过的物品。</span></p><span class="model">STATION / GATE</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-scanner"/></svg><h3><span class="l-zh">手持读写器</span></h3><p><span class="l-zh">装载 Android 终端使用，用于盘点、查找及在货架前批量登记。</span></p><span class="model">HANDHELD</span></div>
       <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-qr"/></svg><h3><span class="l-zh">印有二维码的 RFID 标签</span></h3><p><span class="l-zh">标签无法读取时，可用表面的二维码添加，继续借还。</span></p><span class="model">TAG</span></div>
       <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-card"/></svg><h3><span class="l-zh">您现有的员工卡</span></h3><p><span class="l-zh">兼容的员工卡刷卡登记后，即可直接用于借还站的身份确认。</span></p><span class="model">ID CARD</span></div>
     </div>
@@ -675,7 +705,7 @@
       <article class="voice">
         <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-bell"/></svg><span><span class="l-zh">现场管理者</span></span></p>
         <blockquote><span class="l-zh">“通知希望发到每天都在看的聊天工具里。”</span></blockquote>
-        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-zh">我们的思路</span></b><span class="l-zh">逾期、错放与读取器异常，除邮件外也发送到企业内部聊天工具。</span></p></div>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-zh">我们的思路</span></b><span class="l-zh">逾期、位置不符与读写器异常，除邮件外也发送到企业内部聊天工具。</span></p></div>
       </article>
       <article class="voice">
         <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-globe"/></svg><span><span class="l-zh">海外基地管理者</span></span></p>
@@ -728,7 +758,7 @@
       <details><summary><span class="q">Q1</span><span><span class="l-zh">现场人员也需要登录吗？</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-zh">无需密码。在借还站只需放上员工卡，即可记录操作人；已登记的手持终端也可用员工卡使用。使用管理后台及登记手持终端时，才需要密码与验证应用登录。</span></p></div></details>
       <details><summary><span class="q">Q2</span><span><span class="l-zh">海外基地也能使用吗？</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-zh">界面支持日文、英文与简体中文，每个人可选择自己的语言。借还站会切换为员工卡持有人的语言。</span></p></div></details>
       <details><summary><span class="q">Q3</span><span><span class="l-zh">标签损坏怎么办？</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-zh">在借还站用表面的二维码或管理编号添加后，即可照常借还。系统会将疑似标签无法读取的物品通知管理员，更换标签后仍延续同一物品的历史记录。</span></p></div></details>
-      <details><summary><span class="q">Q4</span><span><span class="l-zh">使用哪些读取器？</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-zh">借还站使用 Impinj 的 R700 读取器与 Times-7 的 A1130 近场天线；盘点与查找则在 DENSO WAVE 的手持读取器 SP2 上装载 Android 终端（如 Bluebird HF550X）使用。其他机型请咨询我们。</span></p></div></details>
+      <details><summary><span class="q">Q4</span><span><span class="l-zh">使用哪些读写器？</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-zh">借还站使用 Impinj 的 R700 读写器与 Times-7 的 A1130 近场天线；盘点与查找则在 DENSO WAVE 的手持读写器 SP2 上装载 Android 终端（如 Bluebird HF550X）使用。其他机型请咨询我们。</span></p></div></details>
       <details><summary><span class="q">Q5</span><span><span class="l-zh">网络或电源中断时怎么办？</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-zh">借还站画面会提示连接中断，恢复后自动继续。中断期间的借还可先做记录，之后在管理后台补录。历史记录中会同时保留实际时间与录入时间。</span></p></div></details>
       <details><summary><span class="q">Q6</span><span><span class="l-zh">可以小规模起步吗？</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-zh">可以。从一个存放区、一个资产类别开始，再逐步扩展到更多基地与物品种类。区域设定为可选，之后也可追加。</span></p></div></details>
     </div>
@@ -753,7 +783,7 @@
   
   <ul class="l-zh">
     <li>本页截图均使用虚构数据。</li>
-    <li>读取器、天线与终端图片：Impinj, Inc.（R700）、Times-7 Research Ltd.（A1130）、DENSO WAVE INCORPORATED（SP2）与 Bluebird Inc.（HF550X）的官方图片，已去除背景，HF550X 的屏幕中放入了 Niji AMS Scan 的界面。</li>
+    <li>读写器、天线与终端图片：Impinj, Inc.（R700）、Times-7 Research Ltd.（A1130）、DENSO WAVE INCORPORATED（SP2）与 Bluebird Inc.（HF550X）的官方图片，已去除背景，HF550X 的屏幕中放入了 Niji AMS Scan 的界面。</li>
     <li>“两种使用方式”中的照片为使用场景示意图，其中的画面为填入虚构数据的真实界面。</li>
     <li>功能、画面及规格如有变更，恕不另行通知。</li>
     <li>各产品名称与公司名称均为各公司的商标或注册商标。另请参阅<a class="tlink" href="../trademarks/zh.html">［ 关于商标 ］</a>。</li>
@@ -790,6 +820,19 @@
   <div class="base"><span>© 2026 株式会社虹 / Niji Inc.</span></div>
 </footer>
 
+<script>
+/* 言語の切り替え: 選んだ後・外を押した時・Esc で閉じる（このページだけ） */
+(function () {
+  var d = document.querySelector('.langm');
+  if (!d) return;
+  document.addEventListener('click', function (e) {
+    if (d.open && (!d.contains(e.target) || e.target.closest('[data-lang-btn]'))) d.open = false;
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); }
+  });
+})();
+</script>
 <script>
 /* 機能の節のステーション: スクロールで STEP の画面を切り替える（このページだけ） */
 (function () {

@@ -40,6 +40,33 @@
   .hero__media.screen .browser{ max-width:none; width:118%; flex:none }
   @media (max-width:900px){ .hero__media.screen{ height:auto; padding:0 0 44px var(--pad) } .hero__media.screen .browser{ width:140% } }
   .browser{ position:relative }
+  /* 言語の切り替え: 地球儀のアイコン＋今の言語。押すと 3 つの言語が出る（JavaScript が無くても開く） */
+  .langm{ position:relative }
+  .langm summary{ list-style:none; display:inline-flex; align-items:center; gap:8px; height:40px; padding:0 10px; border-radius:6px; cursor:pointer; color:var(--ink); font-size:13px; letter-spacing:.03em; white-space:nowrap; transition:background .16s ease }
+  .langm summary::-webkit-details-marker{ display:none }
+  .langm summary:hover, .langm[open] summary{ background:#EEF1F6 }
+  .langm summary:focus-visible{ outline:2px solid var(--pc); outline-offset:2px }
+  .langm__globe{ width:20px; height:20px; flex:none }
+  .langm__chev{ width:12px; height:12px; flex:none; color:var(--sub); transition:transform .2s ease }
+  .langm[open] .langm__chev{ transform:rotate(180deg) }
+  .langm__menu{ position:absolute; right:0; top:calc(100% + 8px); min-width:176px; padding:6px; background:#fff; border:1px solid var(--line); border-radius:10px; box-shadow:0 18px 40px -14px rgba(14,32,56,.28), 0 2px 6px rgba(14,32,56,.06); animation:langmIn .18s cubic-bezier(.2,.7,.2,1) }
+  @keyframes langmIn{ from{ opacity:0; transform:translateY(-6px) } }
+  .langm__menu :is(button, a){ display:flex; align-items:center; justify-content:space-between; width:100%; min-height:44px; padding:0 12px; border:0; border-radius:6px; background:transparent; color:var(--body); font:400 14px/1.2 var(--sans); letter-spacing:.02em; text-align:left; text-decoration:none; cursor:pointer }
+  .langm__menu :is(button, a):hover{ background:#F4F6F9; color:var(--ink) }
+  .langm__menu :is(button, a):focus-visible{ outline:2px solid var(--pc); outline-offset:-2px }
+  .langm__menu :is([aria-pressed="true"], [aria-current="page"]){ color:var(--ink); font-weight:500 }
+  .langm__menu :is([aria-pressed="true"], [aria-current="page"])::after{ content:""; width:6px; height:11px; margin:-3px 3px 0 0; border:solid var(--pc); border-width:0 2px 2px 0; transform:rotate(45deg) }
+  @media (max-width:560px){ .langm summary{ height:44px; padding:0 8px } }
+  @media (prefers-reduced-motion:reduce){ .langm__menu{ animation:none } .langm__chev{ transition:none } }
+  /* 製品の画面の枠: 上の帯と左のメニューは止まったまま、本文だけがスクロールする（実物と同じ動き） */
+  .browser.app{ display:grid; grid-template-columns:var(--app-side) minmax(0,1fr) }
+  .browser.app .chrome, .browser.app .app__top{ grid-column:1 / -1 }
+  .app__top img, .app__side img, .browser.app .view.scroll img{ display:block; width:100%; height:auto }
+  .app__side{ position:relative; overflow-x:hidden; overflow-y:auto; scrollbar-width:thin; scrollbar-color:var(--line-2) transparent }
+  .app__side img{ position:absolute; inset:0 0 auto }
+  .browser.app .view.scroll{ max-height:min(72vh, 740px) }
+  .browser.app .app__pin{ position:sticky; top:0; z-index:1 }
+  @media (max-width:720px){ .browser.app{ grid-template-columns:minmax(0,1fr) } .app__side{ display:none } }
   .row__media.screen{ background:var(--stone) }
   .row__media.screen .browser{ max-width:none }
   .voices-head{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:72px; align-items:end; margin:104px 0 36px }
@@ -256,9 +283,12 @@
       <a href="#faq"><span class="l-en">FAQ</span></a>
     </nav>
     <div class="tools">
-      <div class="lang" role="group" aria-label="Language / 言語 / 语言">
-        <a href="./" hreflang="ja" lang="ja">日本語</a><span class="sep" aria-hidden="true">/</span><a href="en.html" hreflang="en" lang="en" aria-current="page">English</a><span class="sep" aria-hidden="true">/</span><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">中文</a>
-      </div>
+      <details class="langm">
+        <summary><svg class="langm__globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-globe"/></svg><span class="sr-only">Language / 言語 / 语言: </span><span class="langm__now"><span class="l-en">English</span></span><svg class="langm__chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+        <div class="langm__menu" role="group" aria-label="Language / 言語 / 语言">
+          <a href="./" hreflang="ja" lang="ja">日本語</a><a href="en.html" hreflang="en" lang="en" aria-current="page">English</a><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        </div>
+      </details>
       <a class="btn" href="../../contact.html?topic=inventory"><span class="l-en">Talk to us</span></a>
     </div>
   </div>
@@ -285,7 +315,7 @@
     <p class="hero__meta"><span>STATION</span><span>HANDHELD</span><span>ADMIN CONSOLE</span><span><span class="l-en">Japanese, English &amp; Chinese</span></span></p>
   </div>
   <div class="hero__media screen">
-    <div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-en" src="img/hero-en.webp" width="1600" height="1183" alt="Niji AMS admin dashboard showing items that need attention and counts of loans, returns, overdue and missing assets (fictional data)" fetchpriority="high" decoding="async"></div></div>
+    <div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-en" src="img/hero-en.webp" width="1600" height="1183" alt="Niji AMS admin dashboard showing action-required items and counts of loans, returns, overdue and missing assets (fictional data)" fetchpriority="high" decoding="async"></div></div>
   </div>
 </section>
 
@@ -489,11 +519,11 @@
         </div>
       </article>
       <article class="row" id="reader">
-        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/860"><img class="l-en" src="img/reader-en.webp" width="1600" height="1246" alt="Reader screen with a slider for each antenna’s transmit power and the state of each connection (IP addresses are documentation examples)" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/665"><img class="l-en" src="img/reader-en.webp" width="1600" height="964" alt="Reader screen with a slider for each antenna’s transmit power and the reading range: each detected tag with its signal strength and whether it is in range (fictional data)" loading="lazy" decoding="async"></div></div></div>
         <div class="row__text">
           <p class="no">07 READER</p>
           <h3><span class="l-en">Adjust the reader from the same console.</span></h3>
-          <p><span class="l-en">Change the transmit power of the station reader (Impinj R700) antenna by antenna from Niji AMS. Whether you need a wider reading range or are picking up items nearby, there is no need to open the reader’s own settings.</span></p>
+          <p><span class="l-en">Change the transmit power and reading range of the station reader (Impinj R700), antenna by antenna, from Niji AMS. Whether you need a wider reading range or are picking up items nearby, there is no need to open the reader’s own settings.</span></p>
           <ul class="ticks">
             <li><span class="l-en">Check reader activity and connection status in one place</span></li>
             <li><span class="l-en">The same adjustment is available from the station’s settings</span></li>
@@ -513,10 +543,10 @@
         <h2 class="ttl"><span class="l-en">Do you have enough? Is anything sitting idle? Decide with data.</span></h2>
       </div>
       <div>
-        <p class="lead"><span class="l-en">What needs action now. Loans, returns, overdue and missing over time. Utilisation by asset group, most-used and idle items, busy days and hours, and confirmed losses. Filter by period, site and asset group, and click a number or chart to open the list behind it.</span></p>
+        <p class="lead"><span class="l-en">What needs action now. Loans, returns, overdue and missing over time. Utilization by category, most borrowed products, idle assets, activity by day and hour, and confirmed losses. Filter by period, site and asset group, and click a number or chart to open the list behind it.</span></p>
       </div>
     </div>
-    <div class="wide-shot"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view scroll" tabindex="0" role="region" aria-labelledby="kpiCap"><img class="l-en" src="img/kpi-en.webp" width="1600" height="7589" alt="The whole dashboard: what needs attention now, key figures, current status by asset group, usage, impact and recent events (fictional data)" loading="lazy" decoding="async"></div><p class="scroll-hint" aria-hidden="true"><span class="l-en">Scroll to see the whole dashboard</span></p></div><span id="kpiCap" class="sr-only"><span class="l-en">The whole dashboard. Scroll inside the frame to see it all</span></span></div>
+    <div class="wide-shot"><div class="browser app" style="--app-side:18.7408%"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="app__top"><img class="l-en" src="img/kpi-top-en.webp" width="1600" height="75" alt="" loading="lazy" decoding="async"></div><div class="app__side"><img class="l-en" src="img/kpi-menu-en.webp" width="512" height="1699" alt="" loading="lazy" decoding="async"></div><div class="view scroll" tabindex="0" role="region" aria-labelledby="kpiCap"><img class="l-en" src="img/kpi-main0-en.webp" width="1600" height="169" alt="The whole dashboard: action required, key figures, status by asset group, utilization, impact and recent events (fictional data)" loading="lazy" decoding="async"><img class="l-en app__pin" src="img/kpi-main1-en.webp" width="1600" height="86" alt="" loading="lazy" decoding="async"><img class="l-en" src="img/kpi-main2-en.webp" width="1600" height="4613" alt="" loading="lazy" decoding="async"></div><p class="scroll-hint" aria-hidden="true"><span class="l-en">Scroll to see the whole dashboard</span></p></div><span id="kpiCap" class="sr-only"><span class="l-en">The whole dashboard. Scroll inside the frame to see it all</span></span></div>
     <div class="pillars">
       <div class="pillar"><p class="no">FLOOR MANAGER</p><h3><span class="l-en">Floor managers</span></h3><p><span class="l-en">Start each day with what needs action: overdue loans, suspected tag damage, readers that have stopped responding.</span></p></div>
       <div class="pillar"><p class="no">DEPARTMENT HEAD</p><h3><span class="l-en">Department heads</span></h3><p><span class="l-en">Use utilisation and idle items to decide what to add, move or retire.</span></p></div>
@@ -790,6 +820,19 @@
   <div class="base"><span>© 2026 株式会社虹 / Niji Inc.</span></div>
 </footer>
 
+<script>
+/* 言語の切り替え: 選んだ後・外を押した時・Esc で閉じる（このページだけ） */
+(function () {
+  var d = document.querySelector('.langm');
+  if (!d) return;
+  document.addEventListener('click', function (e) {
+    if (d.open && (!d.contains(e.target) || e.target.closest('[data-lang-btn]'))) d.open = false;
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); }
+  });
+})();
+</script>
 <script>
 /* 機能の節のステーション: スクロールで STEP の画面を切り替える（このページだけ） */
 (function () {
