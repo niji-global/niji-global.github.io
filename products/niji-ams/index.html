@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="ja" data-ui-lang="ja" data-lang-fixed>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<script>(function(){var d=document.documentElement;d.className+=' js';try{var q=new URLSearchParams(location.search).get('lang'),p={"ja":"./","en":"en.html","zh":"zh.html"};if(p[q]&&q!==d.getAttribute('data-ui-lang'))location.replace(p[q]+location.hash)}catch(e){}})();</script>
+<title>Niji AMS｜どこにあるか、誰が持っているかが分かる RFID 資産管理｜株式会社虹</title>
+<meta name="description" content="Niji AMS は、工具・治具・靴型など、現場で共用する資産に RFID タグを付け、拠点とロケーションごとに管理するシステムです。貸出と返却は社員証を置くだけ。棚卸と捜索はハンディで。在庫と貸出の状況は、管理画面でひと目で分かります。">
+<meta property="og:title" content="Niji AMS｜どこにあるか、誰が持っているかが分かる RFID 資産管理｜株式会社虹">
+<meta property="og:description" content="社員証を置くだけで貸出・返却。見つからないものには、探す手がかり。記録は消さずに残し、国際標準 GS1 EPCIS 2.0 で書き出せる。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="株式会社虹">
+<meta property="og:url" content="https://niji-global.com/products/niji-ams/">
+<meta property="og:image" content="https://niji-global.com/products/niji-ams/img/og.jpg">
+<meta property="og:image:alt" content="Niji AMS のステーションの画面（架空のデータ）">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://niji-global.com/products/niji-ams/">
+<link rel="alternate" hreflang="ja" href="https://niji-global.com/products/niji-ams/">
+<link rel="alternate" hreflang="en" href="https://niji-global.com/products/niji-ams/en.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://niji-global.com/products/niji-ams/zh.html">
+<link rel="alternate" hreflang="x-default" href="https://niji-global.com/products/niji-ams/">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Figtree:ital,wght@1,800&display=swap">
+<link rel="stylesheet" href="../../assets/css/products.css">
+<style>
+  /* Niji AMS の製品の色＝虹の藍（--s6） */
+  :root{ --pc:#4A50A0; --pc-text:#4A50A0; --pc-on-night:#B9BEF2 }
+  /* 製品の字のロゴ（製品の画面と同じ太い斜体） */
+  .pbar .pname img{ height:22px }
+  .pwm{ font:italic 800 19px/1 "Figtree",var(--sans); letter-spacing:-.01em; color:var(--ink) }
+  @media (max-width:560px){ .pwm{ font-size:17px } }
+  /* 画面の写しを置く面 */
+  .hero__media.screen{ display:flex; align-items:center; justify-content:flex-start; padding:56px 0 56px 6%; background:linear-gradient(160deg,#16294A,#1C3560) }
+  .hero__media.screen::after{ display:none }
+  .hero__media.screen .browser{ max-width:none; width:118%; flex:none }
+  @media (max-width:900px){ .hero__media.screen{ height:auto; padding:0 0 44px var(--pad) } .hero__media.screen .browser{ width:140% } }
+  .browser{ position:relative }
+  /* 言語の切り替え: 地球儀のアイコン＋今の言語。押すと 3 つの言語が出る（JavaScript が無くても開く） */
+  .langm{ position:relative }
+  .langm summary{ list-style:none; display:inline-flex; align-items:center; gap:8px; height:40px; padding:0 10px; border-radius:6px; cursor:pointer; color:var(--ink); font-size:13px; letter-spacing:.03em; white-space:nowrap; transition:background .16s ease }
+  .langm summary::-webkit-details-marker{ display:none }
+  .langm summary:hover, .langm[open] summary{ background:#EEF1F6 }
+  .langm summary:focus-visible{ outline:2px solid var(--pc); outline-offset:2px }
+  .langm__globe{ width:20px; height:20px; flex:none }
+  .langm__chev{ width:12px; height:12px; flex:none; color:var(--sub); transition:transform .2s ease }
+  .langm[open] .langm__chev{ transform:rotate(180deg) }
+  .langm__menu{ position:absolute; right:0; top:calc(100% + 8px); min-width:176px; padding:6px; background:#fff; border:1px solid var(--line); border-radius:10px; box-shadow:0 18px 40px -14px rgba(14,32,56,.28), 0 2px 6px rgba(14,32,56,.06); animation:langmIn .18s cubic-bezier(.2,.7,.2,1) }
+  @keyframes langmIn{ from{ opacity:0; transform:translateY(-6px) } }
+  .langm__menu :is(button, a){ display:flex; align-items:center; justify-content:space-between; width:100%; min-height:44px; padding:0 12px; border:0; border-radius:6px; background:transparent; color:var(--body); font:400 14px/1.2 var(--sans); letter-spacing:.02em; text-align:left; text-decoration:none; cursor:pointer }
+  .langm__menu :is(button, a):hover{ background:#F4F6F9; color:var(--ink) }
+  .langm__menu :is(button, a):focus-visible{ outline:2px solid var(--pc); outline-offset:-2px }
+  .langm__menu :is([aria-pressed="true"], [aria-current="page"]){ color:var(--ink); font-weight:500 }
+  .langm__menu :is([aria-pressed="true"], [aria-current="page"])::after{ content:""; width:6px; height:11px; margin:-3px 3px 0 0; border:solid var(--pc); border-width:0 2px 2px 0; transform:rotate(45deg) }
+  @media (max-width:560px){ .langm summary{ height:44px; padding:0 8px } }
+  @media (prefers-reduced-motion:reduce){ .langm__menu{ animation:none } .langm__chev{ transition:none } }
+  /* 製品の画面の枠: 上の帯と左のメニューは止まったまま、本文だけがスクロールする（実物と同じ動き） */
+  .browser.app{ display:grid; grid-template-columns:var(--app-side) minmax(0,1fr) }
+  .browser.app .chrome, .browser.app .app__top{ grid-column:1 / -1 }
+  .app__top img, .app__side img, .browser.app .view.scroll img{ display:block; width:100%; height:auto }
+  .app__side{ position:relative; overflow-x:hidden; overflow-y:auto; scrollbar-width:thin; scrollbar-color:var(--line-2) transparent }
+  .app__side img{ position:absolute; inset:0 0 auto }
+  .browser.app .view.scroll{ max-height:min(72vh, 740px) }
+  .browser.app .app__pin{ position:sticky; top:0; z-index:1 }
+  @media (max-width:720px){ .browser.app{ grid-template-columns:minmax(0,1fr) } .app__side{ display:none } }
+  .row__media.screen{ background:var(--stone) }
+  .row__media.screen .browser{ max-width:none }
+  .voices-head{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:72px; align-items:end; margin:104px 0 36px }
+  .voices-head h3{ font-family:var(--serif); font-weight:600; font-size:clamp(24px,2.4vw,32px); line-height:1.6; letter-spacing:.04em; margin:12px 0 0 }
+  html[data-ui-lang="en"] .voices-head h3{ letter-spacing:.005em; line-height:1.35 }
+  .voices-head p{ font-size:14.5px; line-height:2; color:var(--body); margin:0 }
+  .voices{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid var(--line-2) }
+  .voice{ padding:34px 32px 38px 0; border-bottom:1px solid var(--line-2); display:flex; flex-direction:column }
+  .voice + .voice{ padding-left:32px; border-left:1px solid var(--line) }
+  .voice:nth-child(3n+1){ padding-left:0; border-left:0 }
+  .voice .who{ display:flex; align-items:center; gap:10px; margin:0; font:500 11px/1.6 var(--mono); letter-spacing:.14em; color:var(--pc-text) }
+  .voice .who svg{ width:22px; height:22px; flex:none }
+  .voice .who span span{ font-family:inherit }
+  .voice blockquote{ margin:20px 0 24px; font-family:var(--serif); font-weight:600; font-size:20px; line-height:1.8; letter-spacing:.03em; color:var(--ink); text-indent:-.5em }
+  html[data-ui-lang="en"] .voice blockquote{ text-indent:-.4em; letter-spacing:0; line-height:1.55; font-size:19px }
+  .voice .ans{ display:grid; grid-template-columns:20px 1fr; gap:10px; align-items:start; font-size:13.5px; line-height:1.9; color:var(--body) }
+  .voice .ans svg{ width:18px; height:18px; color:var(--pc-text); margin-top:4px }
+  .voice .ans b{ display:block; font:500 10.5px/1.6 var(--mono); letter-spacing:.16em; color:var(--sub) }
+  .now{ margin-top:56px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:48px; align-items:center; background:var(--pc-soft); border-left:2px solid var(--pc); padding:36px 44px }
+  .now .k{ display:flex; align-items:center; gap:10px; margin:0; font:500 11px/1.6 var(--mono); letter-spacing:.16em; color:var(--pc-text) }
+  .now .k svg{ width:22px; height:22px }
+  .now blockquote{ margin:14px 0 0; font-family:var(--serif); font-weight:600; font-size:22px; line-height:1.75; letter-spacing:.03em; color:var(--ink); text-indent:-.5em }
+  html[data-ui-lang="en"] .now blockquote{ text-indent:-.4em; letter-spacing:0; line-height:1.5 }
+  .now p{ margin:0 0 14px; font-size:14px; line-height:2; color:var(--body) }
+  .invite{ margin-top:88px; padding-top:48px; border-top:1px solid var(--line-2); display:flex; flex-wrap:wrap; gap:28px 48px; align-items:center; justify-content:space-between }
+  .invite h3{ margin:0; font-family:var(--serif); font-weight:600; font-size:clamp(22px,2.2vw,28px); line-height:1.6; letter-spacing:.04em }
+  html[data-ui-lang="en"] .invite h3{ letter-spacing:.005em; line-height:1.35 }
+  .invite .small{ margin:10px 0 0; font-size:12.5px; line-height:1.9; color:var(--sub); max-width:46em }
+  @media (max-width:1080px){ .voices{ grid-template-columns:1fr 1fr } .voice:nth-child(3n+1){ padding-left:32px; border-left:1px solid var(--line) } .voice:nth-child(2n+1){ padding-left:0; border-left:0 } }
+  @media (max-width:900px){ .voices-head, .now{ grid-template-columns:1fr; gap:18px } .voices-head{ margin-top:72px } .now{ padding:28px 24px } }
+  @media (max-width:620px){ .voices{ grid-template-columns:1fr } .voice, .voice + .voice, .voice:nth-child(n){ padding:28px 0 30px; border-left:0 } }
+  .stationkit{ margin:56px 0 48px }
+  @media (min-width:821px){ .stationkit{ grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr) } }
+  .kitpair{ display:flex !important; align-items:flex-end; justify-content:center; gap:8px; padding:44px 36px 30px !important }
+  .kitpair__item{ display:flex; flex-direction:column; align-items:center; gap:14px; min-width:0 }
+  .kitpair__item img{ height:auto !important; max-height:none !important; filter:drop-shadow(0 14px 18px rgba(16,32,64,.16)) }
+  .kitpair__item--ant{ flex:0 1 52% } .kitpair__item--ant img{ width:100% }
+  .kitpair__item--rdr{ flex:0 1 34% } .kitpair__item--rdr img{ width:100% }
+  .kitpair__cable{ flex:0 0 auto; width:64px; align-self:center; color:#6E7A8A; margin-bottom:34px }
+  .kitpair__label{ font:500 11px/1.5 var(--mono); letter-spacing:.12em; color:var(--ink); text-align:center }
+  .kitpair__label small{ display:block; font:400 11.5px/1.6 var(--sans); letter-spacing:.04em; color:var(--sub) }
+  .stationkit + .kit, .handkit + .kit{ margin-top:0 }
+  .stationkit + .handkit{ margin:0 0 48px }
+  @media (min-width:821px){ .handkit{ grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr) } }
+  .handkit figure{ padding:30px 36px 26px }
+  .handkit figure img{ width:100%; max-width:440px; height:auto; max-height:none }
+  @media (max-width:820px){ .kitpair{ padding:30px 18px 22px !important } .kitpair__cable{ width:36px } }
+  .hh-seq{ display:flex; flex-direction:column; align-items:center; gap:26px; width:100% }
+  .hh-phone{ width:min(260px, 68%); border:9px solid #1E2733; border-radius:30px; overflow:hidden; background:#fff; box-shadow:var(--shadow) }
+  .hh-frames{ position:relative; aspect-ratio:1/2 }
+  .hh-frame{ position:absolute; inset:0; opacity:0; animation:hhFrame 10s infinite both; animation-delay:calc(var(--i) * 2.5s - 10s) }
+  .hh-frame img{ width:100%; height:100%; object-fit:cover; object-position:0 0; display:block }
+  @keyframes hhFrame{ 0%{ opacity:1 } 23%{ opacity:1 } 26%{ opacity:0 } 97%{ opacity:0 } 100%{ opacity:1 } }
+  .hh-steps{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; width:min(440px,100%) }
+  .hh-steps li{ border-top:2px solid var(--line-2); padding-top:8px; font-size:12.5px; line-height:1.6; color:var(--sub); animation:hhStep 10s infinite both; animation-delay:calc(var(--i) * 2.5s - 10s) }
+  .hh-steps b{ display:block; font:500 10.5px/1.6 var(--mono); letter-spacing:.14em }
+  @keyframes hhStep{ 0%, 23%{ color:var(--ink); border-top-color:var(--pc) } 26%, 97%{ color:var(--sub); border-top-color:var(--line-2) } 100%{ color:var(--ink); border-top-color:var(--pc) } }
+  @media (prefers-reduced-motion:reduce){
+    .hh-phone{ width:100%; border:0; border-radius:0; box-shadow:none; background:transparent }
+    .hh-frames{ aspect-ratio:auto; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px }
+    .hh-frame{ position:static; opacity:1; animation:none; border:6px solid #1E2733; border-radius:18px; overflow:hidden; aspect-ratio:1/2 }
+    .hh-steps li{ animation:none }
+  }
+  .hh-illust{ width:100%; max-width:380px; color:#55657A }
+  .hh-illust .faint{ stroke:#AEB9C6 }
+  .hh-illust .hit{ stroke:var(--pc); fill:var(--pc-soft); stroke-width:2 }
+  .hh-illust .hit-tag, .hh-illust .soft{ stroke:var(--pc); fill:var(--pc-soft) }
+  .wrap.notes{ padding-left:var(--pad); padding-right:var(--pad) }
+  .scrolly{ border-top:1px solid var(--line-2); padding:64px 0 24px }
+  .scrolly__intro{ display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:72px; align-items:end }
+  .scrolly .no{ font:500 12px/1 var(--mono); letter-spacing:.18em; color:var(--pc-text); display:flex; gap:12px; align-items:center; margin:0 }
+  .scrolly .no::after{ content:""; width:28px; height:1px; background:currentColor }
+  .scrolly h3{ font-family:var(--serif); font-weight:600; font-size:clamp(24px,2.3vw,32px); line-height:1.6; letter-spacing:.04em; margin:18px 0 0 }
+  html[data-ui-lang="en"] .scrolly h3{ letter-spacing:.005em; line-height:1.35 }
+  .scrolly__intro > p{ font-size:15px; line-height:2.05; color:var(--body); margin:0 }
+  .scrolly__stage{ display:none }
+  .scrolly__steps{ list-style:none; margin:48px 0 0; padding:0 }
+  .scrolly__step{ display:grid; gap:24px; padding:36px 0; border-top:1px solid var(--line) }
+  .scrolly__fig{ margin:0 }
+  .scrolly__fig .browser{ max-width:none }
+  .scrolly__fig .view{ aspect-ratio:auto }
+  .scrolly__fig .view img{ height:auto }
+  .scrolly__no{ margin:0; font:500 11px/1.6 var(--mono); letter-spacing:.18em; color:var(--pc-text) }
+  .scrolly__text h4{ margin:12px 0 14px; font-family:var(--serif); font-weight:600; font-size:clamp(22px,2.4vw,30px); line-height:1.55; letter-spacing:.04em; color:var(--ink) }
+  html[data-ui-lang="en"] .scrolly__text h4{ letter-spacing:.005em; line-height:1.3 }
+  .scrolly__text > p{ margin:0; font-size:15px; line-height:2.05; color:var(--body) }
+  .scrolly__spec{ margin:22px 0 0; border-top:1px solid var(--line-2) }
+  .scrolly__spec > div{ display:grid; grid-template-columns:7em 1fr; gap:16px; padding:11px 0; border-bottom:1px solid var(--line) }
+  html[data-ui-lang="en"] .scrolly__spec > div{ grid-template-columns:6.5em 1fr }
+  .scrolly__spec dt{ font:500 11px/1.9 var(--mono); letter-spacing:.12em; color:var(--sub) }
+  .scrolly__spec dd{ margin:0; font-size:14px; line-height:1.8; color:var(--ink) }
+  @media (min-width:981px){
+    html.js .scrolly__body{ display:grid; grid-template-columns:minmax(0,1.42fr) minmax(0,.58fr); gap:52px; margin-top:56px; align-items:start }
+    html.js .scrolly__stage{ display:block; position:sticky; top:calc(60px + max(24px, (100vh - 60px - 640px) / 2)) }
+    html.js .scrolly__stage .browser{ max-width:none }
+    html.js .scrolly__steps{ margin:0 }
+    html.js .scrolly__fig{ display:none }
+    html.js .scrolly__step{ min-height:78vh; align-content:center; padding:48px 0 48px 24px; border-top:0; border-left:1px solid var(--line-2); position:relative }
+    html.js .scrolly__step::before{ content:""; position:absolute; left:-1px; top:48px; bottom:48px; width:2px; background:var(--pc); transform:scaleY(0); transform-origin:top; transition:transform .5s ease }
+    html.js .scrolly__step.is-on::before{ transform:scaleY(1) }
+    html.js .scrolly__step:first-child{ min-height:64vh; align-content:start; padding-top:8px }
+    html.js .scrolly__step:first-child::before{ top:8px }
+  }
+  .scrolly__meter{ display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:14px }
+  .scrolly__count{ font:500 11px/1 var(--mono); letter-spacing:.18em; color:var(--sub) }
+  .scrolly__count b{ color:var(--pc-text); font-weight:500 }
+  .scrolly__bars{ display:flex; gap:6px }
+  .scrolly__bars i{ display:block; width:44px; height:2px; background:var(--line-2); transition:background .4s ease }
+  .scrolly__bars i.is-on{ background:var(--pc) }
+  .scrolly__view{ position:relative; aspect-ratio:1400/1025; background:#F4F5F8 }
+  .scrolly__shot{ position:absolute; inset:0; opacity:0; transform:translateY(20px) scale(.985); transition:opacity .55s ease, transform .75s cubic-bezier(.2,.7,.2,1) }
+  .scrolly__shot.is-on{ opacity:1; transform:none }
+  .scrolly__shot img{ width:100%; height:auto !important; object-fit:contain; display:block }
+  @media (prefers-reduced-motion:reduce){ .scrolly__shot, .scrolly__bars i, html.js .scrolly__step::before{ transition:none } }
+  @media (max-width:900px){ .scrolly{ padding:40px 0 12px } .scrolly__intro{ grid-template-columns:1fr; gap:16px } .scrolly__spec > div{ grid-template-columns:7em 1fr } }
+  .wide-shot{ margin-top:8px }
+  .wide-shot .browser{ max-width:none }
+  /* 状態の札（色だけでなく、●・○ の形と文字で区別） */
+  .plan dl{ margin:12px 0 18px; display:grid; grid-template-columns:auto 1fr; gap:2px 14px; font-size:12.5px; line-height:1.8 }
+  .plan dt{ color:var(--sub) } .plan dd{ margin:0; color:var(--ink) }
+  .cases td.out{ width:18% }
+  .kit .model{ display:block; margin-top:10px; font:500 10.5px/1.6 var(--mono); letter-spacing:.12em; color:var(--sub) }
+  /* 2 つの使い方（ステーション・ハンディ）。札の上は人物視点の場面（16:9）。今は静止画。動画が届いたら、同じ名前の .jpg を poster にして差し替える */
+  .ways{ display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:28px }
+  .way{ margin:0; background:#fff; border:1px solid var(--line); box-shadow:var(--shadow); display:flex; flex-direction:column }
+  .way__media{ margin:0; aspect-ratio:16/10; overflow:hidden; background:var(--stone) }
+  .way__media img{ display:block; width:100%; height:100%; object-fit:cover }
+  .way__txt{ padding:34px 36px; display:flex; flex-direction:column; flex:1 }
+  .way .no{ font:500 12px/1 var(--mono); letter-spacing:.18em; color:var(--pc-text); margin:0 0 14px }
+  .way h3{ font-family:var(--serif); font-weight:600; font-size:22px; line-height:1.6; margin:0 0 10px }
+  html[data-ui-lang="en"] .way h3{ line-height:1.35 }
+  .way p{ font-size:14px; line-height:2; color:var(--body); margin:0 }
+  .way .model{ margin-top:auto; padding-top:18px; font:500 10.5px/1.6 var(--mono); letter-spacing:.12em; color:var(--sub) }
+  .way .model span{ display:block; padding-top:14px; border-top:1px solid var(--line) }
+  @media (max-width:820px){ .ways{ grid-template-columns:1fr } .way__txt{ padding:26px 22px } }
+  /* PDF・控えの書き出し（組み立ての道具が html に snapshot を付ける）。動く部品を止め、全部を順に見せる */
+  html.snapshot .hh-phone{ width:100%; border:0; border-radius:0; box-shadow:none; background:transparent }
+  html.snapshot .hh-frames{ aspect-ratio:auto; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px }
+  html.snapshot .hh-frame{ position:static; opacity:1; animation:none; border:5px solid #1E2733; border-radius:14px; overflow:hidden; aspect-ratio:1/2 }
+  html.snapshot .hh-steps{ width:100% }
+  html.snapshot .hh-steps li{ animation:none; color:var(--ink); border-top-color:var(--pc) }
+  html.js.snapshot .scrolly__body{ display:block; margin-top:0 }
+  html.js.snapshot .scrolly__stage{ display:none }
+  html.js.snapshot .scrolly__steps{ margin:48px 0 0 }
+  html.js.snapshot .scrolly__fig{ display:block }
+  html.js.snapshot .scrolly__step{ min-height:0; grid-template-columns:minmax(0,1.42fr) minmax(0,.58fr); gap:52px; align-items:start; padding:36px 0; border-left:0; border-top:1px solid var(--line) }
+  html.js.snapshot .scrolly__step::before{ display:none }
+  html.snapshot .browser .view.scroll{ max-height:none; overflow:visible }
+  html.snapshot .browser .scroll-hint{ display:none }
+</style>
+<script src="../../assets/js/analytics.js" async></script>
+<script src="../../assets/js/products.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://niji-global.com/"},{"@type":"ListItem","position":2,"name":"Niji AMS","item":"https://niji-global.com/products/niji-ams/"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main"><span class="l-ja">本文へ</span></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.4 15.4L21 21"/></symbol>
+    <symbol id="i-who" viewBox="0 0 24 24"><circle cx="9.5" cy="8" r="3.5"/><path d="M3 20c.8-3.6 3.2-5.5 6.5-5.5 1.4 0 2.6.3 3.6 1"/><path d="M16.5 15.2a2.2 2.2 0 1 1 2.3 2.2c-.5 0-.9.4-.9.9v.4M17.9 21v.01"/></symbol>
+    <symbol id="i-count" viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M8 9h8M8 13h8M8 17h4"/><path d="M14.5 17l1.5 1.5 3-3"/></symbol>
+    <symbol id="i-trail" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4v4h4"/><path d="M12 8v4.5l3 2"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.5 12.5V4H12l8.5 8.5-8 8z"/><circle cx="8" cy="8.5" r="1.4"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6-6-6-11a6 6 0 0 1 12 0c0 5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><circle cx="8.5" cy="11" r="2"/><path d="M5.8 15.5c.5-1.3 1.5-2 2.7-2s2.2.7 2.7 2"/><path d="M14 10h4.5M14 13.5h3"/></symbol>
+    <symbol id="i-scanner" viewBox="0 0 24 24"><path d="M8 3h8v18H8z"/><path d="M10.5 18h3"/><path d="M5 7.5a7 7 0 0 0 0 9M19 7.5a7 7 0 0 1 0 9"/></symbol>
+    <symbol id="i-bars" viewBox="0 0 24 24"><path d="M5 20v-6M10 20V9M15 20v-8M20 20V5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><path d="M5.5 10.5h13v10h-13z"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/><path d="M12 14.5v2.5"/></symbol>
+    <symbol id="i-split" viewBox="0 0 24 24"><path d="M3.5 5h7v14h-7zM13.5 5h7v14h-7z"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="12" r="3.5"/><path d="M11.5 12H21M17.5 12v3M20.5 12v2"/></symbol>
+    <symbol id="i-roles" viewBox="0 0 24 24"><circle cx="8" cy="8.5" r="3"/><circle cx="16.5" cy="8.5" r="3"/><path d="M2.5 19.5c.6-3.3 2.6-5 5.5-5s4.9 1.7 5.5 5"/><path d="M13.6 15.4c.8-.6 1.8-.9 2.9-.9 2.9 0 4.9 1.7 5.5 5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17"/><path d="M12 3.5c2.3 2.3 3.4 5.1 3.4 8.5s-1.1 6.2-3.4 8.5c-2.3-2.3-3.4-5.1-3.4-8.5S9.7 5.8 12 3.5z"/></symbol>
+    <symbol id="i-export" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M12 10v7M9.5 14.5L12 17l2.5-2.5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v13H3z"/><path d="M3.5 6.5L12 13l8.5-6.5"/></symbol>
+    <symbol id="i-reader" viewBox="0 0 24 24"><path d="M4 9h16v10H4z"/><path d="M8 13h8"/><path d="M9 5.5a5 5 0 0 1 6 0"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"/><path d="M14 14h2v2h-2zM18 18h2v2h-2zM18 14h2M14 18v2"/></symbol>
+    <symbol id="i-voice" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-4 3.5V16H4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 5h16l-6 7.5V19l-4-2v-4.5z"/></symbol>
+    <symbol id="i-blocks" viewBox="0 0 24 24"><path d="M4 14h7v6H4zM13 14h7v6h-7zM8.5 8h7v6h-7z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M3.5 11.5L20.5 4l-5 16-4-6.5z"/><path d="M11.5 13.5L20.5 4"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><path d="M4 6h16v14H4z"/><path d="M4 10h16M8 3.5V7M16 3.5V7"/><path d="M8 13.5h3v3H8z"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3.5 8h4l1.5-2.5h6L16.5 8h4v11h-17z"/><circle cx="12" cy="13.2" r="3.4"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-5"/><path d="M4 19.5h16"/></symbol>
+    <symbol id="i-cycle" viewBox="0 0 24 24"><path d="M19 12a7 7 0 1 1-2.05-4.95"/><path d="M19.5 4v4h-4"/></symbol>
+    <symbol id="i-handoff" viewBox="0 0 24 24"><path d="M4 9h12M13 6l3 3-3 3"/><path d="M20 15H8M11 12l-3 3 3 3"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5h4"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M3.5 8L12 4l8.5 4v9L12 21l-8.5-4z"/><path d="M3.5 8L12 12l8.5-4M12 12v9"/></symbol>
+    <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8.5 4L4 6.5 5.5 11l2-1v10h9V10l2 1L20 6.5 15.5 4c-.6 1.6-1.9 2.5-3.5 2.5S9.1 5.6 8.5 4z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13.5 6.5L19 12l-5.5 5.5"/></symbol>
+  </defs>
+</svg>
+
+
+<header id="njSiteBar">
+  <div class="in">
+    <a href="../../" aria-label="Niji Inc."><img src="../../assets/img/logo-niji.png" alt="Niji" width="52" height="33"></a>
+    <div class="bar-links">
+      <a class="back" href="../../#products">← PRODUCTS<span class="l-ja"> へ戻る</span></a>
+      <a class="back bar-contact" href="../../contact.html?topic=inventory"><span class="l-ja">お問い合わせ</span> →</a>
+    </div>
+  </div>
+</header>
+
+<div class="pbar">
+  <div class="in">
+    <a class="pname" href="#top" aria-label="Niji AMS"><img src="img/niji-ams-mark.svg" alt="" width="30" height="22"><span class="pwm">Niji AMS</span></a>
+    <nav aria-label="Niji AMS">
+      <a href="#how"><span class="l-ja">しくみ</span></a>
+      <a href="#features"><span class="l-ja">機能</span></a>
+      <a href="#targets"><span class="l-ja">管理できるもの</span></a>
+      <a href="#hardware"><span class="l-ja">機器</span></a>
+      <a href="#evolution"><span class="l-ja">進化</span></a>
+      <a href="#faq"><span class="l-ja">よくある質問</span></a>
+    </nav>
+    <div class="tools">
+      <details class="langm">
+        <summary><svg class="langm__globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-globe"/></svg><span class="sr-only">Language / 言語 / 语言: </span><span class="langm__now"><span class="l-ja">日本語</span></span><svg class="langm__chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+        <div class="langm__menu" role="group" aria-label="Language / 言語 / 语言">
+          <a href="./" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="en.html" hreflang="en" lang="en">English</a><a href="zh.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        </div>
+      </details>
+      <a class="btn" href="../../contact.html?topic=inventory"><span class="l-ja">相談する</span></a>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="hero__copy">
+    <p class="eyebrow">RFID asset management<span class="j l-ja">RFID 資産管理システム</span></p>
+    <h1>
+      <span class="name">Niji AMS</span>
+      <span class="copy l-ja"><span class="ph">どこにあるか。</span><br><span class="ph">誰が持っているか。</span><br><span class="ph">いつでも分かる。</span></span>
+      
+      
+    </h1>
+    <p class="lead l-ja">工具・治具・靴型など、現場で共用する資産に RFID タグを付け、拠点とロケーションごとに管理します。貸出と返却は、社員証と製品を置いて確定するだけ。棚卸と捜索は、ハンディで。在庫と貸出の状況は、管理画面でひと目で。</p>
+    
+    
+    <div class="btns">
+      <a class="btn" href="../../contact.html?topic=inventory"><span class="l-ja">画面を見ながら相談する</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--ghost" href="#how"><span class="l-ja">しくみを見る</span></a>
+    </div>
+    <p class="hero__meta"><span>STATION</span><span>HANDHELD</span><span>ADMIN CONSOLE</span><span><span class="l-ja">日本語・英語・中国語</span></span></p>
+  </div>
+  <div class="hero__media screen">
+    <div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-ja" src="img/hero-ja.webp" width="1600" height="1183" alt="Niji AMS の管理画面のダッシュボード。要対応の項目と、貸出数・返却数・貸出中・期限超過・所在不明の数が並ぶ（架空のデータ）" fetchpriority="high" decoding="async"></div></div>
+  </div>
+</section>
+
+<section class="sec" id="problems">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Problems<span class="j l-ja">現場の困りごと</span></p>
+        <h2 class="ttl"><span class="l-ja"><span class="ph">「あれ、どこ？」に、</span><span class="ph">毎日の時間が</span><span class="ph">消えている。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-ja">共用の資産は、使う人が多いほど、現場が広いほど、記録と実物がずれていきます。</span></p>
+    </div>
+    <div class="roles">
+      <div class="role"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-search"/></svg><p class="who">01</p><h3><span class="l-ja">見つからない</span></h3><p><span class="l-ja">持ち出されたものが、作業場のどこかに置かれたまま。探しているあいだ、仕事が止まります。</span></p></div>
+      <div class="role"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-who"/></svg><p class="who">02</p><h3><span class="l-ja">誰が持っているか分からない</span></h3><p><span class="l-ja">貸出の記録が紙や記憶頼みでは、返ってこないものに気づけません。</span></p></div>
+      <div class="role"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-count"/></svg><p class="who">03</p><h3><span class="l-ja">棚卸が重い</span></h3><p><span class="l-ja">数えるたびに、人も時間もまとめて取られます。</span></p></div>
+      <div class="role"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-trail"/></svg><p class="who">04</p><h3><span class="l-ja">経緯が残らない</span></h3><p><span class="l-ja">廃棄や紛失が、いつ、誰の判断だったのか。あとからたどれません。</span></p></div>
+    </div>
+    <div class="root-cause">
+      <b><span class="l-ja">原因は、ひとつ。</span></b>
+      <p><span class="l-ja">記録をつける作業が、ふだんの仕事の外にあること。Niji AMS では、置く・載せる・持ち歩くという動作の中で、RFID がまとめて読み取ります。</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--mist" id="ways">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Two ways to use<span class="j l-ja">2 つの使い方</span></p>
+        <h2 class="ttl"><span class="l-ja"><span class="ph">置いて、借りる。</span><span class="ph">持って、探す。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-ja">貸出・返却は、決まった場所に置くステーションで。棚卸と捜索は、持ち歩くハンディで。記録は、どちらも同じ管理画面に集まります。</span></p>
+    </div>
+    <div class="ways">
+      <article class="way">
+        <figure class="way__media"><img class="l-ja" src="media/ways_station_ja.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="ステーション。読み取りのマットに社員証を置こうとしているところ。画面には「社員証を置いてください」と出ている（画面は架空のデモのデータ）"></figure>
+        <div class="way__txt">
+          <p class="no">01 STATION</p>
+          <h3><span class="l-ja"><span class="ph">社員証と道具を</span><span class="ph">置くだけで、</span><span class="ph">貸出・返却</span></span></h3>
+          <p><span class="l-ja">貸し借りの場所に置く台です。読み取りのマットに社員証と道具をまとめて載せると、借りる物と返す物が画面に並び、確定すると記録されます。</span></p>
+          <p class="model"><span>IMPINJ R700 + TIMES-7 A1130</span></p>
+        </div>
+      </article>
+      <article class="way">
+        <figure class="way__media"><img class="l-ja" src="media/ways_handheld_ja.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="ハンディ。RFID リーダーに載せた Android の端末の Niji AMS Scan で、近さの目盛りを頼りに目当ての物を探す（画面は架空のデモのデータ）"></figure>
+        <div class="way__txt">
+          <p class="no">02 HANDHELD</p>
+          <h3><span class="l-ja"><span class="ph">持ち歩いて、</span><span class="ph">棚卸と捜索</span></span></h3>
+          <p><span class="l-ja">ロケーションごとにまとめて読み取って棚卸。見つからなかった製品は「探す」に切り替え、近づくほど強くなる表示と音で、目的の製品までたどり着けます。</span></p>
+          <p class="model"><span>DENSO WAVE SP2 + ANDROID</span></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--night" id="how">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">How it works<span class="j l-ja">しくみ</span></p>
+        <h2 class="ttl"><span class="l-ja"><span class="ph">タグを付けたら、</span><span class="ph">あとはいつもの動きのまま。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-ja">現場の人に、パスワードは要りません。社員証を置き、ものを載せて確定するだけ。借りるものと返すものは、自動で分かれます。</span></p>
+    </div>
+    <div class="steps">
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-tag"/></svg><p class="no">01 · CONSOLE</p><h3><span class="l-ja">タグを付けて、保管場所を決める</span></h3><p><span class="l-ja">タグと管理番号を結びつけ、拠点・建物・エリア・棚の階層で、それぞれの保管場所を決めます。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-card"/></svg><p class="no">02 · STATION</p><h3><span class="l-ja">社員証で貸出・返却</span></h3><p><span class="l-ja">社員証を置き、ものを載せて確定。借りるのか返すのかは、システムが見分けます。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-scanner"/></svg><p class="no">03 · HANDHELD</p><h3><span class="l-ja">棚卸・探す</span></h3><p><span class="l-ja">エリアごとにまとめて読み取り。見つからなかったものは、その場で探しに行けます。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-bars"/></svg><p class="no">04 · CONSOLE</p><h3><span class="l-ja">いまを見る</span></h3><p><span class="l-ja">期限超過、所在不明、保管場所違い。対応が必要な項目から順に並びます。</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="features">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Features<span class="j l-ja">機能</span></p>
+        <h2 class="ttl"><span class="l-ja"><span class="ph">現場の手間は増やさずに、</span><span class="ph">記録は確かに。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-ja">ステーションでの貸出・返却から、管理画面、記録、棚卸、RFID リーダーの調整まで。掲載の画面は、すべて架空のデータです。</span></p>
+    </div>
+    <article class="scrolly" id="station">
+      <div class="scrolly__intro">
+        <div>
+          <p class="no">01 STATION</p>
+          <h3><span class="l-ja">社員証を置いて、載せて、確定するだけ。</span></h3>
+        </div>
+        <p><span class="l-ja">数点から数十点をまとめて載せても、1 点ずつ確かめてから確定できます。借りないもの・返さないものは、その場で外せます。</span></p>
+      </div>
+      <div class="scrolly__body">
+        <div class="scrolly__stage">
+          <div class="scrolly__meter"><span class="scrolly__count">STEP <b>01</b> / 04</span><span class="scrolly__bars"><i class="is-on"></i><i></i><i></i><i></i></span></div>
+          <div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view scrolly__view"><div class="scrolly__shot is-on" data-shot="0"><img class="l-ja" src="img/station_ready-ja.webp" width="1400" height="881" alt="ステーションの最初の画面。「社員証を置いてください」と大きく表示され、読み取りマットの絵が出ている" loading="lazy" decoding="async"></div><div class="scrolly__shot" data-shot="1"><img class="l-ja" src="img/station_review-ja.webp" width="1400" height="1025" alt="ステーションに製品を置いた画面。読み取り済みの点数と、貸出・返却の内訳、1 点ごとの一覧" loading="lazy" decoding="async"></div><div class="scrolly__shot" data-shot="2"><img class="l-ja" src="img/station_confirm-ja.webp" width="1400" height="881" alt="ステーションの「最終確認」の画面。貸出と返却が 2 つの表に分かれ、返却期限・借りる人・1 点ごとの保管場所が並ぶ" loading="lazy" decoding="async"></div><div class="scrolly__shot" data-shot="3"><img class="l-ja" src="img/station_done-ja.webp" width="1400" height="881" alt="ステーションの完了の画面。貸した点数・返した点数と返却期限、保管場所を案内している" loading="lazy" decoding="async"></div></div></div>
+        </div>
+        <ol class="scrolly__steps">
+        <li class="scrolly__step is-on" data-step="0">
+          <figure class="scrolly__fig"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-ja" src="img/station_ready-ja.webp" width="1400" height="881" alt="ステーションの最初の画面。「社員証を置いてください」と大きく表示され、読み取りマットの絵が出ている" loading="lazy" decoding="async"></div></div></figure>
+          <div class="scrolly__text">
+            <p class="scrolly__no">STEP 1 · START</p>
+            <h4><span class="l-ja">置くだけで、誰かが分かる。</span></h4>
+            <p><span class="l-ja">最初の画面は、次にすることだけを大きく表示します。社員証を読み取りのマットに置けば、ログインなしで、誰の操作かが決まります。</span></p>
+            <dl class="scrolly__spec"><div><dt><span class="l-ja">本人確認</span></dt><dd><span class="l-ja">社員証を置くだけ。ログインなし</span></dd></div><div><dt><span class="l-ja">言語</span></dt><dd><span class="l-ja">社員証の人に合わせて日本語・英語・中国語</span></dd></div><div><dt><span class="l-ja">文字の大きさ</span></dt><dd><span class="l-ja">3 段階</span></dd></div></dl>
+          </div>
+        </li>
+        <li class="scrolly__step" data-step="1">
+          <figure class="scrolly__fig"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-ja" src="img/station_review-ja.webp" width="1400" height="1025" alt="ステーションに製品を置いた画面。読み取り済みの点数と、貸出・返却の内訳、1 点ごとの一覧" loading="lazy" decoding="async"></div></div></figure>
+          <div class="scrolly__text">
+            <p class="scrolly__no">STEP 2 · CHECK</p>
+            <h4><span class="l-ja">まとめて読み、<br>1 点ずつ確かめる。</span></h4>
+            <p><span class="l-ja">載せたものを RFID でまとめて読み取り、借りるものは青紫、返すものは緑の欄に自動で分けます。読み取っている間は、音で知らせます。借りないもの・返さないものは、その場で外せます。</span></p>
+            <dl class="scrolly__spec"><div><dt><span class="l-ja">読み取り</span></dt><dd><span class="l-ja">RFID でまとめて</span></dd></div><div><dt><span class="l-ja">振り分け</span></dt><dd><span class="l-ja">借りる・返すを自動で</span></dd></div><div><dt><span class="l-ja">返却期限</span></dt><dd><span class="l-ja">その場で選べる</span></dd></div><div><dt><span class="l-ja">表示されない物</span></dt><dd><span class="l-ja">QR・管理番号で追加</span></dd></div></dl>
+          </div>
+        </li>
+        <li class="scrolly__step" data-step="2">
+          <figure class="scrolly__fig"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-ja" src="img/station_confirm-ja.webp" width="1400" height="881" alt="ステーションの「最終確認」の画面。貸出と返却が 2 つの表に分かれ、返却期限・借りる人・1 点ごとの保管場所が並ぶ" loading="lazy" decoding="async"></div></div></figure>
+          <div class="scrolly__text">
+            <p class="scrolly__no">STEP 3 · CONFIRM</p>
+            <h4><span class="l-ja">内容を見直して、確定する。</span></h4>
+            <p><span class="l-ja">「次へ」を押すと、借りるものと返すものが 2 つの表に分かれて並びます。返却期限・借りる人・保管場所を見直し、「確定する」を押すと記録されます。直したいときは、前の画面に戻れます。</span></p>
+            <dl class="scrolly__spec"><div><dt><span class="l-ja">確定</span></dt><dd><span class="l-ja">「次へ」→「確定する」の 2 段階</span></dd></div><div><dt><span class="l-ja">借りる人</span></dt><dd><span class="l-ja">ほかの人・社外の相手にも変えられる</span></dd></div><div><dt><span class="l-ja">表示</span></dt><dd><span class="l-ja">1 点ごとの管理番号・製品・保管場所</span></dd></div></dl>
+          </div>
+        </li>
+        <li class="scrolly__step" data-step="3">
+          <figure class="scrolly__fig"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view"><img class="l-ja" src="img/station_done-ja.webp" width="1400" height="881" alt="ステーションの完了の画面。貸した点数・返した点数と返却期限、保管場所を案内している" loading="lazy" decoding="async"></div></div></figure>
+          <div class="scrolly__text">
+            <p class="scrolly__no">STEP 4 · DONE</p>
+            <h4><span class="l-ja">終わったら、戻す場所まで。</span></h4>
+            <p><span class="l-ja">確定すると、貸した数・返した数と返却期限を表示。返したものは、どこへ何点戻すかを案内します。記録は履歴に残り、あとで訂正しても、もとの記録は消えません。</span></p>
+            <dl class="scrolly__spec"><div><dt><span class="l-ja">表示</span></dt><dd><span class="l-ja">貸した数・返した数・返却期限</span></dd></div><div><dt><span class="l-ja">案内</span></dt><dd><span class="l-ja">戻す場所と点数</span></dd></div><div><dt><span class="l-ja">記録</span></dt><dd><span class="l-ja">訂正しても消えない履歴</span></dd></div></dl>
+          </div>
+        </li>
+        </ol>
+      </div>
+    </article>
+    <div class="rows">
+      <article class="row" id="console">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1366/1097"><img class="l-ja" src="img/items-ja.webp" width="1600" height="1285" alt="管理画面の個体の一覧（工具）。管理番号・製品と型番・シリアル番号・状態・保持者と返却期限・ロケーションが並ぶ" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">02 ADMIN CONSOLE</p>
+          <h3><span class="l-ja">いま、どこに、誰が。1 行で分かる。</span></h3>
+          <p><span class="l-ja">「使用中」「利用可能」「所在不明」「保管場所違い」。状態に加えて、保持者、返却期限、現在のロケーションと保管場所が 1 行にそろいます。</span></p>
+          <ul class="ticks">
+            <li><span class="l-ja">管理番号・型番の前方一致、状態、ロケーション、点検期限で絞り込み</span></li>
+            <li><span class="l-ja">取引先やメディアへの社外の貸出も、相手と期限ごとに管理</span></li>
+            <li><span class="l-ja">廃棄・紛失は、現場が申請し、承認者が確定</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="row" id="search">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/885"><img class="l-ja" src="img/missing-ja.webp" width="1600" height="1283" alt="所在不明の個体の一覧。捜索の手がかりとして、最終読取・保管場所・最終ロケーションが並ぶ" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">03 SEARCH CLUES</p>
+          <h3><span class="l-ja">見つからないものに、探す手がかりを。</span></h3>
+          <p><span class="l-ja">所在不明の製品には、最終読取、保管場所、最終ロケーションが並びます。手がかりが同じエリアを指すときは、最初に探すエリアも示します。広い施設でも、どこから探せばよいかが分かります。</span></p>
+          <ul class="ticks">
+            <li><span class="l-ja">保管場所と異なるロケーションで読み取られた製品は「保管場所違い」と表示</span></li>
+            <li><span class="l-ja">出入口の RFID リーダーの通過記録も、手がかりとして残る</span></li>
+            <li><span class="l-ja">タグが読めていない疑いのあるものを、管理者へ通知</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="row" id="locations">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1366/1010"><img class="l-ja" src="img/locations-ja.webp" width="1600" height="1183" alt="拠点とロケーションの階層。建物・エリア・棚ごとに、個体数・使用中・所在不明・保管場所違いの数が並ぶ" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">04 LOCATIONS &amp; AREAS</p>
+          <h3><span class="l-ja">広い施設でも、探す範囲を絞れる。</span></h3>
+          <p><span class="l-ja">ロケーションは、拠点・建物・エリア・棚と、現場の形のまま組み立てられます。エリアを決めておけば、見つからない製品を「どのエリアを探せばよいか」まで絞り込めます。エリアの設定は、あとからでも構いません。</span></p>
+          <ul class="ticks">
+            <li><span class="l-ja">建物・エリア・棚ごとに、個体数・使用中・所在不明・保管場所違いを集計</span></li>
+            <li><span class="l-ja">工具・治具・靴型・設備などを、資産区分ごとに分けて表示</span></li>
+            <li><span class="l-ja">棚に貼るロケーションラベルを、画面から印刷</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="row" id="record">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/680"><img class="l-ja" src="img/detail-ja.webp" width="1600" height="986" alt="1 点の履歴。登録・貸出・修理・返却が、時刻・その後の状態・保持者とともに並ぶ" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">05 RECORD &amp; CONNECT</p>
+          <h3><span class="l-ja">記録は消さない。知らせは先回りする。</span></h3>
+          <p><span class="l-ja">ものが動くたびに、誰が・いつ・どこで・何をしたかを記録します。間違いは消さずに「訂正」として重ねるので、あとから経緯をたどれます。</span></p>
+          <ul class="ticks">
+            <li><span class="l-ja">国際標準 GS1 EPCIS 2.0（JSON-LD）と CSV で書き出し、ほかのシステムと連携</span></li>
+            <li><span class="l-ja">返却期限の前日と、過ぎたときに、持っている人へメールで通知。管理者には毎朝まとめて</span></li>
+            <li><span class="l-ja">通信や電源が止まっていた間の貸出・返却も、控えをもとに後から入力できる</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="row" id="stocktake">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1366/860"><img class="l-ja" src="img/stocktake-ja.webp" width="1600" height="1007" alt="確定した棚卸の結果。読取済み・未検出・他のロケーションで発見・開始後に移動の数と、未検出の一覧が並ぶ" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">06 STOCKTAKE</p>
+          <h3><span class="l-ja">読んで、締める。台帳がそろう。</span></h3>
+          <p><span class="l-ja">ハンディでロケーションごとに読み取り、内容を確認して確定します。結果は「読取済み」「未検出」「他のロケーションで発見」に分かれて残り、貸出中でないのに見つからない製品は「所在不明」として捜索の対象になります。</span></p>
+          <ul class="ticks">
+            <li><span class="l-ja">棚卸の途中で貸出・返却されたものは「動いた物」に分け、新しい記録を残す</span></li>
+            <li><span class="l-ja">締めるまで、台帳は変わらない。途中でやめることもできる</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="row" id="reader">
+        <div class="row__media screen"><div class="browser"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="view" style="aspect-ratio:1104/665"><img class="l-ja" src="img/reader-ja.webp" width="1600" height="964" alt="RFID リーダーの画面。アンテナごとの電波出力の調整と、読み取り範囲。検出中のタグごとに受信強度と、範囲内・範囲外が並ぶ（架空のデータ）" loading="lazy" decoding="async"></div></div></div>
+        <div class="row__text">
+          <p class="no">07 READER</p>
+          <h3><span class="l-ja">RFID リーダーの調整も、いつもの画面で。</span></h3>
+          <p><span class="l-ja">ステーションの RFID リーダー（Impinj R700）の電波出力と読み取り範囲を、アンテナごとに Niji AMS から変えられます。読み取り範囲を広げたいとき、隣の製品まで読み取ってしまうとき。RFID リーダーの設定画面を開かずに調整できます。</span></p>
+          <ul class="ticks">
+            <li><span class="l-ja">RFID リーダーの稼働と通信の状態をまとめて確認</span></li>
+            <li><span class="l-ja">ステーションの設定からも、同じ調整ができる</span></li>
+            <li><span class="l-ja">ステーションの PC に、接続プログラムを入れて使います</span></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--mist" id="insights">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Insights<span class="j l-ja">ダッシュボード</span></p>
+        <h2 class="ttl"><span class="l-ja"><span class="ph">足りているか。</span><span class="ph">遊んでいるか。</span><span class="ph">数字で判断する。</span></span></h2>
+      </div>
+      <div>
+        <p class="lead"><span class="l-ja">要対応の項目。貸出・返却・期限超過・所在不明の推移。品目別の稼働率、貸出回数の多い製品、長期未使用の資産、曜日・時間帯別の利用件数、紛失確定数まで。期間・拠点・資産区分で切り替えられ、数字やグラフを押せば、その中身の一覧が開きます。</span></p>
+      </div>
+    </div>
+    <div class="wide-shot"><div class="browser app" style="--app-side:18.7408%"><div class="chrome"><i></i><i></i><i></i><b></b></div><div class="app__top"><img class="l-ja" src="img/kpi-top-ja.webp" width="1600" height="75" alt="" loading="lazy" decoding="async"></div><div class="app__side"><img class="l-ja" src="img/kpi-menu-ja.webp" width="512" height="1699" alt="" loading="lazy" decoding="async"></div><div class="view scroll" tabindex="0" role="region" aria-labelledby="kpiCap"><img class="l-ja" src="img/kpi-main0-ja.webp" width="1600" height="169" alt="ダッシュボードの全体。要対応、貸出・返却・期限超過・所在不明の数、資産区分別の状態、利用状況、導入効果、最近のイベント（架空のデータ）" loading="lazy" decoding="async"><img class="l-ja app__pin" src="img/kpi-main1-ja.webp" width="1600" height="86" alt="" loading="lazy" decoding="async"><img class="l-ja" src="img/kpi-main2-ja.webp" width="1600" height="4613" alt="" loading="lazy" decoding="async"></div><p class="scroll-hint" aria-hidden="true"><span class="l-ja">スクロールして下まで見る</span></p></div><span id="kpiCap" class="sr-only"><span class="l-ja">ダッシュボードの全体。枠の中をスクロールすると下まで見られます</span></span></div>
+    <div class="pillars">
+      <div class="pillar"><p class="no">FLOOR MANAGER</p><h3><span class="l-ja">現場の管理者</span></h3><p><span class="l-ja">毎日、要対応の項目（期限超過・タグ破損の疑い・RFID リーダーの停止）から確認する。</span></p></div>
+      <div class="pillar"><p class="no">DEPARTMENT HEAD</p><h3><span class="l-ja">部門の責任者</span></h3><p><span class="l-ja">稼働率と長期未使用の資産をもとに、増やす・移す・減らすを決める。</span></p></div>
+      <div class="pillar"><p class="no">APPROVER</p><h3><span class="l-ja">承認者</span></h3><p><span class="l-ja">廃棄・紛失確定の承認待ちを、申請日順に処理する。</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="handheld">
+  <div class="wrap">
+    <div class="rows">
+      <article class="row">
+        <div class="row__media"><div class="hh-seq"><div class="hh-phone"><div class="hh-frames"><div class="hh-frame" style="--i:0"><img class="l-ja" src="img/hh_where-ja.webp" width="720" height="1440" alt="ハンディの「探す」。選んだ 1 件について、最終読取・保持者・保管場所が、捜索する順に並ぶ" loading="lazy" decoding="async"></div><div class="hh-frame" style="--i:1"><img class="l-ja" src="img/hh_far-ja.webp" width="720" height="1440" alt="ハンディの探す画面。まだ遠く、近さの表示は弱い" loading="lazy" decoding="async"></div><div class="hh-frame" style="--i:2"><img class="l-ja" src="img/hh_near-ja.webp" width="720" height="1440" alt="ハンディの探す画面。近づき、近さの表示が強くなっている" loading="lazy" decoding="async"></div><div class="hh-frame" style="--i:3"><img class="l-ja" src="img/hh_found-ja.webp" width="720" height="1440" alt="ハンディの探す画面。目の前で「これです」と表示" loading="lazy" decoding="async"></div></div></div><ol class="hh-steps"><li style="--i:0"><b>01</b><span class="l-ja">どこから探すか</span></li><li style="--i:1"><b>02</b><span class="l-ja">まだ遠い</span></li><li style="--i:2"><b>03</b><span class="l-ja">近づく</span></li><li style="--i:3"><b>04</b><span class="l-ja">これです</span></li></ol></div>
+        </div>
+        <div class="row__text">
+          <p class="eyebrow">Handheld<span class="j l-ja">ハンディで探す</span></p>
+          <h3><span class="l-ja">近づくほど、音と表示が強くなる。</span></h3>
+          <p><span class="l-ja">ロケーションを選んで、ハンディでまとめて棚卸。読み取れなかった製品は、そのまま「探す」へ。作業場のどこかに置かれたままの製品にも、電波の強さを頼りにたどり着けます。</span></p>
+          <ul class="ticks">
+            <li><span class="l-ja">同じものを何度読んでも、数えるのは 1 回。数人・数台で手分けできる</span></li>
+            <li><span class="l-ja">登録した端末なら、社員証を読み取ってログイン。次の人へも、その場で交代できる</span></li>
+            <li><span class="l-ja">棚の前でまとめて読み取り、ロケーションを一括で登録できる</span></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--stone" id="targets">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">What it manages<span class="j l-ja">管理できるもの</span></p>
+        <h2 class="ttl"><span class="l-ja"><span class="ph">同じ「貸す・返す」でも、</span><span class="ph">ものによって答えは違う。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-ja">ひとつの土台に、ものの種類ごとの「ひな形」を重ねます。返却期限で管理するもの、数えるだけのもの、社外へ貸し出すもの。品目ごとに、状態・期限・通知の仕方を選べます。</span></p>
+    </div>
+    <div class="plans">
+      <div class="plan"><p class="k">01 TOOLS</p><h3><span class="l-ja">工具</span></h3><p><span class="l-ja">手工具や電動工具。その日のうちに返す貸出にすると、終業の時刻を過ぎても戻っていないものを、ステーションの画面と管理者へのメールで知らせます。</span></p><dl><dt><span class="l-ja">期限</span></dt><dd><span class="l-ja">その日の終業の時刻</span></dd></dl></div>
+      <div class="plan"><p class="k">02 JIGS &amp; GAUGES</p><h3><span class="l-ja">治具・測定具</span></h3><p><span class="l-ja">製品ごとの専用の治具やゲージ。点検・校正の期限を 1 点ごとに持ち、30 日前と 7 日前に管理者へ知らせます。期限の切れたものは、貸出を受け付けません。</span></p><dl><dt><span class="l-ja">期限</span></dt><dd><span class="l-ja">返却期限＋点検の期限</span></dd></dl></div>
+      <div class="plan"><p class="k">03 LASTS</p><h3><span class="l-ja">靴型（ラスト）</span></h3><p><span class="l-ja">靴の形のもとになる型。型番・左右・サイズで並べ、型番の先頭の文字で絞り込めます。生産のあいだ、数日から数週間にわたって作業場で使われます。</span></p><dl><dt><span class="l-ja">期限</span></dt><dd><span class="l-ja">返却期限</span></dd></dl></div>
+      <div class="plan"><p class="k">04 EQUIPMENT</p><h3><span class="l-ja">設備機器</span></h3><p><span class="l-ja">据え付けて使う設備は、貸し出さないものとして登録。定期の棚卸を RFID で手早く行い、点検の期限も管理できます。</span></p><dl><dt><span class="l-ja">期限</span></dt><dd><span class="l-ja">点検の期限（決めた場合）</span></dd></dl></div>
+      <div class="plan"><p class="k">05 UNIFORMS</p><h3><span class="l-ja">制服・ユニフォーム</span></h3><p><span class="l-ja">人に付いて回り、洗濯で一時的に手を離れ、いつか回収・廃棄される。支給から回収・廃棄の証明までを 1 本の履歴でつなぐひな形を、いま形にしています。</span></p><dl><dt><span class="l-ja">期限</span></dt><dd><span class="l-ja">退職・異動・交換のとき</span></dd></dl></div>
+      <div class="plan"><p class="k">06 SAMPLES</p><h3><span class="l-ja">サンプル品の社外貸出</span></h3><p><span class="l-ja">新製品のサンプルを、メディアや取引先へ。返却期限の前と、過ぎたときに知らせます。</span></p><dl><dt><span class="l-ja">期限</span></dt><dd><span class="l-ja">返却期限（社外）</span></dd></dl></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="hardware">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Hardware<span class="j l-ja">組み合わせる機器</span></p>
+        <h2 class="ttl"><span class="l-ja"><span class="ph">置く・持つ・通る。</span><span class="ph">場面に合う RFID リーダーを。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-ja">ステーションには Impinj の RFID リーダー R700 と Times-7 のアンテナ、棚卸と「探す」にはハンディ。現場の広さと使い方に合わせて組み合わせます。</span></p>
+    </div>
+    <div class="device stationkit">
+      <figure class="kitpair">
+        <div class="kitpair__item kitpair__item--ant"><img src="img/device-times7-a1130.webp" width="900" height="877" loading="lazy" decoding="async" alt="Times-7 の近距離アンテナ A1130（画像提供：Times-7 Research Ltd.）"><span class="kitpair__label">Times-7 A1130<small><span class="l-ja">近距離アンテナ</span></small></span></div>
+        <svg class="kitpair__cable" viewBox="0 0 120 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 20C34 2 86 38 118 20" stroke-dasharray="4 4" stroke-width="2"/><circle cx="2" cy="20" r="2.5" fill="currentColor"/><circle cx="118" cy="20" r="2.5" fill="currentColor"/></svg>
+        <div class="kitpair__item kitpair__item--rdr"><img src="img/device-impinj-r700.webp" width="360" height="337" loading="lazy" decoding="async" alt="Impinj の据え置きの RFID リーダー R700（画像提供：Impinj, Inc.）"><span class="kitpair__label">Impinj R700<small><span class="l-ja">RFID リーダー</span></small></span></div>
+      </figure>
+      <div class="txt">
+        <p class="eyebrow">Station kit<span class="j l-ja">ステーションの機器</span></p>
+        <h3><span class="l-ja">Impinj R700 と Times-7 のアンテナを、つないで使います</span></h3>
+        <p><span class="l-ja">ステーションは、Impinj の据え置きの RFID リーダー R700 に、Times-7 の近距離アンテナ A1130 をつないで使います。アンテナを読み取りのマットにして、上に載せたものをまとめて読み取ります。電源と通信は、LAN ケーブル 1 本（PoE）で。</span></p>
+        <p class="credit"><span class="l-ja">画像提供：Impinj, Inc.（R700）、Times-7 Research Ltd.（A1130）</span></p>
+      </div>
+    </div>
+    <div class="device handkit">
+      <figure><img class="l-ja" src="img/devices_handheld_ja.webp" width="1560" height="1200" loading="lazy" decoding="async" alt="手持ちの RFID リーダー（デンソーウェーブ SP2）と、載せて使う Android の端末（Bluebird HF550X）。画面は Niji AMS Scan の「探す」（架空のデモのデータ）"></figure>
+      <div class="txt">
+        <p class="eyebrow">Handheld kit<span class="j l-ja">ハンディの機器</span></p>
+        <h3><span class="l-ja">デンソーウェーブの SP2 に、Android の端末を載せて使います</span></h3>
+        <p><span class="l-ja">棚卸と「探す」は、手持ちの RFID リーダー SP2 に Android の端末（Bluebird の HF550X など）を載せ、アプリ Niji AMS Scan で行います。目当ての物に近づくほど、近さの目盛りと音が強くなります。</span></p>
+        <p class="credit"><span class="l-ja">画像：株式会社デンソーウェーブ（SP2）、Bluebird Inc.（HF550X）の公式画像。画面に Niji AMS Scan の画面を入れています</span></p>
+      </div>
+    </div>
+    <div class="kit">
+      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-reader"/></svg><h3><span class="l-ja">据え置きの RFID リーダーとアンテナ</span></h3><p><span class="l-ja">Impinj R700 と Times-7 のアンテナ。ステーションのマットや出入口に設置し、載せたもの・通ったものをまとめて読み取ります。</span></p><span class="model">STATION / GATE</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-scanner"/></svg><h3><span class="l-ja">手持ちの RFID リーダー</span></h3><p><span class="l-ja">Android の端末を載せて使うタイプ。棚卸と「探す」、棚の前でのまとめての登録に使います。</span></p><span class="model">HANDHELD</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-qr"/></svg><h3><span class="l-ja">QR を印字した RFID タグ</span></h3><p><span class="l-ja">タグが読めないときも、表面の QR で追加して、貸出・返却を続けられます。</span></p><span class="model">TAG</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-card"/></svg><h3><span class="l-ja">いまお使いの社員証</span></h3><p><span class="l-ja">対応する方式の社員証なら、かざして登録するだけで、ステーションでの本人確認に使えます。</span></p><span class="model">ID CARD</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--night" id="trust">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">Trust<span class="j l-ja">セキュリティと使いやすさ</span></p>
+        <h2 class="ttl"><span class="l-ja"><span class="ph">守りは固く。</span><span class="ph">現場の手間は軽く。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-ja">セキュリティを厳しくしすぎると、道具は使われなくなります。確かめるべきところは 1 回で確かめ、毎日の操作には負担をかけない。その釣り合いを大切にしています。</span></p>
+    </div>
+    <div class="steps steps--3">
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-lock"/></svg><p class="no">01</p><h3><span class="l-ja">管理画面は 2 段階認証</span></h3><p><span class="l-ja">パスワードに加えて、認証アプリの 6 桁のコードでログインします。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-split"/></svg><p class="no">02</p><h3><span class="l-ja">会社ごとにデータを分離</span></h3><p><span class="l-ja">ほかの会社のデータは、見ることも触れることもできない作りです。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-key"/></svg><p class="no">03</p><h3><span class="l-ja">端末とログインを、すぐに止められる</span></h3><p><span class="l-ja">ステーション端末の鍵の再発行や、ログイン中の端末の強制ログアウトを、管理画面から行えます。</span></p></div>
+    </div>
+    <div class="steps steps--3" style="border-top:1px solid var(--on-night-line)">
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-card"/></svg><p class="no">04</p><h3><span class="l-ja">社員証の番号をそのまま持たない</span></h3><p><span class="l-ja">照合用のハッシュ値と、末尾の数文字だけを保存します。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-roles"/></svg><p class="no">05</p><h3><span class="l-ja">役割ごとの権限</span></h3><p><span class="l-ja">管理者・担当者・承認者・閲覧のみの 4 つ。廃棄の確定は、承認者だけが行えます。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-globe"/></svg><p class="no">06</p><h3><span class="l-ja">日本語・英語・中国語</span></h3><p><span class="l-ja">画面の言語は、人ごとに選べます。海外の拠点でも、同じしくみで運用できます。</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="evolution">
+  <div class="wrap">
+    <div class="head2">
+      <div>
+        <p class="eyebrow">What’s next<span class="j l-ja">進化</span></p>
+        <h2 class="ttl"><span class="l-ja"><span class="ph">Niji AMS は、</span><span class="ph">いまも進化しています。</span></span></h2>
+      </div>
+      <p class="lead"><span class="l-ja">現場の声を受けて、管理画面とステーションを作り直し、ロケーション・エリア、ダッシュボード、ハンディへと広げています。次に作るものも、現場の声から選びます。</span></p>
+    </div>
+    <div class="steps">
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-voice"/></svg><p class="no">01 · LISTEN</p><h3><span class="l-ja">聞く</span></h3><p><span class="l-ja">使う人・管理する人・承認する人の、ふだんのひと言を拾います。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-filter"/></svg><p class="no">02 · SELECT</p><h3><span class="l-ja">選ぶ</span></h3><p><span class="l-ja">使う場面、量、規格の要求、セキュリティへの影響から確かめ、助かる人が多いものから選びます。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-blocks"/></svg><p class="no">03 · BUILD</p><h3><span class="l-ja">小さく作る</span></h3><p><span class="l-ja">すぐ試せる形で作り、現場で確かめてから広げます。</span></p></div>
+      <div class="step"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-send"/></svg><p class="no">04 · DELIVER</p><h3><span class="l-ja">届ける</span></h3><p><span class="l-ja">生まれた機能は、Niji AMS を使うすべての会社の画面へ届きます。</span></p></div>
+    </div>
+
+    <div class="voices-head">
+      <div>
+        <p class="eyebrow">Voices from the floor<span class="j l-ja">現場の声</span></p>
+        <h3><span class="l-ja">例えば、こんな声が届いたら。</span></h3>
+      </div>
+      <p><span class="l-ja">現場でよく聞く「あったら助かる」と、Niji AMS ならどう応えるか。届いた声は、この順で確かめて形にしていきます。もう形になったものには「いまの版で使えます」と書いています。</span></p>
+    </div>
+    <div class="voices">
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-cal"/></svg><span><span class="l-ja">現場の責任者</span></span></p>
+        <blockquote><span class="l-ja">「次に使う人が予約できたら、取り合いにならないのに。」</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-ja">こう応える</span></b><span class="l-ja">使う日を先に押さえ、必要なら承認を挟む。空いているかは、ステーションと管理画面で。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-handoff"/></svg><span><span class="l-ja">職長・現場リーダー</span></span></p>
+        <blockquote><span class="l-ja">「持ち出したものを、隣の人がそのまま使っている。」</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-ja">こう応える</span></b><span class="l-ja">返さずに次の人へ渡したことを、その場で記録。持ち主の付け替えも履歴に残る。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-box"/></svg><span><span class="l-ja">整備・組立の担当</span></span></p>
+        <blockquote><span class="l-ja">「セットで借りたのに、1 点足りないまま返ってくる。」</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-ja">いまの版で使えます</span></b><span class="l-ja">持ち運ぶ箱と中身を、ひとまとまりで記録。返すときに足りないものがあれば、その点数をステーションの画面に出します。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-camera"/></svg><span><span class="l-ja">現場の担当</span></span></p>
+        <blockquote><span class="l-ja">「似たものが多くて、番号だけでは見分けにくい。」</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-ja">こう応える</span></b><span class="l-ja">製品ごとの写真は、いまの版で登録でき、ステーションの一覧に出ます。次に考えているのは、1 点ごとの写真と、返すときの傷や汚れの写真です。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-bell"/></svg><span><span class="l-ja">現場の管理者</span></span></p>
+        <blockquote><span class="l-ja">「知らせは、毎日見ているチャットで受けたい。」</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-ja">こう応える</span></b><span class="l-ja">期限超過・保管場所違い・RFID リーダーの異常を、メールに加えて社内のチャットへ。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-globe"/></svg><span><span class="l-ja">海外拠点の管理者</span></span></p>
+        <blockquote><span class="l-ja">「海外の工場では、それぞれの母語の画面で使いたい。」</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-ja">こう応える</span></b><span class="l-ja">日本語・英語・中国語に加えて、拠点で使う言語を足していく。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-gauge"/></svg><span><span class="l-ja">品質保証の担当</span></span></p>
+        <blockquote><span class="l-ja">「校正の期限が近い測定具を、前もって知りたい。」</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-ja">いまの版で使えます</span></b><span class="l-ja">1 点ごとに点検・校正の期限を持ち、30 日前と 7 日前に管理者へメールで知らせます。期限の切れたものは貸出を受け付けず、合否と証明書（PDF）は履歴に残ります。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-cycle"/></svg><span><span class="l-ja">保全・生産技術の担当</span></span></p>
+        <blockquote><span class="l-ja">「使った回数を手で数えていて、交換の時期を逃してしまう。」</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-ja">いまの版で使えます</span></b><span class="l-ja">品目ごとに、交換の目安になる貸出回数を決められます。目安を超えたものを一覧にし、翌期に交換が見込まれる数と、予算の目安も出します。</span></p></div>
+      </article>
+      <article class="voice">
+        <p class="who"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-who"/></svg><span><span class="l-ja">総務・人事の担当</span></span></p>
+        <blockquote><span class="l-ja">「辞める人が何を持っているか、すぐに一覧で出したい。」</span></blockquote>
+        <div class="ans"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg><p><b><span class="l-ja">こう応える</span></b><span class="l-ja">人ごとの「いま持っているもの」に退職・異動の日を結びつけ、回収が済むまで知らせる。</span></p></div>
+      </article>
+    </div>
+
+    <div class="now">
+      <div>
+        <p class="k"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-shirt"/></svg><span>NOW SHAPING · <span class="l-ja">いま形にしている声</span></span></p>
+        <blockquote><span class="l-ja">「制服も、支給から回収まで同じしくみで追いかけたい。」</span></blockquote>
+      </div>
+      <div>
+        <p><span class="l-ja">人に付いて回り、洗濯で一時的に手を離れ、いつか回収・廃棄されるもののためのひな形。支給・交換・洗濯・回収・廃棄の証明までを 1 本の履歴につなぎます。</span></p>
+        
+      </div>
+    </div>
+
+    <div class="invite">
+      <div>
+        <h3><span class="l-ja">あなたの現場の「あったら助かる」も、聞かせてください。</span></h3>
+        <p class="small"><span class="l-ja">ここに載せた声は、現場でよく聞く困りごとをもとにした例です。まだ形になっていないものは、作るかどうか・時期・内容を、確かめてから決めます。</span></p>
+      </div>
+      <a class="btn" href="../../contact.html?topic=inventory"><span class="l-ja">現場の声を届ける</span><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--mist" id="faq">
+  <div class="wrap">
+    <p class="eyebrow">FAQ<span class="j l-ja">よくある質問</span></p>
+    <h2 class="ttl"><span class="l-ja">よくある質問</span></h2>
+    <div class="faq">
+      <details><summary><span class="q">Q1</span><span><span class="l-ja">現場の人も、ログインが必要ですか。</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-ja">パスワードは必要ありません。ステーションでは社員証を置くだけで、誰の操作かが記録されます。ハンディも、登録した端末なら社員証で使えます。パスワードと認証アプリでログインするのは、管理画面を使うときと、ハンディの端末を登録するときです。</span></p></div></details>
+      <details><summary><span class="q">Q2</span><span><span class="l-ja">海外の拠点でも使えますか。</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-ja">画面は日本語・英語・中国語（簡体字）に対応し、人ごとに言語を選べます。ステーションは社員証の人の言語に切り替わります。</span></p></div></details>
+      <details><summary><span class="q">Q3</span><span><span class="l-ja">タグが壊れたらどうなりますか。</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-ja">ステーションで、表面の QR か管理番号から追加すれば、そのまま貸出・返却ができます。読めていない疑いのあるものは管理者へ知らせ、タグを付け替えても、同じものの履歴として続きます。</span></p></div></details>
+      <details><summary><span class="q">Q4</span><span><span class="l-ja">どの RFID リーダーを使いますか。</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-ja">ステーションには、Impinj の RFID リーダー R700 と Times-7 の近距離アンテナ A1130 を使います。棚卸と「探す」には、デンソーウェーブの手持ちの RFID リーダー SP2 に Android の端末（Bluebird の HF550X など）を載せて使います。そのほかの機種は、お問い合わせください。</span></p></div></details>
+      <details><summary><span class="q">Q5</span><span><span class="l-ja">通信や電源が止まったときは、どうなりますか。</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-ja">ステーションの画面で、つながっていないことを知らせ、戻ると自動で再開します。止まっていた間の貸出・返却は控えを取っておき、管理画面から後で入力できます。履歴には、実際の時刻と入力した時刻の両方が残ります。</span></p></div></details>
+      <details><summary><span class="q">Q6</span><span><span class="l-ja">小さく始められますか。</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-ja">エリアひとつ、資産区分ひとつから始め、拠点と製品の種類を広げていけます。エリアの細かな設定は任意で、あとから追加できます。</span></p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--night cta" id="contact">
+  <div class="wrap">
+    <p class="eyebrow" style="justify-content:center">Contact<span class="j l-ja">ご相談</span></p>
+    <h2 class="ttl"><span class="l-ja">まずは、ひとつのエリアから。</span></h2>
+    <p class="lead"><span class="l-ja">管理したい資産と保管場所を伺い、実際の画面を見ながら、どこから始めるのがよいかを一緒に整理します。</span></p>
+    <div class="btns">
+      <a class="btn" href="../../contact.html?topic=inventory"><span class="l-ja">相談する</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--ghost" href="../../contact.html?type=doc&amp;topic=inventory"><span class="l-ja">資料を請求する</span></a>
+    </div>
+    
+  </div>
+</section>
+
+<div class="wrap notes">
+  <ul class="l-ja">
+    <li>掲載の画面は、架空のデータで撮影したものです。</li>
+    <li>RFID リーダー・アンテナ・端末の画像：Impinj, Inc.（R700）、Times-7 Research Ltd.（A1130）、株式会社デンソーウェーブ（SP2）、Bluebird Inc.（HF550X）の正式画像。背景を透過し、HF550X の画面には Niji AMS Scan の画面を入れています。</li>
+    <li>「2 つの使い方」の写真は、使う場面のイメージです。画面には、本物の画面に架空のデータを入れたものを使っています。</li>
+    <li>機能・画面・仕様は、予告なく変更することがあります。</li>
+    <li>各製品名・社名は、各社の商標または登録商標です。<a class="tlink" href="../trademarks/">［ 商標について ］</a>もご参照ください。</li>
+  </ul>
+  
+  
+</div>
+
+</main>
+
+<footer id="njFoot">
+  <div class="rb"></div>
+  <div class="in">
+    <div>
+      <img src="../../assets/img/logo-niji.png" alt="Niji" width="52" height="33">
+      <p>Making the Invisible, Visible.<br><span class="l-ja">現場の情報を、事業を動かす基盤へ。</span></p>
+      <p><span class="l-ja">〒105-0012<br>東京都港区芝大門1-2-14 H1O浜松町818</span></p>
+    </div>
+    <div class="navs">
+      <nav aria-label="Sitemap">
+        <a href="../../#services">Service</a>
+        <a href="../../#solutions">Solutions</a>
+        <a href="../../#products">Products</a>
+        <a href="../../#fields">Fields</a>
+        <a href="../../#approach">Approach</a>
+        <a href="../../#news">News</a>
+      </nav>
+      <nav aria-label="Company">
+        <a href="../../company.html">Company</a>
+        <a href="../../contact.html">Contact</a>
+        <a href="../../contact.html?type=doc"><span class="l-ja">資料請求</span></a>
+        <a href="../../privacy.html">Privacy Policy</a>
+      </nav>
+    </div>
+  </div>
+  <div class="base"><span>© 2026 株式会社虹 / Niji Inc.</span></div>
+</footer>
+
+<script>
+/* 言語の切り替え: 選んだ後・外を押した時・Esc で閉じる（このページだけ） */
+(function () {
+  var d = document.querySelector('.langm');
+  if (!d) return;
+  document.addEventListener('click', function (e) {
+    if (d.open && (!d.contains(e.target) || e.target.closest('[data-lang-btn]'))) d.open = false;
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); }
+  });
+})();
+</script>
+<script>
+/* 機能の節のステーション: スクロールで STEP の画面を切り替える（このページだけ） */
+(function () {
+  var root = document.getElementById('station');
+  if (!root || !('IntersectionObserver' in window)) return;
+  var steps = root.querySelectorAll('.scrolly__step');
+  var shots = root.querySelectorAll('.scrolly__shot');
+  var bars = root.querySelectorAll('.scrolly__bars i');
+  var num = root.querySelector('.scrolly__count b');
+  function set(n) {
+    for (var i = 0; i < steps.length; i++) {
+      steps[i].classList.toggle('is-on', i === n);
+      if (shots[i]) shots[i].classList.toggle('is-on', i === n);
+      if (bars[i]) bars[i].classList.toggle('is-on', i <= n);
+    }
+    if (num) num.textContent = '0' + (n + 1);
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) set(+e.target.getAttribute('data-step')); });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  for (var i = 0; i < steps.length; i++) io.observe(steps[i]);
+})();
+</script>
+</body>
+</html>

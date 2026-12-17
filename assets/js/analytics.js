@@ -49,7 +49,7 @@
     if (/contact\.html/.test(href)) {
       var m = href.match(/topic=([a-z]+)/), ty = href.match(/type=([a-z]+)/);
       gtag('event', 'contact_click', { link_text: text, section: where, topic: m ? m[1] : '', form_type: ty ? ty[1] : 'contact' });
-    } else if (/brand-trust-platform/.test(href)) {
+    } else if (/products\/(niji-ams|brand-trust-platform)/.test(href)) {
       gtag('event', 'product_click', { link_text: text, section: where, link_url: href });
     }
   }, true);

@@ -116,3 +116,20 @@
 /* SERVICE：コアの一文 */
 .offer__core{font-size:1.05rem;font-weight:500;color:var(--ink);line-height:1.9;margin:-4px 0 26px}
 .offer__core span{display:block;font-size:.86rem;font-weight:400;color:var(--sub)}
+
+/* PRODUCTS：3 枚（Niji TS・B-Watchdog™・Niji AMS。2026-11 製品サイトの公開に合わせて） */
+.pgrid.pgrid--3{grid-template-columns:1fr 1.2fr 1fr}
+.pgrid--3 .pcard{padding:34px 30px}
+@media (max-width:1080px){ .pgrid.pgrid--3{grid-template-columns:1fr} .pgrid--3 .pcard+.pcard{border-left:none;border-top:1px solid var(--line)} }
+@media (max-width:720px){ .pgrid--3 .pcard{padding:26px 4px} }
+
+/* SERVICE：4 つ（Niji TS・B-Watchdog™・Niji AMS・システム開発。2026-11 製品サイトの公開に合わせて） */
+.offer__grid.offer__grid--4{grid-template-columns:repeat(4,1fr)}
+.offer__grid--4 .offer__item{padding:26px 52px 26px 24px}
+.offer__grid--4 .offer__go{right:16px}
+@media (max-width:1180px) and (min-width:901px){
+  .offer__grid.offer__grid--4{grid-template-columns:repeat(2,1fr)}
+  .offer__grid--4 .offer__item:nth-child(3){border-left:none}
+  .offer__grid--4 .offer__item:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width:900px){ .offer__grid.offer__grid--4{grid-template-columns:1fr} .offer__grid--4 .offer__item,.offer__grid--4 .offer__item+.offer__item{padding:20px 40px 20px 0} .offer__grid--4 .offer__go{right:8px} }
