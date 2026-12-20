@@ -116,8 +116,9 @@
   .handkit figure img{ width:100%; max-width:440px; height:auto; max-height:none }
   @media (max-width:820px){ .kitpair{ padding:30px 18px 22px !important } .kitpair__cable{ width:36px } }
   .hh-seq{ display:flex; flex-direction:column; align-items:center; gap:26px; width:100% }
-  .hh-phone{ width:min(260px, 68%); border:9px solid #1E2733; border-radius:30px; overflow:hidden; background:#fff; box-shadow:var(--shadow) }
-  .hh-frames{ position:relative; aspect-ratio:1/2 }
+  .hh-phone{ width:min(270px, 70%); border:8px solid #1E2733; border-radius:38px; overflow:hidden; background:#F1F3F5; box-shadow:var(--shadow), inset 0 0 0 1px rgba(255,255,255,.06) }
+  .hh-frames{ position:relative; aspect-ratio:9/20 }
+  .hh-frames::after{ content:""; position:absolute; z-index:2; top:1.1%; left:50%; width:3.4%; aspect-ratio:1; border-radius:50%; background:#11161D; transform:translateX(-50%) }
   .hh-frame{ position:absolute; inset:0; opacity:0; animation:hhFrame 10s infinite both; animation-delay:calc(var(--i) * 2.5s - 10s) }
   .hh-frame img{ width:100%; height:100%; object-fit:cover; object-position:0 0; display:block }
   @keyframes hhFrame{ 0%{ opacity:1 } 23%{ opacity:1 } 26%{ opacity:0 } 97%{ opacity:0 } 100%{ opacity:1 } }
@@ -128,7 +129,8 @@
   @media (prefers-reduced-motion:reduce){
     .hh-phone{ width:100%; border:0; border-radius:0; box-shadow:none; background:transparent }
     .hh-frames{ aspect-ratio:auto; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px }
-    .hh-frame{ position:static; opacity:1; animation:none; border:6px solid #1E2733; border-radius:18px; overflow:hidden; aspect-ratio:1/2 }
+    .hh-frames::after{ display:none }
+    .hh-frame{ position:static; opacity:1; animation:none; border:6px solid #1E2733; border-radius:22px; overflow:hidden; aspect-ratio:9/20 }
     .hh-steps li{ animation:none }
   }
   .hh-illust{ width:100%; max-width:380px; color:#55657A }
@@ -206,7 +208,8 @@
   /* PDF・控えの書き出し（組み立ての道具が html に snapshot を付ける）。動く部品を止め、全部を順に見せる */
   html.snapshot .hh-phone{ width:100%; border:0; border-radius:0; box-shadow:none; background:transparent }
   html.snapshot .hh-frames{ aspect-ratio:auto; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px }
-  html.snapshot .hh-frame{ position:static; opacity:1; animation:none; border:5px solid #1E2733; border-radius:14px; overflow:hidden; aspect-ratio:1/2 }
+  html.snapshot .hh-frames::after{ display:none }
+  html.snapshot .hh-frame{ position:static; opacity:1; animation:none; border:5px solid #1E2733; border-radius:16px; overflow:hidden; aspect-ratio:9/20 }
   html.snapshot .hh-steps{ width:100% }
   html.snapshot .hh-steps li{ animation:none; color:var(--ink); border-top-color:var(--pc) }
   html.js.snapshot .scrolly__body{ display:block; margin-top:0 }
@@ -362,11 +365,11 @@
         </div>
       </article>
       <article class="way">
-        <figure class="way__media"><img class="l-ja" src="media/ways_handheld_ja.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="ハンディ。RFID リーダーに載せた Android の端末の Niji AMS Scan で、近さの目盛りを頼りに目当ての物を探す（画面は架空のデモのデータ）"></figure>
+        <figure class="way__media"><img class="l-ja" src="media/ways_handheld_ja.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="ハンディ。RFID リーダーに載せた Android の端末の Niji AMS Scan で、近接度の目盛りを頼りに目当ての物を探す（画面は架空のデモのデータ）"></figure>
         <div class="way__txt">
           <p class="no">02 HANDHELD</p>
           <h3><span class="l-ja"><span class="ph">持ち歩いて、</span><span class="ph">棚卸と捜索</span></span></h3>
-          <p><span class="l-ja">ロケーションごとにまとめて読み取って棚卸。見つからなかった製品は「探す」に切り替え、近づくほど強くなる表示と音で、目的の製品までたどり着けます。</span></p>
+          <p><span class="l-ja">ロケーションごとにまとめて読み取って棚卸。見つからなかった製品は「捜索」に切り替え、近づくほど強くなる表示と音で、目的の製品までたどり着けます。</span></p>
           <p class="model"><span>DENSO WAVE SP2 + ANDROID</span></p>
         </div>
       </article>
@@ -560,12 +563,12 @@
   <div class="wrap">
     <div class="rows">
       <article class="row">
-        <div class="row__media"><div class="hh-seq"><div class="hh-phone"><div class="hh-frames"><div class="hh-frame" style="--i:0"><img class="l-ja" src="img/hh_where-ja.webp" width="720" height="1440" alt="ハンディの「探す」。選んだ 1 件について、最終読取・保持者・保管場所が、捜索する順に並ぶ" loading="lazy" decoding="async"></div><div class="hh-frame" style="--i:1"><img class="l-ja" src="img/hh_far-ja.webp" width="720" height="1440" alt="ハンディの探す画面。まだ遠く、近さの表示は弱い" loading="lazy" decoding="async"></div><div class="hh-frame" style="--i:2"><img class="l-ja" src="img/hh_near-ja.webp" width="720" height="1440" alt="ハンディの探す画面。近づき、近さの表示が強くなっている" loading="lazy" decoding="async"></div><div class="hh-frame" style="--i:3"><img class="l-ja" src="img/hh_found-ja.webp" width="720" height="1440" alt="ハンディの探す画面。目の前で「これです」と表示" loading="lazy" decoding="async"></div></div></div><ol class="hh-steps"><li style="--i:0"><b>01</b><span class="l-ja">どこから探すか</span></li><li style="--i:1"><b>02</b><span class="l-ja">まだ遠い</span></li><li style="--i:2"><b>03</b><span class="l-ja">近づく</span></li><li style="--i:3"><b>04</b><span class="l-ja">これです</span></li></ol></div>
+        <div class="row__media"><div class="hh-seq"><div class="hh-phone"><div class="hh-frames"><div class="hh-frame" style="--i:0"><img class="l-ja" src="img/hh_where-ja.webp" width="720" height="1600" alt="ハンディの「捜索候補」。選んだ 1 件について、最終検出・保持者・保管場所が、捜索する順に並ぶ" loading="lazy" decoding="async"></div><div class="hh-frame" style="--i:1"><img class="l-ja" src="img/hh_far-ja.webp" width="720" height="1600" alt="ハンディの捜索の画面。まだ遠く、近接度は低い" loading="lazy" decoding="async"></div><div class="hh-frame" style="--i:2"><img class="l-ja" src="img/hh_near-ja.webp" width="720" height="1600" alt="ハンディの捜索の画面。近づき、近接度が上がっている" loading="lazy" decoding="async"></div><div class="hh-frame" style="--i:3"><img class="l-ja" src="img/hh_found-ja.webp" width="720" height="1600" alt="ハンディの捜索の画面。目の前で「発見」と表示" loading="lazy" decoding="async"></div></div></div><ol class="hh-steps"><li style="--i:0"><b>01</b><span class="l-ja">捜索候補</span></li><li style="--i:1"><b>02</b><span class="l-ja">まだ遠い</span></li><li style="--i:2"><b>03</b><span class="l-ja">近づく</span></li><li style="--i:3"><b>04</b><span class="l-ja">発見</span></li></ol></div>
         </div>
         <div class="row__text">
           <p class="eyebrow">Handheld<span class="j l-ja">ハンディで探す</span></p>
           <h3><span class="l-ja">近づくほど、音と表示が強くなる。</span></h3>
-          <p><span class="l-ja">ロケーションを選んで、ハンディでまとめて棚卸。読み取れなかった製品は、そのまま「探す」へ。作業場のどこかに置かれたままの製品にも、電波の強さを頼りにたどり着けます。</span></p>
+          <p><span class="l-ja">ロケーションを選んで、ハンディでまとめて棚卸。読み取れなかった製品は、そのまま「捜索」へ。作業場のどこかに置かれたままの製品にも、電波の強さを頼りにたどり着けます。</span></p>
           <ul class="ticks">
             <li><span class="l-ja">同じものを何度読んでも、数えるのは 1 回。数人・数台で手分けできる</span></li>
             <li><span class="l-ja">登録した端末なら、社員証を読み取ってログイン。次の人へも、その場で交代できる</span></li>
@@ -604,7 +607,7 @@
         <p class="eyebrow">Hardware<span class="j l-ja">組み合わせる機器</span></p>
         <h2 class="ttl"><span class="l-ja"><span class="ph">置く・持つ・通る。</span><span class="ph">場面に合う RFID リーダーを。</span></span></h2>
       </div>
-      <p class="lead"><span class="l-ja">ステーションには Impinj の RFID リーダー R700 と Times-7 のアンテナ、棚卸と「探す」にはハンディ。現場の広さと使い方に合わせて組み合わせます。</span></p>
+      <p class="lead"><span class="l-ja">ステーションには Impinj の RFID リーダー R700 と Times-7 のアンテナ、棚卸と「捜索」にはハンディ。現場の広さと使い方に合わせて組み合わせます。</span></p>
     </div>
     <div class="device stationkit">
       <figure class="kitpair">
@@ -620,17 +623,17 @@
       </div>
     </div>
     <div class="device handkit">
-      <figure><img class="l-ja" src="img/devices_handheld_ja.webp" width="1560" height="1200" loading="lazy" decoding="async" alt="手持ちの RFID リーダー（デンソーウェーブ SP2）と、載せて使う Android の端末（Bluebird HF550X）。画面は Niji AMS Scan の「探す」（架空のデモのデータ）"></figure>
+      <figure><img class="l-ja" src="img/devices_handheld_ja.webp" width="1560" height="1200" loading="lazy" decoding="async" alt="手持ちの RFID リーダー（デンソーウェーブ SP2）と、載せて使う Android の端末（Bluebird HF550X）。画面は Niji AMS Scan の「捜索」（架空のデモのデータ）"></figure>
       <div class="txt">
         <p class="eyebrow">Handheld kit<span class="j l-ja">ハンディの機器</span></p>
         <h3><span class="l-ja">デンソーウェーブの SP2 に、Android の端末を載せて使います</span></h3>
-        <p><span class="l-ja">棚卸と「探す」は、手持ちの RFID リーダー SP2 に Android の端末（Bluebird の HF550X など）を載せ、アプリ Niji AMS Scan で行います。目当ての物に近づくほど、近さの目盛りと音が強くなります。</span></p>
+        <p><span class="l-ja">棚卸と「捜索」は、手持ちの RFID リーダー SP2 に Android の端末（Bluebird の HF550X など）を載せ、アプリ Niji AMS Scan で行います。目当ての製品に近づくほど、近接度の目盛りと音が強くなります。</span></p>
         <p class="credit"><span class="l-ja">画像：株式会社デンソーウェーブ（SP2）、Bluebird Inc.（HF550X）の公式画像。画面に Niji AMS Scan の画面を入れています</span></p>
       </div>
     </div>
     <div class="kit">
       <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-reader"/></svg><h3><span class="l-ja">据え置きの RFID リーダーとアンテナ</span></h3><p><span class="l-ja">Impinj R700 と Times-7 のアンテナ。ステーションのマットや出入口に設置し、載せたもの・通ったものをまとめて読み取ります。</span></p><span class="model">STATION / GATE</span></div>
-      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-scanner"/></svg><h3><span class="l-ja">手持ちの RFID リーダー</span></h3><p><span class="l-ja">Android の端末を載せて使うタイプ。棚卸と「探す」、棚の前でのまとめての登録に使います。</span></p><span class="model">HANDHELD</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-scanner"/></svg><h3><span class="l-ja">手持ちの RFID リーダー</span></h3><p><span class="l-ja">Android の端末を載せて使うタイプ。棚卸と「捜索」、棚の前でのまとめての登録に使います。</span></p><span class="model">HANDHELD</span></div>
       <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-qr"/></svg><h3><span class="l-ja">QR を印字した RFID タグ</span></h3><p><span class="l-ja">タグが読めないときも、表面の QR で追加して、貸出・返却を続けられます。</span></p><span class="model">TAG</span></div>
       <div><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><use href="#i-card"/></svg><h3><span class="l-ja">いまお使いの社員証</span></h3><p><span class="l-ja">対応する方式の社員証なら、かざして登録するだけで、ステーションでの本人確認に使えます。</span></p><span class="model">ID CARD</span></div>
     </div>
@@ -759,7 +762,7 @@
       <details><summary><span class="q">Q1</span><span><span class="l-ja">現場の人も、ログインが必要ですか。</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-ja">パスワードは必要ありません。ステーションでは社員証を置くだけで、誰の操作かが記録されます。ハンディも、登録した端末なら社員証で使えます。パスワードと認証アプリでログインするのは、管理画面を使うときと、ハンディの端末を登録するときです。</span></p></div></details>
       <details><summary><span class="q">Q2</span><span><span class="l-ja">海外の拠点でも使えますか。</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-ja">画面は日本語・英語・中国語（簡体字）に対応し、人ごとに言語を選べます。ステーションは社員証の人の言語に切り替わります。</span></p></div></details>
       <details><summary><span class="q">Q3</span><span><span class="l-ja">タグが壊れたらどうなりますか。</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-ja">ステーションで、表面の QR か管理番号から追加すれば、そのまま貸出・返却ができます。読めていない疑いのあるものは管理者へ知らせ、タグを付け替えても、同じものの履歴として続きます。</span></p></div></details>
-      <details><summary><span class="q">Q4</span><span><span class="l-ja">どの RFID リーダーを使いますか。</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-ja">ステーションには、Impinj の RFID リーダー R700 と Times-7 の近距離アンテナ A1130 を使います。棚卸と「探す」には、デンソーウェーブの手持ちの RFID リーダー SP2 に Android の端末（Bluebird の HF550X など）を載せて使います。そのほかの機種は、お問い合わせください。</span></p></div></details>
+      <details><summary><span class="q">Q4</span><span><span class="l-ja">どの RFID リーダーを使いますか。</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-ja">ステーションには、Impinj の RFID リーダー R700 と Times-7 の近距離アンテナ A1130 を使います。棚卸と「捜索」には、デンソーウェーブの手持ちの RFID リーダー SP2 に Android の端末（Bluebird の HF550X など）を載せて使います。そのほかの機種は、お問い合わせください。</span></p></div></details>
       <details><summary><span class="q">Q5</span><span><span class="l-ja">通信や電源が止まったときは、どうなりますか。</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-ja">ステーションの画面で、つながっていないことを知らせ、戻ると自動で再開します。止まっていた間の貸出・返却は控えを取っておき、管理画面から後で入力できます。履歴には、実際の時刻と入力した時刻の両方が残ります。</span></p></div></details>
       <details><summary><span class="q">Q6</span><span><span class="l-ja">小さく始められますか。</span></span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p><span class="l-ja">エリアひとつ、資産区分ひとつから始め、拠点と製品の種類を広げていけます。エリアの細かな設定は任意で、あとから追加できます。</span></p></div></details>
     </div>
